@@ -5,6 +5,61 @@
   "editorial": "Dial down FDA recall items unless they clearly affect people using this app, for example a product sold in Nevada or a nationally relevant clean-living product. Prefer clean-product launches, studies, and clean-living policy news.",
   "reports": [
     {
+      "id": "2026-11-27",
+      "date": "2026-11-27",
+      "timezone": "America/Los_Angeles",
+      "title": "Friday, November 27, 2026",
+      "dek": "Fermenteria water kefir reaches Whole Foods in the SoPac region, including Las Vegas, and every Erewhon, Virgin Harvest presells an olive-oil mayo bundle, a short cottonseed oil trial finds no rise in inflammation or clotting markers, a Spanish study ties ultra-processed food to depression, and an advocacy lab test finds lead above FDA’s action level in three Happy Baby pouches.",
+      "items": [
+        {
+          "id": "fermenteria-water-kefir-whole-foods-erewhon",
+          "category": "launch",
+          "headline": "Fermenteria brings zero-sweetener water kefir to Whole Foods SoPac and every Erewhon",
+          "summary": "Fermenteria says its zero-sugar, zero-sweetener live-culture water kefir is now at Whole Foods stores across the SoPac region, including Las Vegas, and at every Erewhon. The flavors are Strawberry Lime, Pineapple Coconut, and Guava Prickly Pear. The brand says each can has 10–12 billion CFUs and no stevia, monk fruit, or sugar alcohols. These are the brand’s claims; Tortuga hasn’t graded a barcode yet.",
+          "sourceName": "Startup CPG",
+          "sourceUrl": "https://startupcpg.com/startup-cpg-newswire-fermenteria-brings-zero-sweetener-live-culture-water-kefir-to-whole-foods-markets-sopac-region-and-every-erewhon-store/",
+          "sourceDate": "2026-11-25"
+        },
+        {
+          "id": "virgin-harvest-olive-oil-mayo",
+          "category": "launch",
+          "headline": "Virgin Harvest presells an olive-oil mayo, aioli, and ranch bundle",
+          "summary": "The founders of Virgin Harvest say they have about $100,000 in presales and more than 2,600 preorders for a $30 bundle of mayo, garlic aioli, and ranch in glass jars. The brand says the condiments are made with organic extra virgin olive oil and pasture-raised eggs, with no seed oils, refined oils, gums, or artificial flavors. It’s preorder only for now. These are the brand’s claims; Tortuga hasn’t graded a barcode yet.",
+          "sourceName": "NOSH",
+          "sourceUrl": "https://www.nosh.com/pr/2026/11/26/college-dropouts-presell-100k-of-mayo-in-four-months-with-zero-ads",
+          "sourceDate": "2026-11-26"
+        },
+        {
+          "id": "cottonseed-oil-inflammation-trial",
+          "category": "study",
+          "headline": "Cottonseed oil trial finds no rise in inflammation or clotting markers",
+          "summary": "In a four-week randomized feeding trial, 90 adults at risk for heart disease got 10–30% of their calories from cottonseed oil, and inflammation and clotting markers didn’t worsen. It’s a small, short study, and it only looked at blood markers.",
+          "sourceName": "J. Am. Nutrition Assn. via LifeScience",
+          "sourceUrl": "https://www.lifescience.net/publications/2318871/dose-response-effects-of-linoleic-acid-rich-cotton/",
+          "sourceDate": "2026-11-23"
+        },
+        {
+          "id": "upf-depression-spain-study",
+          "category": "study",
+          "headline": "Spanish study finds a two-way link between ultra-processed food and depression",
+          "summary": "A Spanish study of 1,380 adults found that 71.2% of people with major depression ate a lot of ultra-processed food, versus 39.4% of people without it. Depression was almost six times as common among the heaviest eaters (4.7% versus 0.8%). The link appears to run both ways, and the study shows an association, not cause.",
+          "sourceName": "Infobae/EFE",
+          "sourceUrl": "https://www.infobae.com/espana/agencias/2026/11/26/un-estudio-refuerza-la-relacion-bidireccional-entre-depresion-y-alimentos-ultraprocesados/",
+          "sourceDate": "2026-11-26"
+        },
+        {
+          "id": "crfb-happy-baby-lead-pouches",
+          "category": "lab",
+          "headline": "Advocacy lab test finds lead above FDA’s action level in three Happy Baby pouches",
+          "summary": "The Center for Responsible Food Business hired an accredited lab to test 178 baby food samples from 11 Harris Teeter stores. Three Happy Baby Squash, Chickpeas & Spinach pouches had 10.5, 11.0, and 12.1 ppb lead, above FDA’s 10 ppb action level, and every sample had at least one heavy metal. Harris Teeter isn’t in Nevada, though Happy Baby is sold nationally. This is an advocacy group’s test, not a recall. Figures and links are in Lab tests.",
+          "sourceName": "Center for Responsible Food Business",
+          "sourceUrl": "https://www.responsiblefoodbusiness.org/insights/harris-teeter-baby-food-investigation",
+          "sourceDate": "2026-11-23",
+          "labTestId": "crfb-happy-baby-squash-chickpea-spinach-2026"
+        }
+      ]
+    },
+    {
       "id": "2026-11-26",
       "date": "2026-11-26",
       "timezone": "America/Los_Angeles",

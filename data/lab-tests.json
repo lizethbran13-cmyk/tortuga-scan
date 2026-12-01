@@ -3,6 +3,27 @@
   "about": "Public lab tests cited by Tortuga Scan. Add a test by copying an object into tests[]. Every number must come from the linked source. See README.md. These are not tests we ran.",
   "tests": [
     {
+      "id": "crfb-happy-baby-squash-chickpea-spinach-2026",
+      "product": "Happy Baby Squash, Chickpeas & Spinach pouches",
+      "brand": "Happy Baby",
+      "barcode": null,
+      "match": "product-line",
+      "scopeNote": "This result covers three Squash, Chickpeas & Spinach pouches bought at Harris Teeter stores in Maryland and Virginia in July–August 2026. No barcode or lot was given. It is not a test of every Happy Baby product.",
+      "date": "2026-11-23",
+      "lab": "Independent accredited laboratory hired by the Center for Responsible Food Business",
+      "publisher": "Center for Responsible Food Business",
+      "summary": "The Center for Responsible Food Business hired an accredited lab to test 178 baby food samples from 11 Harris Teeter stores. Three Happy Baby Squash, Chickpeas & Spinach pouches measured 10.5, 11.0, and 12.1 ppb lead, above FDA’s 10 ppb action level for this type of baby food. The group says every sample had at least one heavy metal. Harris Teeter is not in Nevada, though Happy Baby is sold nationally. This is an advocacy group’s test, not a recall.",
+      "findings": [
+        {
+          "analyte": "Lead",
+          "value": "10.5, 11.0, and 12.1 ppb",
+          "note": "FDA’s action level for this type of baby food is 10 ppb"
+        }
+      ],
+      "sourceName": "Center for Responsible Food Business",
+      "sourceUrl": "https://www.responsiblefoodbusiness.org/insights/harris-teeter-baby-food-investigation"
+    },
+    {
       "id": "wise-wife-cinnamon-2026",
       "product": "Wise Wife Brand Ground Cinnamon, 110 g (3.88 oz), best before 4/25/2027",
       "brand": "Wise Wife",

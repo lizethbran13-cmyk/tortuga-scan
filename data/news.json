@@ -86,6 +86,60 @@
       ]
     },
     {
+      "id": "2026-12-01",
+      "date": "2026-12-01",
+      "timezone": "America/Los_Angeles",
+      "title": "Tuesday, December 1, 2026",
+      "dek": "Ancient Crunch puts tallow-cooked Vandy steak fries in Sprouts freezers, SAUZ and Kettle & Fire launch a bone broth marinara, a review of 51 studies covering 8.8 million people ties ultra-processed food to eight health outcomes, a rat study links daily xanthan gum to gut inflammation, and the Red No. 3 deadlines are about six weeks away.",
+      "items": [
+        {
+          "id": "ancient-crunch-vandy-tallow-steak-fries-sprouts",
+          "category": "launch",
+          "headline": "Ancient Crunch brings tallow-cooked Vandy steak fries to Sprouts",
+          "summary": "Ancient Crunch, the company behind MASA tortilla chips and Vandy potato crisps, is making its first frozen product: Vandy Classic Steak Fries, in Original and Salt & Pepper. The company says the fries use organic potatoes cooked in 100% grass-fed beef tallow, with no seed oils, fillers, or artificial additives. They’re sold only at Sprouts Farmers Market, nationwide, for $12.99. These are the brand’s claims; Tortuga hasn’t graded a barcode yet.",
+          "sourceName": "Foodservice News",
+          "sourceUrl": "https://foodservice.news/article/ancient-crunch-moves-vandy-into-frozen-with-tallow-steak-fries",
+          "sourceDate": "2026-12-01"
+        },
+        {
+          "id": "sauz-kettle-fire-bone-broth-marinara",
+          "category": "launch",
+          "headline": "SAUZ and Kettle & Fire launch a bone broth marinara",
+          "summary": "The two brands made a pasta sauce with bone broth stirred into a California tomato base. There are two kinds: Chicken, made with broth from organic, free-range chickens, and Beef, made with broth from grass-fed and grass-finished cattle. Each 16 oz jar has 16 g of protein (4 g per serving), and none of it comes from protein powders. The brands call it seed-oil-free and gluten-free with no added sugar. It’s at Kroger now, reaches Sprouts starting December 14, and is also sold at getsauz.com. These are the brands’ claims; Tortuga hasn’t graded a barcode yet.",
+          "sourceName": "Functional News",
+          "sourceUrl": "https://functional.news/article/bone-broth-marinara-delivers-16g-protein-per-jar-at-kroger-sprouts",
+          "sourceDate": "2026-12-01"
+        },
+        {
+          "id": "upf-8-8-million-meta-analysis",
+          "category": "study",
+          "headline": "Review of 51 studies covering 8.8 million people ties ultra-processed food to eight health outcomes",
+          "summary": "Researchers pooled 51 long-term cohort studies with 8,819,894 people. Compared with people who ate the least, the heaviest eaters of ultra-processed food had higher risks of digestive disease (31%), depression and anxiety (27%), cardiovascular events (24%), metabolic syndrome and diabetes (24%), and death from any cause (18%). Every extra 100 g a day went with a 14% higher risk of cardiovascular events. It was published in Family Medicine and Community Health. These are associations from observational studies, not proof of cause.",
+          "sourceName": "ScienceDaily (BMJ Group)",
+          "sourceUrl": "https://www.sciencedaily.com/releases/2026/11/261129014728.htm",
+          "sourceDate": "2026-11-30"
+        },
+        {
+          "id": "xanthan-gum-gut-inflammation-rat-study",
+          "category": "study",
+          "headline": "Rat study links daily xanthan gum to gut inflammation",
+          "summary": "Researchers in Brazil fed rats xanthan gum, the common thickener, for 10 weeks. The rats had colon inflammation, a shift in gut bacteria, and a weaker gut barrier. It was published in PLOS One. The lead researcher said occasional small amounts may be fine and that the real worry is eating it every day. This was in rats, so studies in people are still needed.",
+          "sourceName": "ScienceDaily (FAPESP)",
+          "sourceUrl": "https://www.sciencedaily.com/releases/2026/11/261128014312.htm",
+          "sourceDate": "2026-11-30"
+        },
+        {
+          "id": "red-no-3-deadlines-holiday-candy",
+          "category": "policy",
+          "headline": "Red No. 3 deadlines are about six weeks away, right through holiday baking season",
+          "summary": "California’s ban on Red No. 3 in food starts January 1, 2027. The federal deadline for foods and supplements follows on January 15, 2027. Until then, some red and pink icings, frostings, candies, and decorated cookies may still have it. Look on the label for “FD&C Red No. 3,” “Red 3,” or “erythrosine.” Red 40 is a different dye and is still allowed.",
+          "sourceName": "Food World News",
+          "sourceUrl": "https://www.foodworldnews.com/articles/82033/20261130/red-no-3-ban-holiday-candy-labels-2027.htm",
+          "sourceDate": "2026-11-30"
+        }
+      ]
+    },
+    {
       "id": "2026-11-27",
       "date": "2026-11-27",
       "timezone": "America/Los_Angeles",

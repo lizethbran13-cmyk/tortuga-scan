@@ -5,6 +5,87 @@
   "editorial": "Dial down FDA recall items unless they clearly affect people using this app, for example a product sold in Nevada or a nationally relevant clean-living product. Prefer clean-product launches, studies, and clean-living policy news.",
   "reports": [
     {
+      "id": "2026-12-08",
+      "date": "2026-12-08",
+      "timezone": "America/Los_Angeles",
+      "title": "Tuesday, December 8, 2026",
+      "dek": "Stellar brings olive-oil pretzel braids to Sprouts, Prima’s tallow peanut butter bar reaches Sprouts December 14, Nancy’s adds organic yogurt pouches at Whole Foods, a big French cohort ties food colorings to high blood pressure, HHS and USDA propose a research definition of ultra-processed food, and comments on mandatory GRAS notices close December 9.",
+      "items": [
+        {
+          "id": "stellar-olive-oil-pretzel-braids-sprouts",
+          "category": "launch",
+          "headline": "Stellar Snacks bakes a six-flavor pretzel braid line with olive oil for Sprouts",
+          "summary": "Stellar’s new Pretzel Braids – Baked with Olive Oil come in six flavors, two of them new, and are sold only at Sprouts stores nationwide, including the Las Vegas area. The brand pitches them as a seed-oil-free swap and says they are vegan, non-GMO, kosher, and free of artificial flavors, peanuts, and soy. These are the brand’s claims; Tortuga hasn’t graded a barcode yet.",
+          "sourceName": "Ingredients Press",
+          "sourceUrl": "https://ingredientspress.com/article/stellar-snacks-launches-olive-oil-pretzel-braids-at-sprouts",
+          "sourceDate": "2026-12-08"
+        },
+        {
+          "id": "prima-peanut-butter-tallow-bar",
+          "category": "launch",
+          "headline": "Prima’s Peanut Butter protein bar, made with grass-fed tallow, reaches Sprouts December 14",
+          "summary": "Prima’s new Peanut Butter bar has 21 g of protein from grass-fed whey and collagen, 10 ingredients, raw organic honey for sweetness, and grass-fed beef tallow in place of seed oils. It’s already sold online and at Kroger, and comes to Sprouts on December 14 at a suggested $3.69 a bar. These are the brand’s claims; Tortuga hasn’t graded a barcode yet.",
+          "sourceName": "Grocery CPG",
+          "sourceUrl": "https://grocerycpg.com/article/prima-peanut-butter-protein-bar-launch",
+          "sourceDate": "2026-12-08"
+        },
+        {
+          "id": "nancys-organic-yogurt-pouches-whole-foods",
+          "category": "launch",
+          "headline": "Nancy’s adds organic grass-fed yogurt pouches and a protein yogurt drink at Whole Foods",
+          "summary": "Nancy’s Probiotic Foods says two new pouch lines reach Whole Foods stores nationwide this month. The kids’ Organic Grass-Fed Yogurt Pouches (Strawberry Banana, Peach Carrot) have no added sugar. The Organic Probiotic Protein Yogurt Drink (Strawberry, Vanilla, Peach) has 20 g of protein from pasture-raised organic milk and is lactose-free. These are the brand’s claims; Tortuga hasn’t graded a barcode yet.",
+          "sourceName": "NOSH (Nancy’s press release)",
+          "sourceUrl": "https://www.nosh.com/pr/2026/12/03/nancys-probiotic-foods-brings-two-new-organic-yogurt-pouch-lines-to-whole-foods-market-stores-nationwide",
+          "sourceDate": "2026-12-03"
+        },
+        {
+          "id": "nutrinet-food-colorings-hypertension",
+          "category": "study",
+          "headline": "Large French cohort ties food coloring additives to more high blood pressure and heart disease",
+          "summary": "In more than 112,000 NutriNet-Santé adults followed for about eight years, the third who ate the most coloring additives had a 39% higher risk of high blood pressure and an 18% higher risk of cardiovascular disease than the third who ate the least (The Lancet Regional Health – Europe). Several of the flagged colors are “natural” ones such as caramel, carotenoids, curcumin, carmine, and anthocyanins, so it isn’t only synthetic dyes. It shows a link, not cause.",
+          "sourceName": "Inserm",
+          "sourceUrl": "https://presse.inserm.fr/en/food-contaminants-and-colourant-additives-new-links-to-type-2-diabetes-high-blood-pressure-and-cardiovascular-disease/73843/",
+          "sourceDate": "2026-12-08"
+        },
+        {
+          "id": "nutrinet-food-contaminants-diabetes",
+          "category": "study",
+          "headline": "Same team links contaminants from cooking and packaging to blood pressure and diabetes risk",
+          "summary": "A companion NutriNet-Santé study in PLOS Medicine estimated exposure to acrylamide, PAHs, PFAS, and brominated flame retardants in about 109,000 adults. The highest-exposure third had a 12% higher risk of high blood pressure with acrylamide, and a 20% higher risk of type 2 diabetes with one flame-retardant family (HBCDs). Nearly everyone had some exposure, and it didn’t come only from ultra-processed foods. It’s observational.",
+          "sourceName": "Inserm",
+          "sourceUrl": "https://presse.inserm.fr/en/food-contaminants-and-colourant-additives-new-links-to-type-2-diabetes-high-blood-pressure-and-cardiovascular-disease/73843/",
+          "sourceDate": "2026-12-08"
+        },
+        {
+          "id": "rsna-upf-thigh-muscle",
+          "category": "study",
+          "headline": "More ultra-processed food goes with smaller, weaker thigh muscles",
+          "summary": "A UCSF study of 3,214 adults, presented at the RSNA meeting, used MRI and found that people who got more of their diet from ultra-processed food had lower thigh muscle volume, quality, and strength, even after accounting for calories and BMI. It’s a conference presentation and shows a link, not cause.",
+          "sourceName": "RSNA via PR Newswire",
+          "sourceUrl": "https://www.prnewswire.com/news-releases/ultra-processed-foods-may-weaken-thigh-muscles-302950940.html",
+          "sourceDate": "2026-12-02"
+        },
+        {
+          "id": "hhs-usda-upf-definition-school-meals",
+          "category": "policy",
+          "headline": "HHS and USDA propose a research definition of ultra-processed food and new school meal rules",
+          "summary": "The draft definition would flag a food as ultra-processed from its ingredient list when it has certified colors, nonnutritive sweeteners, chemical preservatives, or added flavor, sweetness, or texture modifiers, with some exclusions. It’s for research and doesn’t call those foods harmful. A separate USDA proposal would have school meals cut added sugar, limit highly processed foods, and stop deep-fat frying. Each is open for 30 days of public comment.",
+          "sourceName": "HHS",
+          "sourceUrl": "https://www.hhs.gov/press-room/hhs-usda-advance-maha-school-lunch-reforms.html",
+          "sourceDate": "2026-12-02"
+        },
+        {
+          "id": "fda-gras-notice-comments-close",
+          "category": "policy",
+          "headline": "Comments on making GRAS ingredient notices mandatory close December 9",
+          "summary": "Right now a company can decide on its own that an ingredient is “generally recognized as safe” and use it without telling FDA. FDA’s proposed rule would make those notices mandatory for certain uses. Comments close at 11:59 p.m. Eastern (8:59 p.m. Pacific) on Wednesday, December 9, and food industry groups asked for an extension that hadn’t appeared as of December 7.",
+          "sourceName": "theFutureofFood.org",
+          "sourceUrl": "https://thefutureoffood.org/comments-close-wednesday-on-fda-plan-to-require-notices-for-gras-ingredients-a-pathway-closed-to-food-colors/",
+          "sourceDate": "2026-12-07"
+        }
+      ]
+    },
+    {
       "id": "2026-11-27",
       "date": "2026-11-27",
       "timezone": "America/Los_Angeles",

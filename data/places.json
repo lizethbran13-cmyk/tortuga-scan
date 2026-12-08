@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated": "2026-11-26",
+  "updated": "2026-12-08",
   "area": {
     "name": "Las Vegas and Henderson, Nevada",
     "center": [-115.14, 36.08],
@@ -7677,6 +7677,457 @@
           "url": "https://www.openstreetmap.org/copyright",
           "accessed": "2026-11-26",
           "note": "Nominatim address point for 1212 South Main Street, Las Vegas, postcode 89104, in the Arts District. OpenStreetMap does not have a node named Good Pie. A neighboring restaurant feature is Casa Don Juan at 1204 South Main Street. That feature is not this restaurant."
+        }
+      ]
+    },
+    {
+      "id": "greenhouse-smoothie-russell",
+      "name": "Greenhouse Smoothie Bar & Eatery",
+      "kind": "cafe",
+      "city": "Las Vegas",
+      "address": "9490 W Russell Road, Ste 103, Las Vegas, NV 89148",
+      "lat": 36.0851697,
+      "lng": -115.2991186,
+      "phone": "725-204-8334",
+      "website": "https://www.greenhousevegas.com/",
+      "hoursNote": "Copied from the homepage on December 8, 2026: Monday–Sunday 8:00am–6:00pm. The same hours are printed for Monday–Saturday and for Sunday. Hours change.",
+      "coordinateNote": "The pin is the OpenStreetMap address point Nominatim returns for 9490 West Russell Road, postcode 89148. OpenStreetMap does not have a node named Greenhouse. The pages print 9490 W Russell Rd Ste 103, Las Vegas, NV 89148. The suite is from those pages.",
+      "summary": "Greenhouse Smoothie Bar & Eatery on West Russell Road. The homepage calls it organic and predominantly plant-based, and it says any meat is free-range, grass-fed, non-GMO, and without antibiotics. The Our Story page says the kitchen’s integral ingredients include gluten-free options, organic ingredients, seed-oil-free, and refined-sugar-free, and it does not name the fat used instead of seed oil. The menu names organic avocado oil mayo on one sandwich and prints EVOO on several lines without spelling that abbreviation out. Those lines are not one cooking fat for the kitchen, so the cafe stays unrated.",
+      "offerings": [
+        {
+          "name": "Mermaid Bowl",
+          "basis": "official-menu",
+          "note": "Listed on the menu: a blended base of coconut cream, blue spirulina, pineapple, banana, and date, topped with granola, blueberry, pineapple, coconut shreds, bee pollen, and an organic raw honey drizzle. The line names organic raw honey. It does not name a cooking fat.",
+          "sourceUrl": "https://www.greenhousevegas.com/menu"
+        },
+        {
+          "name": "PB + ACAI Bowl",
+          "basis": "official-menu",
+          "note": "Listed on the menu: a blended base of acai (R.S.F.), banana, strawberry, organic peanut butter, almond milk, and date, topped with organic gf granola, strawberry, blueberry, banana, organic peanut butter, cacao nibs, and an organic raw honey drizzle. The line prints R.S.F. and does not spell it out. Organic peanut butter is named. That is not a cooking fat.",
+          "sourceUrl": "https://www.greenhousevegas.com/menu"
+        },
+        {
+          "name": "Greenhouse smoothie",
+          "basis": "official-menu",
+          "note": "Listed on the menu as Greenhouse: coconut H2O with kale, spinach, lemon, microgreens, orange, pineapple, green apple, avocado, ginger, and coconut cream. The line does not name a cooking fat.",
+          "sourceUrl": "https://www.greenhousevegas.com/menu"
+        },
+        {
+          "name": "Brekky Pizza",
+          "basis": "official-menu",
+          "note": "Listed on the menu: local sourdough crust topped with organic marinara, organic cage-free egg, mozzarella, grass-fed cheddar, organic ham, basil, a drizzle of EVOO, sea salt, and black pepper. The line uses the abbreviation EVOO. It does not spell out the oil.",
+          "sourceUrl": "https://www.greenhousevegas.com/menu"
+        },
+        {
+          "name": "Little Tuna Sammy",
+          "basis": "official-menu",
+          "fats": ["avocado oil"],
+          "suggest": "get",
+          "note": "Listed on the menu: wild tuna, red onion, organic avocado oil mayo, grass-fed cheddar, balsamic glaze, dijon mustard, sea salt, black pepper, Mediterranean herbs, and jalapeño. The line names organic avocado oil mayo. That is one sandwich, not a claim about the rest of the kitchen.",
+          "sourceUrl": "https://www.greenhousevegas.com/menu"
+        },
+        {
+          "name": "GH",
+          "basis": "official-menu",
+          "note": "Listed on the menu under toast: local sourdough topped with superfood hummus, avocado, baby heirloom tomato, raw goat feta, microgreens, black sesame seed, sea salt, and EVOO. The line uses the abbreviation EVOO. It does not spell out the oil.",
+          "sourceUrl": "https://www.greenhousevegas.com/menu"
+        },
+        {
+          "name": "GH Salad",
+          "basis": "official-menu",
+          "note": "Listed on the menu: organic spring mix, red onion, baby heirloom tomato, cage-free hard boiled egg, avocado, hemp seeds, organic pumpkin and sunflower seeds, sea salt, black pepper, and a house honey mustard dressing. The line names organic spring mix and a cage-free egg. It does not name a cooking fat.",
+          "sourceUrl": "https://www.greenhousevegas.com/menu"
+        },
+        {
+          "name": "Turkey Sammy",
+          "basis": "official-menu",
+          "note": "Listed on the menu: organic turkey, raw goat cheddar, organic spring mix, mustard, hummus, Mediterranean herbs, pickle, jalapeño, balsamic glaze, sea salt, black pepper, and EVOO. The line uses the abbreviation EVOO. It does not spell out the oil.",
+          "sourceUrl": "https://www.greenhousevegas.com/menu"
+        },
+        {
+          "name": "Banana + Chai",
+          "basis": "official-menu",
+          "note": "Listed on the menu: organic almond butter, banana, cardamom, cinnamon, nutmeg, and raw organic honey, topped with cacao nibs. Organic almond butter is named. That is not a cooking fat.",
+          "sourceUrl": "https://www.greenhousevegas.com/menu"
+        },
+        {
+          "name": "Sprouted",
+          "basis": "official-menu",
+          "note": "Listed on the menu: superfood cream cheese, avocado, sprouts, sea salt, black pepper, EVOO, hemp seeds, and a balsamic drizzle on local sourdough. The line uses the abbreviation EVOO. It does not spell out the oil.",
+          "sourceUrl": "https://www.greenhousevegas.com/menu"
+        }
+      ],
+      "sourcedNotes": [
+        {
+          "id": "greenhouse-organic-and-seed-oil-free-no-named-fat",
+          "kind": "quality",
+          "text": "The homepage says organic produce is used throughout the menu, and that any meat is free-range, grass-fed, non-GMO, with no antibiotics. The Our Story page says organic produce is sourced across the menu, and it lists integral ingredients as gluten-free options, organic ingredients, seed-oil-free, and refined-sugar-free. Seed-oil-free does not name the fat used instead.",
+          "fats": [],
+          "sourceUrl": "https://www.greenhousevegas.com/our-story",
+          "accessed": "2026-12-08"
+        },
+        {
+          "id": "greenhouse-avocado-oil-mayo-and-evoo-not-a-kitchen-fat",
+          "kind": "menu-item",
+          "text": "The menu names organic avocado oil mayo on the Little Tuna Sammy. It prints EVOO on the brekky pizza, the GH toast, the turkey sammy, and the sprouted toast, and it does not spell out that abbreviation. Those lines are specific items. The menu does not name one cooking fat for the kitchen.",
+          "fats": [],
+          "sourceUrl": "https://www.greenhousevegas.com/menu",
+          "accessed": "2026-12-08"
+        }
+      ],
+      "sources": [
+        {
+          "title": "Greenhouse Smoothie Bar & Eatery",
+          "url": "https://www.greenhousevegas.com/",
+          "accessed": "2026-12-08",
+          "note": "Prints 9490 W Russell Rd Ste 103, Las Vegas, NV 89148, phone (725) 204-8334, and Monday–Sunday 8:00am–6:00pm. It says the food is organic and predominantly plant-based, and that any meat is free-range, grass-fed, non-GMO, with no antibiotics."
+        },
+        {
+          "title": "Greenhouse our story",
+          "url": "https://www.greenhousevegas.com/our-story",
+          "accessed": "2026-12-08",
+          "note": "Repeats the address, phone, and daily hours. It says organic produce is sourced across the menu, and it lists integral ingredients as gluten-free options, organic ingredients, seed-oil-free, and refined-sugar-free."
+        },
+        {
+          "title": "Greenhouse menu",
+          "url": "https://www.greenhousevegas.com/menu",
+          "accessed": "2026-12-08",
+          "note": "The menu page prints the same address and phone. The dishes copied here are on that page."
+        },
+        {
+          "title": "OpenStreetMap",
+          "url": "https://www.openstreetmap.org/copyright",
+          "accessed": "2026-12-08",
+          "note": "Nominatim address point for 9490 West Russell Road, postcode 89148. OpenStreetMap does not have a node named Greenhouse."
+        }
+      ]
+    },
+    {
+      "id": "cava-centennial-gateway",
+      "name": "CAVA, Centennial Gateway",
+      "kind": "restaurant",
+      "city": "Las Vegas",
+      "address": "5655 Centennial Center Boulevard, Suite 170, Las Vegas, NV 89149",
+      "lat": 36.2644321,
+      "lng": -115.2573413,
+      "website": "https://cava.com/locations",
+      "hoursNote": "Copied from the company’s Las Vegas opening announcement on December 8, 2026: open daily 10:30am–10:00pm. Hours change.",
+      "coordinateNote": "The pin is the OpenStreetMap node named CAVA at 5655 Centennial Center Boulevard, Las Vegas, postcode 89149. That node is tagged cuisine=mediterranean and opening_date=2026-12-02. It does not print Suite 170, and it does not list a phone. The suite is on the company’s locations page. The locations page does not print a phone either.",
+      "summary": "CAVA at Centennial Gateway, the company’s first Nevada restaurant. The locations page gives this address. The opening announcement says the restaurant opened December 2, 2026, is open daily from 10:30am to 10:00pm, and describes the food as Mediterranean dishes made with wholesome ingredients. That sentence does not name a cooking fat. The published menu names olive oil in Crazy Feta and says the classic pita chips are fried without naming the oil. Those lines are not one cooking fat for the kitchen, so the restaurant stays unrated.",
+      "offerings": [
+        {
+          "name": "Greek Goddess Steak Salad",
+          "basis": "official-menu",
+          "note": "Listed on the company menu: grilled steak, hummus, tzatziki, tomato and cucumber, pita crisps, olives, sumac cabbage slaw, feta, Power Greens, and Greek goddess dressing. The line does not name a cooking fat.",
+          "sourceUrl": "https://cava.com/menu"
+        },
+        {
+          "name": "Greek Goddess Salmon",
+          "basis": "official-menu",
+          "note": "Listed on the company menu: glazed salmon, hummus, red pepper hummus, pickled onions, fiery broccoli, tomato and onion, sumac cabbage slaw, arugula, basmati rice, and Greek goddess dressing. The line does not name a cooking fat.",
+          "sourceUrl": "https://cava.com/menu"
+        },
+        {
+          "name": "Chicken + Rice",
+          "basis": "official-menu",
+          "note": "Listed on the company menu: grilled chicken, hummus, tzatziki, pickled onions, tomato and onion, cucumber, feta, arugula, brown rice, and Greek vinaigrette. The line does not name a cooking fat.",
+          "sourceUrl": "https://cava.com/menu"
+        },
+        {
+          "name": "Falafel Crunch",
+          "basis": "official-menu",
+          "note": "Listed on the company menu: half falafel, half roasted veggies, hummus, Crazy Feta, cucumber, sumac cabbage slaw, romaine, pickled onions, tomato and onion, pita crisps, rice, lentils, and skhug. The line does not name a cooking fat.",
+          "sourceUrl": "https://cava.com/menu"
+        },
+        {
+          "name": "Harissa Avocado",
+          "basis": "official-menu",
+          "note": "Listed on the company menu: harissa honey chicken, Crazy Feta, hummus, avocado, corn, cucumber, feta, pickled onions, basmati rice, Super Greens, and harissa vinaigrette. The line does not name a cooking fat.",
+          "sourceUrl": "https://cava.com/menu"
+        },
+        {
+          "name": "Greek Salad",
+          "basis": "official-menu",
+          "note": "Listed on the company menu: grilled chicken, tzatziki, hummus, feta, tomato and onion, cucumber, olives, romaine, arugula, and Greek vinaigrette. The line does not name a cooking fat.",
+          "sourceUrl": "https://cava.com/menu"
+        },
+        {
+          "name": "Steak + Feta",
+          "basis": "official-menu",
+          "note": "Listed on the company menu as a pita: grilled steak, Crazy Feta, red pepper hummus, pickled onions, feta, pickles, romaine, garlic dressing, Greek vinaigrette, and pita. The line does not name a cooking fat.",
+          "sourceUrl": "https://cava.com/menu"
+        },
+        {
+          "name": "Classic Pita Chips",
+          "basis": "official-menu",
+          "note": "Listed on the company menu: made from the classic pitas, cut, then fried. The line says fried. It does not name a frying oil.",
+          "sourceUrl": "https://cava.com/menu"
+        },
+        {
+          "name": "Crazy Feta",
+          "basis": "official-menu",
+          "fats": ["olive oil"],
+          "suggest": "get",
+          "note": "Listed on the company menu as Side Crazy Feta: feta whipped with jalapeño, onion, and olive oil. The line names olive oil. That is one side, not a claim about the fryer.",
+          "sourceUrl": "https://cava.com/menu"
+        }
+      ],
+      "sourcedNotes": [
+        {
+          "id": "cava-wholesome-ingredients-no-named-fat",
+          "kind": "quality",
+          "text": "The Las Vegas opening announcement says CAVA serves Mediterranean dishes made with wholesome ingredients, and that healthful choices go with the flavor. It does not name a cooking fat.",
+          "fats": [],
+          "sourceUrl": "https://cava.com/news/centennial-center-las-vegas-opening",
+          "accessed": "2026-12-08"
+        },
+        {
+          "id": "cava-olive-oil-dip-and-fried-chips-no-kitchen-fat",
+          "kind": "menu-item",
+          "text": "The company menu says Crazy Feta is feta whipped with jalapeño, onion, and olive oil. It says the classic pita chips are cut, then fried, and it does not name the frying oil. The menu does not name one cooking fat for the kitchen. The locations page does not print a separate Las Vegas menu.",
+          "fats": [],
+          "sourceUrl": "https://cava.com/menu",
+          "accessed": "2026-12-08"
+        }
+      ],
+      "sources": [
+        {
+          "title": "CAVA locations",
+          "url": "https://cava.com/locations",
+          "accessed": "2026-12-08",
+          "note": "Lists Centennial Gateway at 5655 Centennial Center Blvd. Suite 170, Las Vegas, NV 89149, under Nevada. The card does not print a phone."
+        },
+        {
+          "title": "CAVA Las Vegas opening",
+          "url": "https://cava.com/news/centennial-center-las-vegas-opening",
+          "accessed": "2026-12-08",
+          "note": "Dated December 2, 2026. Says the restaurant opened that day at 5655 Centennial Center Blvd., Suite 170, and will be open daily from 10:30 a.m. to 10:00 p.m. It says the dishes are made with wholesome ingredients. It does not print a phone."
+        },
+        {
+          "title": "CAVA menu",
+          "url": "https://cava.com/menu",
+          "accessed": "2026-12-08",
+          "note": "The company’s published menu. The dishes copied here are on that page. It does not say the Las Vegas restaurant uses a different menu."
+        },
+        {
+          "title": "OpenStreetMap",
+          "url": "https://www.openstreetmap.org/copyright",
+          "accessed": "2026-12-08",
+          "note": "Node named CAVA at 5655 Centennial Center Boulevard, Las Vegas, postcode 89149. Tagged cuisine=mediterranean and opening_date=2026-12-02. The node does not list a phone or a suite."
+        }
+      ]
+    },
+    {
+      "id": "original-sunrise-cafe",
+      "name": "The Original Sunrise Cafe",
+      "kind": "restaurant",
+      "city": "Las Vegas",
+      "address": "8975 S Eastern Avenue, Suite 6, Las Vegas, NV 89123",
+      "lat": 36.0262807,
+      "lng": -115.1193035,
+      "phone": "702-257-8877",
+      "website": "https://originalsunrisecafe.com/",
+      "orderUrl": "https://originalsunrisecafe.com/order",
+      "hoursNote": "Copied from the homepage on December 8, 2026. The visible line says open daily from 7:30am. The same page publishes Monday–Friday 7:30am–2:00pm and Saturday–Sunday 7:30am–2:30pm. Hours change.",
+      "coordinateNote": "The pin is the OpenStreetMap node named Original Sunrise Cafe at 8975 South Eastern Avenue, Las Vegas, postcode 89123. The phone on that node matches the homepage. The node does not print Suite 6. The suite is on the homepage.",
+      "summary": "The Original Sunrise Cafe on South Eastern Avenue. The homepage says it is the same family-owned kitchen at this address since 2005, and it links a menu and an order page on the restaurant’s own site. The menu names butter with the blueberry muffin. It does not name a cooking fat for the kitchen, so the restaurant stays unrated.",
+      "offerings": [
+        {
+          "name": "Jacob's Slammin' Platter",
+          "basis": "official-menu",
+          "note": "Listed on the menu: two eggs alongside bacon, sausage, and Canadian bacon with four silver dollar pancakes. The line does not name a cooking fat. The page marks it as an OSC favorite and says it may be served undercooked.",
+          "sourceUrl": "https://originalsunrisecafe.com/menu"
+        },
+        {
+          "name": "Bagel & Lox Platter",
+          "basis": "official-menu",
+          "note": "Listed on the menu: an open-faced toasted bagel smeared with cream cheese and topped with wild-caught Alaskan smoked salmon, sliced red onion, fresh tomatoes, and capers. The line names wild-caught smoked salmon. It does not name a cooking fat.",
+          "sourceUrl": "https://originalsunrisecafe.com/menu"
+        },
+        {
+          "name": "About Thyme",
+          "basis": "official-menu",
+          "note": "Listed on the menu under power plates: brown rice, roasted chickpeas, carrots, zucchini, and sliced cherry tomatoes seasoned with thyme and paprika and topped with feta cheese. The line does not name a cooking fat.",
+          "sourceUrl": "https://originalsunrisecafe.com/menu"
+        },
+        {
+          "name": "Avocado Toast",
+          "basis": "official-menu",
+          "note": "Listed on the menu: two slices of sourdough toast with fresh avocado, arugula, diced onion, and tomatoes tossed in a citrus vinaigrette and dusted with OSC house seasoning. The line does not name a cooking fat.",
+          "sourceUrl": "https://originalsunrisecafe.com/menu"
+        },
+        {
+          "name": "Crunchberry French Toast",
+          "basis": "official-menu",
+          "note": "Listed on the menu: Texas toast rolled in Crunchberry cereal and drizzled with blueberry jelly and cream cheese icing, then dusted with powdered sugar. The line does not name a cooking fat.",
+          "sourceUrl": "https://originalsunrisecafe.com/menu"
+        },
+        {
+          "name": "Eggs Benedict",
+          "basis": "official-menu",
+          "note": "Listed on the menu: two basted eggs over Canadian bacon and topped with creamy hollandaise. The line does not name a cooking fat. The page says it may be served undercooked.",
+          "sourceUrl": "https://originalsunrisecafe.com/menu"
+        },
+        {
+          "name": "The Ranchero",
+          "basis": "official-menu",
+          "note": "Listed on the menu: two over-hard eggs, melted cheddar cheese, sliced avocado, grilled jalapenos, chopped cilantro, salsa, and sour cream. The line does not name a cooking fat.",
+          "sourceUrl": "https://originalsunrisecafe.com/menu"
+        },
+        {
+          "name": "Blueberry Muffin",
+          "basis": "official-menu",
+          "note": "Listed on the menu: a grilled muffin top sliced in half and served with butter. The line names butter with the muffin. It does not say butter is the cooking fat for the kitchen.",
+          "sourceUrl": "https://originalsunrisecafe.com/menu"
+        },
+        {
+          "name": "Hash Backwards",
+          "basis": "official-menu",
+          "note": "Listed on the menu: scrambled eggs, Sunrise potatoes, diced green and red peppers, grilled corned beef slices, and jack cheese on a grilled poppyseed Kaiser roll. The line does not name a cooking fat.",
+          "sourceUrl": "https://originalsunrisecafe.com/menu"
+        },
+        {
+          "name": "Classic Breakfast",
+          "basis": "official-menu",
+          "note": "Listed on the menu: two eggs any style and a choice of bacon, sausage, or Canadian bacon, served with Sunrise potatoes or sliced oranges and toast or a bagel. The line does not name a cooking fat.",
+          "sourceUrl": "https://originalsunrisecafe.com/menu"
+        }
+      ],
+      "sourcedNotes": [
+        {
+          "id": "original-sunrise-butter-on-the-muffin-not-the-kitchen",
+          "kind": "menu-item",
+          "text": "The menu says the blueberry muffin is a grilled muffin top sliced in half and served with butter. It does not name a cooking fat for the eggs, the potatoes, the French toast, or the rest of the kitchen.",
+          "fats": [],
+          "sourceUrl": "https://originalsunrisecafe.com/menu",
+          "accessed": "2026-12-08"
+        }
+      ],
+      "sources": [
+        {
+          "title": "The Original Sunrise Cafe",
+          "url": "https://originalsunrisecafe.com/",
+          "accessed": "2026-12-08",
+          "note": "Prints phone 702-257-8877 and says the kitchen has been at 8975 S Eastern Ave since 2005. The page’s address is 8975 S Eastern Ave Suite 6, Las Vegas, NV 89123. It says open daily from 7:30am, and it publishes Monday–Friday 7:30am–2:00pm and Saturday–Sunday 7:30am–2:30pm. Order pickup stays on originalsunrisecafe.com/order."
+        },
+        {
+          "title": "The Original Sunrise Cafe menu",
+          "url": "https://originalsunrisecafe.com/menu",
+          "accessed": "2026-12-08",
+          "note": "The menu page says prices were last updated August 6, 2026, and that prices can change. The dishes copied here are on that page."
+        },
+        {
+          "title": "OpenStreetMap",
+          "url": "https://www.openstreetmap.org/copyright",
+          "accessed": "2026-12-08",
+          "note": "Node named Original Sunrise Cafe at 8975 South Eastern Avenue, Las Vegas, postcode 89123. The phone on that node is +1-702-257-8877, matching the homepage. The node does not print Suite 6."
+        }
+      ]
+    },
+    {
+      "id": "mint-indian-bistro-henderson",
+      "name": "Mint Indian Bistro Henderson",
+      "kind": "restaurant",
+      "city": "Henderson",
+      "address": "10740 S Eastern Avenue, Ste 155, Henderson, NV 89052",
+      "lat": 35.9969327,
+      "lng": -115.1017665,
+      "phone": "702-867-3948",
+      "website": "https://www.mintbistro.com/locations/henderson/",
+      "orderUrl": "https://orders.mintbistro.com/location?isReservation=0",
+      "hoursNote": "Copied from the Henderson location page on December 8, 2026: lunch buffet 11:00am–3:00pm and dinner 4:00pm–10:00pm, seven days. Hours change.",
+      "coordinateNote": "The pin is the OpenStreetMap address point Nominatim returns for 10740 South Eastern Avenue, Henderson, postcode 89052. OpenStreetMap does not have a node named Mint Indian Bistro. The page prints 10740 S Eastern Ave Ste 155. The suite is from that page.",
+      "summary": "Mint Indian Bistro in Henderson. The location page gives this address, the phone, and lunch and dinner hours, and it publishes dinner dishes. It says the meats are 100% natural and Zabiha Halal. It names butter on butter chicken, dal makhani, and butter garlic naan, and it says vegan preparations do not use ghee or eggs. Those lines are not one cooking fat for the kitchen, so the restaurant stays unrated.",
+      "offerings": [
+        {
+          "name": "Vegan Masala Dosa",
+          "basis": "official-menu",
+          "note": "Listed on the Henderson page: a golden fermented crepe filled with spiced potato, served with sambar and coconut chutney. The page marks it vegan, vegetarian, gluten-free, and healthy select. The line does not name a cooking fat.",
+          "sourceUrl": "https://www.mintbistro.com/locations/henderson/"
+        },
+        {
+          "name": "Butter Chicken (Dark Meat)",
+          "basis": "official-menu",
+          "note": "Listed on the Henderson page: tandoori dark-meat chicken simmered in tomato-butter gravy. The line names butter in the gravy. It does not say butter is the cooking fat for every dish.",
+          "sourceUrl": "https://www.mintbistro.com/locations/henderson/"
+        },
+        {
+          "name": "Dal Makhani",
+          "basis": "official-menu",
+          "note": "Listed on the Henderson page: black lentils slow-simmered with butter and cream. The line names butter and cream. It does not say that is the fat for the rest of the menu.",
+          "sourceUrl": "https://www.mintbistro.com/locations/henderson/"
+        },
+        {
+          "name": "Butter Garlic Naan",
+          "basis": "official-menu",
+          "note": "Listed on the Henderson page: naan brushed with garlic butter and cilantro. The line names garlic butter. It does not say butter is the only fat in the kitchen.",
+          "sourceUrl": "https://www.mintbistro.com/locations/henderson/"
+        },
+        {
+          "name": "Chana Masala",
+          "basis": "official-menu",
+          "note": "Listed on the Henderson page: chickpeas in tangy tomato-onion masala. The page marks it vegan. The line does not name a cooking fat.",
+          "sourceUrl": "https://www.mintbistro.com/locations/henderson/"
+        },
+        {
+          "name": "Famous Chicken Tandoori",
+          "basis": "official-menu",
+          "note": "Listed on the Henderson page: half chicken, yogurt-chili marinade, smoky charcoal finish. The line does not name a cooking fat.",
+          "sourceUrl": "https://www.mintbistro.com/locations/henderson/"
+        },
+        {
+          "name": "Vegan Aloo Gobi Masala",
+          "basis": "official-menu",
+          "note": "Listed on the Henderson page: cauliflower and potato with turmeric and cumin. The page marks it vegan. The line does not name a cooking fat.",
+          "sourceUrl": "https://www.mintbistro.com/locations/henderson/"
+        },
+        {
+          "name": "Chicken Boneless Biryani",
+          "basis": "official-menu",
+          "note": "Listed on the Henderson page: classic dum biryani with boneless chicken and fried onions. The line says fried onions. It does not name a frying oil.",
+          "sourceUrl": "https://www.mintbistro.com/locations/henderson/"
+        },
+        {
+          "name": "Vegan Tandoori Roti",
+          "basis": "official-menu",
+          "note": "Listed on the Henderson page: whole wheat flatbread from the tandoor. The page marks it vegan. The line does not name a cooking fat.",
+          "sourceUrl": "https://www.mintbistro.com/locations/henderson/"
+        },
+        {
+          "name": "Mango Lassi",
+          "basis": "official-menu",
+          "note": "Listed on the Henderson page under The Lassi Bar: house yogurt blended with Alphonso-style mango. The line does not name a cooking fat.",
+          "sourceUrl": "https://www.mintbistro.com/locations/henderson/"
+        }
+      ],
+      "sourcedNotes": [
+        {
+          "id": "mint-henderson-butter-dishes-and-no-ghee-in-vegan",
+          "kind": "menu-item",
+          "text": "The Henderson page names tomato-butter gravy on the dark-meat butter chicken, butter and cream in the dal makhani, and garlic butter on the butter garlic naan. The same page says vegan dishes use dairy substitutes such as organic soy products or almond milk, and that the kitchen does not use ghee or eggs in vegan preparations. That sentence is about vegan dishes. It does not name one cooking fat for the kitchen. The page also says all meats are 100% natural and Zabiha Halal.",
+          "fats": [],
+          "sourceUrl": "https://www.mintbistro.com/locations/henderson/",
+          "accessed": "2026-12-08"
+        }
+      ],
+      "sources": [
+        {
+          "title": "Mint Indian Bistro Henderson",
+          "url": "https://www.mintbistro.com/locations/henderson/",
+          "accessed": "2026-12-08",
+          "note": "Prints 10740 S Eastern Ave Ste 155, Henderson, NV 89052, phone 702-867-3948, lunch buffet 11:00am–3:00pm, and dinner 4:00pm–10:00pm, seven days. The dinner dishes copied here are on this page. Order pickup links to orders.mintbistro.com."
+        },
+        {
+          "title": "Mint Indian Bistro locations",
+          "url": "https://www.mintbistro.com/locations/",
+          "accessed": "2026-12-08",
+          "note": "Repeats the Henderson address, phone 702-867-3948, and the same lunch and dinner hours."
+        },
+        {
+          "title": "OpenStreetMap",
+          "url": "https://www.openstreetmap.org/copyright",
+          "accessed": "2026-12-08",
+          "note": "Nominatim address point for 10740 South Eastern Avenue, Henderson, postcode 89052. OpenStreetMap does not have a node named Mint Indian Bistro."
         }
       ]
     }

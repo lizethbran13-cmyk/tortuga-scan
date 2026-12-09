@@ -5,6 +5,60 @@
   "editorial": "Dial down FDA recall items unless they clearly affect people using this app, for example a product sold in Nevada or a nationally relevant clean-living product. Prefer clean-product launches, studies, and clean-living policy news.",
   "reports": [
     {
+      "id": "2026-12-09",
+      "date": "2026-12-09",
+      "timezone": "America/Los_Angeles",
+      "title": "Wednesday, December 9, 2026",
+      "dek": "LesserEvil rolls out organic, seed-oil-free Cheezmos Puffs, Top Seedz seed crackers add Sprouts and Costco, a JAMA Network Open study ties ultra-processed food to early brain vessel injury, FDA extends GRAS comments to January 8, and an Arkansas bill targets dyes in school food.",
+      "items": [
+        {
+          "id": "lesserevil-cheezmos-puffs",
+          "category": "launch",
+          "headline": "LesserEvil rolls out organic Cheezmos Puffs made without seed oils",
+          "summary": "LesserEvil’s new Cheezmos Puffs are an air-puffed cheese snack made with real organic cheddar, in Cowgirl Cheddar and Jalapeño Cheddar. They’re rolling out nationwide at Whole Foods, Sprouts, Kroger, and other stores at a suggested $5.99 for a 6.5 oz bag. The brand says they’re USDA Organic and Non-GMO Project Verified, with no seed oils, artificial dyes, or preservatives. These are the brand’s claims; Tortuga hasn’t graded a barcode yet.",
+          "sourceName": "Grocery CPG",
+          "sourceUrl": "https://grocerycpg.com/article/lesserevil-launches-cheezmos-puffs",
+          "sourceDate": "2026-12-09"
+        },
+        {
+          "id": "top-seedz-sprouts-costco-expansion",
+          "category": "launch",
+          "headline": "Top Seedz seed crackers add Sprouts, Publix, and some Costco warehouses",
+          "summary": "Top Seedz, a woman-owned Buffalo brand that makes crackers from seeds instead of flour, announced new retail deals. Sprouts is carrying its 6-Seed and Salt-Free crackers (5 oz), Publix the 6-Seed crackers, and Costco a 12 oz 6-Seed box in select warehouses in the Northeast, the Bay Area, and Hollywood. Marks & Spencer in the U.K. follows on December 27. The brand hasn’t said which Sprouts stores, so check locally.",
+          "sourceName": "PR Newswire (Top Seedz)",
+          "sourceUrl": "https://www.prnewswire.com/news-releases/top-seedz-takes-root-globally-with-major-retail-expansion-across-the-us-canada-and-uk-302960168.html",
+          "sourceDate": "2026-12-08"
+        },
+        {
+          "id": "upf-midlife-brain-vessel-injury",
+          "category": "study",
+          "headline": "More ultra-processed food goes with early signs of brain blood vessel injury in midlife",
+          "summary": "In a JAMA Network Open study of 8,783 Canadian adults aged 35 to 69 without heart disease, people in the top quarter for ultra-processed food had 40% higher odds of silent brain vessel injury on MRI than the bottom quarter. They also carried more body fat and belly fat. Thinking test scores didn’t differ. It’s observational, so it shows a link, not cause.",
+          "sourceName": "Physician’s Weekly",
+          "sourceUrl": "https://www.physiciansweekly.com/post/ultra-processed-foods-tied-to-midlife-brain-vessel-injury-markers",
+          "sourceDate": "2026-12-04"
+        },
+        {
+          "id": "fda-gras-comment-extension",
+          "category": "policy",
+          "headline": "FDA extends comments on mandatory GRAS notices to January 8, 2027",
+          "summary": "Update to yesterday’s note: FDA gave 30 more days to comment on its proposed rule that would make companies tell the agency before using an ingredient they’ve decided is “generally recognized as safe.” Comments now close at 11:59 p.m. Eastern (8:59 p.m. Pacific) on January 8, 2027, on Regulations.gov under docket FDA-2025-N-3262.",
+          "sourceName": "Federal Register",
+          "sourceUrl": "https://www.federalregister.gov/documents/2026/12/09/2026-24900/substances-generally-recognized-as-safe-extension-of-comment-period",
+          "sourceDate": "2026-12-09"
+        },
+        {
+          "id": "arkansas-hb1018-school-dyes",
+          "category": "policy",
+          "headline": "Arkansas bill would keep seven synthetic dyes out of school food",
+          "summary": "Arkansas House Bill 1018, filed December 7, would bar schools from serving or selling foods made after January 1, 2028 that contain Red 3, Red 40, Yellow 5 and 6, Blue 1 and 2, or Green 3, plus titanium dioxide, potassium bromate, or propylparaben. It covers public, charter, and private schools, and parents could still pack those foods. The session starts January 11, 2027; the bill isn’t law yet.",
+          "sourceName": "theFutureofFood.org",
+          "sourceUrl": "https://thefutureoffood.org/arkansas-bill-would-ban-red-no-40-and-six-other-synthetic-dyes-from-school-food/",
+          "sourceDate": "2026-12-08"
+        }
+      ]
+    },
+    {
       "id": "2026-12-08",
       "date": "2026-12-08",
       "timezone": "America/Los_Angeles",

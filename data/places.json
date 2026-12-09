@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated": "2026-12-08",
+  "updated": "2026-12-09",
   "area": {
     "name": "Las Vegas and Henderson, Nevada",
     "center": [-115.14, 36.08],
@@ -8128,6 +8128,500 @@
           "url": "https://www.openstreetmap.org/copyright",
           "accessed": "2026-12-08",
           "note": "Nominatim address point for 10740 South Eastern Avenue, Henderson, postcode 89052. OpenStreetMap does not have a node named Mint Indian Bistro."
+        }
+      ]
+    },
+    {
+      "id": "bowlology-summerlin",
+      "name": "Bowlology, Summerlin",
+      "kind": "cafe",
+      "city": "Las Vegas",
+      "address": "10870 W Charleston Blvd #140, Las Vegas, NV 89135",
+      "lat": 36.1611594,
+      "lng": -115.3335682,
+      "phone": "702-233-0151",
+      "website": "https://www.bowlology.com/locations",
+      "hoursNote": "Copied from the locations page on December 9, 2026, for the Summerlin shop: 9am–8pm daily. That page also lists Thanksgiving closed, Christmas Eve 9am–3pm, New Year’s Eve 9am–3pm, New Year’s Day 9am–8pm, and Easter Sunday 9am–3pm. Hours change.",
+      "coordinateNote": "The pin is the OpenStreetMap way Nominatim returns for 10870 West Charleston Boulevard, Las Vegas, postcode 89135. That way is named Jimmy John's and is tagged unit 180. OpenStreetMap does not have a feature named Bowlology. Another feature at the same street number is Viva Salon, unit 120. The locations page says Bowlology is suite 140 in Canyon Pointe Shopping Mall. The suite is from that page. The pin is not a separate door for suite 140.",
+      "summary": "Bowlology at Canyon Pointe in Summerlin. The locations page gives this address, the phone, and daily hours. The super bowls page says the bowls are filled with healthy ingredients and prints the blends and toppings. Peanut butter is named on PB Lover. That is not a cooking fat. The page does not name a cooking oil, so the cafe stays unrated.",
+      "offerings": [
+        {
+          "name": "Berry Good",
+          "basis": "official-menu",
+          "note": "Listed on the super bowls page. Blend: açaí or pitaya, strawberry, banana, and apple juice. Toppings: strawberry, blueberry, banana, granola, and honey. The line names honey. It does not name a cooking fat.",
+          "sourceUrl": "https://www.bowlology.com/super-bowls"
+        },
+        {
+          "name": "Green Machine",
+          "basis": "official-menu",
+          "note": "Listed on the super bowls page. Blend: açaí or pitaya, spinach, kale, banana, peaches, and vanilla almond milk. Toppings: kiwi, banana, chia seeds, granola, and honey. The line names honey. It does not name a cooking fat.",
+          "sourceUrl": "https://www.bowlology.com/super-bowls"
+        },
+        {
+          "name": "PB Lover",
+          "basis": "official-menu",
+          "note": "Listed on the super bowls page. Blend: açaí or pitaya, strawberry, banana, peanut butter, and chocolate almond milk. Toppings: strawberry, banana, almonds, dark chocolate chips, granola, and honey. The line names peanut butter. That is not a cooking fat.",
+          "sourceUrl": "https://www.bowlology.com/super-bowls"
+        },
+        {
+          "name": "Hula",
+          "basis": "official-menu",
+          "note": "Listed on the super bowls page. Blend: açaí or pitaya, peaches, pineapple, mango, banana, and vanilla almond milk. Toppings: strawberry, banana, coconut, granola, and honey. The line names honey. It does not name a cooking fat.",
+          "sourceUrl": "https://www.bowlology.com/super-bowls"
+        },
+        {
+          "name": "Rise & Shine",
+          "basis": "official-menu",
+          "note": "Listed on the super bowls page. Blend: açaí or pitaya, mango, pineapple, banana, and apple juice. Toppings: granola, strawberry, banana, and honey. The line names honey. It does not name a cooking fat.",
+          "sourceUrl": "https://www.bowlology.com/super-bowls"
+        },
+        {
+          "name": "Banana Split",
+          "basis": "official-menu",
+          "note": "Listed on the super bowls page. Blend: açaí or pitaya, strawberry, banana, vanilla whey protein, and vanilla almond milk. Toppings: granola, strawberry, banana, dark chocolate chips, almonds, and honey. The page says this bowl is available at NV Centennial, NV Summerlin, NV Hualapai, and NV Blue Diamond. The line names honey. It does not name a cooking fat.",
+          "sourceUrl": "https://www.bowlology.com/super-bowls"
+        },
+        {
+          "name": "Ocean",
+          "basis": "official-menu",
+          "note": "Listed on the super bowls page. Blend: açaí or pitaya, strawberry, peaches, mango, and apple juice. Toppings: strawberry, kiwi, watermelon, granola, and honey. The line names honey. It does not name a cooking fat.",
+          "sourceUrl": "https://www.bowlology.com/super-bowls"
+        },
+        {
+          "name": "Makai",
+          "basis": "official-menu",
+          "note": "Listed on the super bowls page. Base: açaí sorbet. Toppings: granola, strawberry, banana, and honey. The line names honey. It does not name a cooking fat.",
+          "sourceUrl": "https://www.bowlology.com/super-bowls"
+        }
+      ],
+      "sourcedNotes": [
+        {
+          "id": "bowlology-summerlin-bowls-no-cooking-fat",
+          "kind": "menu-item",
+          "text": "The super bowls page says the bowls are filled with healthy, delicious ingredients. It names peanut butter in the PB Lover blend. Peanut butter is not a cooking fat. It names honey as a topping. It does not name a cooking oil.",
+          "fats": [],
+          "sourceUrl": "https://www.bowlology.com/super-bowls",
+          "accessed": "2026-12-09"
+        }
+      ],
+      "sources": [
+        {
+          "title": "Bowlology locations",
+          "url": "https://www.bowlology.com/locations",
+          "accessed": "2026-12-09",
+          "note": "Lists the Summerlin shop at 10870 W Charleston Blvd #140, Las Vegas, NV 89135, in Canyon Pointe Shopping Mall, phone (702) 233-0151, 9am–8pm daily, with the holiday hours copied here."
+        },
+        {
+          "title": "Bowlology super bowls",
+          "url": "https://www.bowlology.com/super-bowls",
+          "accessed": "2026-12-09",
+          "note": "The bowls copied here are on this page. It says the bowls are filled with healthy, delicious ingredients. It does not name a cooking oil."
+        },
+        {
+          "title": "OpenStreetMap",
+          "url": "https://www.openstreetmap.org/copyright",
+          "accessed": "2026-12-09",
+          "note": "Nominatim returns the way named Jimmy John's at 10870 West Charleston Boulevard, Las Vegas, postcode 89135, tagged unit 180. OpenStreetMap does not have a feature named Bowlology. Viva Salon is tagged unit 120 at the same street number."
+        }
+      ]
+    },
+    {
+      "id": "daikon-vegan-sushi-lake-mead",
+      "name": "Daikon Vegan Sushi, Lake Mead",
+      "kind": "restaurant",
+      "city": "Las Vegas",
+      "address": "7210 W Lake Mead Blvd, Ste 1, Las Vegas, NV 89128",
+      "lat": 36.1961302,
+      "lng": -115.249368,
+      "phone": "702-749-3283",
+      "website": "https://www.daikonvegansushi.com/",
+      "hoursNote": "Copied from the contact page on December 9, 2026, for the Lake Mead shop: Monday–Saturday 11:00am–9:00pm, Sunday 3:00pm–9:00pm. The FAQ calls this the Summerlin location and prints the same hours. Hours change.",
+      "coordinateNote": "The pin is the address point Nominatim returns for 7210 West Lake Mead Boulevard, Las Vegas, postcode 89128. That hit is an interpolated point on the West Lake Mead Boulevard road, not a building node. OpenStreetMap does not have a feature named Daikon Vegan Sushi. A nearby building is tagged 7208 West Lake Mead Boulevard. That building is not this address. The suite is from the contact page.",
+      "summary": "Daikon Vegan Sushi on West Lake Mead Boulevard. The contact page gives this address, the phone, and the hours. The FAQ says everything on the menu is plant-based and names no fish, dairy, eggs, or honey. The restaurant’s own guide describes rolls, nigiri, ramen, and appetizers. It names vegan butter on one nigiri and says some items are tempura-fried without naming the oil. Those lines are not one cooking fat for the kitchen, so the restaurant stays unrated.",
+      "offerings": [
+        {
+          "name": "Yellow Magic Roll",
+          "basis": "official-menu",
+          "note": "Described on the restaurant’s guide. One paragraph says pickled carrots, avocado, and jackfruit salad are the base, topped with roasted yellow peppers, pineapple sauce, and furikake. A later paragraph on the same page says jackfruit salad and cucumber are inside, topped with roasted tomato, la-yu (Japanese chili oil), sweet soy, and green onions. The page uses both descriptions. It names chili oil and does not say what fat is in it.",
+          "sourceUrl": "https://www.daikonvegansushi.com/blog/ultimate-guide-vegan-sushi-las-vegas"
+        },
+        {
+          "name": "California Roll",
+          "basis": "official-menu",
+          "note": "Described on the restaurant’s guide: jackfruit salad, cucumber, and avocado. The line does not name a cooking fat.",
+          "sourceUrl": "https://www.daikonvegansushi.com/blog/ultimate-guide-vegan-sushi-las-vegas"
+        },
+        {
+          "name": "Golden State Roll",
+          "basis": "official-menu",
+          "note": "Described on the restaurant’s guide: tempura-fried king oyster mushrooms with avocado, cucumbers, and jackfruit salad, topped with sweet soy. The line says tempura-fried. It does not name a frying oil.",
+          "sourceUrl": "https://www.daikonvegansushi.com/blog/ultimate-guide-vegan-sushi-las-vegas"
+        },
+        {
+          "name": "Spider Roll",
+          "basis": "official-menu",
+          "note": "Described on the restaurant’s guide: king oyster mushrooms, carrots, white onions, and cucumbers, topped with vegan tuna, albacore, sweet soy, chili sauce, green onions, and dried shallots. The line does not name a cooking fat.",
+          "sourceUrl": "https://www.daikonvegansushi.com/blog/ultimate-guide-vegan-sushi-las-vegas"
+        },
+        {
+          "name": "Garlic Daikon Nigiri",
+          "basis": "official-menu",
+          "note": "Described on the restaurant’s guide: seared garlic and vegan butter on daikon over sushi rice. The line names vegan butter. That is one nigiri, not a claim about the rest of the kitchen.",
+          "sourceUrl": "https://www.daikonvegansushi.com/blog/ultimate-guide-vegan-sushi-las-vegas"
+        },
+        {
+          "name": "Tomato Base Ramen",
+          "basis": "official-menu",
+          "note": "Described on the restaurant’s guide: a fresh tomato soup base with fried yuba, steamed cabbage, carrots, and green onions. The line says fried yuba. It does not name a frying oil.",
+          "sourceUrl": "https://www.daikonvegansushi.com/blog/ultimate-guide-vegan-sushi-las-vegas"
+        },
+        {
+          "name": "Spicy Sesame Ramen",
+          "basis": "official-menu",
+          "note": "Described on the restaurant’s guide: sesame paste and soy milk with spicy pork made from mushroom and seitan, broccoli, bamboo shoots, nori, and green onions. The line names sesame paste. It does not name a cooking oil.",
+          "sourceUrl": "https://www.daikonvegansushi.com/blog/ultimate-guide-vegan-sushi-las-vegas"
+        },
+        {
+          "name": "Karaage",
+          "basis": "official-menu",
+          "note": "Described on the restaurant’s guide as Japanese-style fried chicken made with crispy tofu chunks. The line says fried. It does not name a frying oil.",
+          "sourceUrl": "https://www.daikonvegansushi.com/blog/ultimate-guide-vegan-sushi-las-vegas"
+        }
+      ],
+      "sourcedNotes": [
+        {
+          "id": "daikon-lake-mead-plant-based-fryer-unnamed",
+          "kind": "quality",
+          "text": "The FAQ says everything on the menu is 100% plant-based and vegan, and that the kitchen uses no animal products, including no fish, dairy, eggs, or honey. The guide names vegan butter on the garlic daikon nigiri and says the Golden State roll, the yuba, and the karaage are fried. It does not name the frying oil. The guide gives two different descriptions of the Yellow Magic Roll and calls la-yu Japanese chili oil without naming the fat in that oil. Those lines are not one cooking fat for the kitchen.",
+          "fats": [],
+          "sourceUrl": "https://www.daikonvegansushi.com/faq",
+          "accessed": "2026-12-09"
+        }
+      ],
+      "sources": [
+        {
+          "title": "Daikon Vegan Sushi contact",
+          "url": "https://www.daikonvegansushi.com/contact",
+          "accessed": "2026-12-09",
+          "note": "Prints 7210 W Lake Mead Blvd, Ste 1, Las Vegas, NV 89128, phone (702) 749-3283, Monday–Saturday 11:00am–9:00pm, and Sunday 3:00pm–9:00pm."
+        },
+        {
+          "title": "Daikon Vegan Sushi FAQ",
+          "url": "https://www.daikonvegansushi.com/faq",
+          "accessed": "2026-12-09",
+          "note": "Says the menu is 100% plant-based, with no fish, dairy, eggs, or honey. It calls the Lake Mead shop the Summerlin location and prints the same hours as the contact page."
+        },
+        {
+          "title": "Daikon vegan sushi guide",
+          "url": "https://www.daikonvegansushi.com/blog/ultimate-guide-vegan-sushi-las-vegas",
+          "accessed": "2026-12-09",
+          "note": "The restaurant’s own guide, dated September 15, 2024. The dishes copied here are described on that page. It repeats the Lake Mead address, phone, and hours. The site does not publish a separate full menu page."
+        },
+        {
+          "title": "OpenStreetMap",
+          "url": "https://www.openstreetmap.org/copyright",
+          "accessed": "2026-12-09",
+          "note": "Nominatim address point for 7210 West Lake Mead Boulevard, Las Vegas, postcode 89128. The hit is an interpolated road point. OpenStreetMap does not have a feature named Daikon Vegan Sushi. A nearby building is tagged 7208 West Lake Mead Boulevard."
+        }
+      ]
+    },
+    {
+      "id": "yaqui-zen-kitchen",
+      "name": "Yaqui Zen Kitchen",
+      "kind": "restaurant",
+      "city": "Las Vegas",
+      "address": "5704 W Charleston Blvd, Las Vegas, NV 89146",
+      "lat": 36.1598818,
+      "lng": -115.2196911,
+      "phone": "702-445-5202",
+      "website": "https://www.yaquizen.com/menu",
+      "hoursNote": "Copied from the menu page on December 9, 2026. Monday closed. Tuesday, Wednesday, and Saturday 9:30am–7:00pm. Sunday 9:30am–6:00pm. Thursday and Friday on that page start at 9:30am, and the loaded text did not show a closing time for those two days. Hours change.",
+      "coordinateNote": "The pin is the OpenStreetMap way named Upland Market at 5704 West Charleston Boulevard, Las Vegas, postcode 89146. The menu page calls the counter Upland Vegan Kitchen at that address and prints ZIP 89146-1236. It does not print a suite. OpenStreetMap does not have a feature named Yaqui Zen Kitchen. The way does not list a phone.",
+      "summary": "Yaqui Zen Kitchen at 5704 West Charleston Boulevard. The menu page calls the counter Upland Vegan Kitchen and calls the menu a plant-based taqueria menu. It gives the address, the phone, and the hours. The chile relleno is battered and deep fried, and the page does not name the frying oil. The asada fries name soy as the asada. Those lines are not one cooking fat for the kitchen, so the restaurant stays unrated.",
+      "offerings": [
+        {
+          "name": "Combination Plate",
+          "basis": "official-menu",
+          "note": "The product page says chile relleno, red or green mole enchilada, a mini sope, white rice with corn, and refried beans, with flour or heirloom blue corn tortillas, and a small soup of the day. The line does not name a cooking fat.",
+          "sourceUrl": "https://www.yaquizen.com/product/combination-plate/261"
+        },
+        {
+          "name": "1 Chile Relleno GF",
+          "basis": "official-menu",
+          "note": "The product page says one poblano stuffed with cheese, battered and deep fried, with tomato consomé and salsa, and marks it gluten free. The line says deep fried. It does not name a frying oil.",
+          "sourceUrl": "https://www.yaquizen.com/product/1-chile-relleno-gf/HOIS7MLRS4SN36K3WYGNI7UV"
+        },
+        {
+          "name": "3 Quesabirria Tacos GF",
+          "basis": "official-menu",
+          "note": "The product page says three crispy mushroom birria tacos on corn tortillas with cilantro and onion, and a side of consomé, salsa, cucumber, and radish. The page spells consomé as Consomé and radish as Raddish. The line says crispy. It does not name a frying oil.",
+          "sourceUrl": "https://www.yaquizen.com/product/3-quesabirria-tacos-gf/FGAS5KTTOZMVRJ5OQ72E7E7B"
+        },
+        {
+          "name": "3 Street Tacos GF",
+          "basis": "official-menu",
+          "note": "The product page says a choice of protein on three handmade corn tortillas, topped with cilantro, onion, and guacamole with salsa, with lime, cucumber, and radish on the side, and marks them gluten free. The page spells radish as Raddish. The line does not name a cooking fat.",
+          "sourceUrl": "https://www.yaquizen.com/product/3-street-tacos-gf/BERVGNKZFHJQZKZYTIZIC3JB"
+        },
+        {
+          "name": "2 Sope Plate",
+          "basis": "official-menu",
+          "note": "The product page says two sopes with beans, a choice of protein, lettuce, cucumber, sour cream, avocado, tomato consomé, and cheese, with rice and beans. The line names sour cream. It does not name a cooking fat.",
+          "sourceUrl": "https://www.yaquizen.com/product/2-sope-plate/FEUALBT5NTVYGHKOVTCTXR74"
+        },
+        {
+          "name": "3 Rolled Tacos",
+          "basis": "official-menu",
+          "note": "The product page says cilantro lime chicken rolled tacos topped with lettuce, cheese, guacamole, sour cream, and salsa. The page spells lettuce as Lettuuce. It says chicken and does not say what the chicken is made from. The line does not name a cooking fat.",
+          "sourceUrl": "https://www.yaquizen.com/product/3-rolled-tacos/3IERJKR6G3LNNEF3FYWAP6QV"
+        },
+        {
+          "name": "Asada Fries GF",
+          "basis": "official-menu",
+          "note": "The product page says French fries, in-house cheese sauce, refried beans, asada (soy), pico de gallo, guacamole, salsa, sour cream, and pickled jalapeño, and marks them gluten free. The line names soy as the asada. It does not name a frying oil.",
+          "sourceUrl": "https://www.yaquizen.com/product/asada-fries-gf/3QZF6NUGUNMEHIQT2LJ7Y5KP"
+        }
+      ],
+      "sourcedNotes": [
+        {
+          "id": "yaqui-zen-plant-based-fryer-unnamed",
+          "kind": "menu-item",
+          "text": "The menu page calls this a plant-based taqueria menu and lists the counter as Upland Vegan Kitchen. The chile relleno product says the poblano is battered and deep fried and does not name the oil. The asada fries product says the asada is soy and does not name a frying oil. The rolled tacos product says chicken and does not say what the chicken is made from. The pages do not name one cooking fat for the kitchen.",
+          "fats": [],
+          "sourceUrl": "https://www.yaquizen.com/menu",
+          "accessed": "2026-12-09"
+        }
+      ],
+      "sources": [
+        {
+          "title": "Yaqui Zen Kitchen menu",
+          "url": "https://www.yaquizen.com/menu",
+          "accessed": "2026-12-09",
+          "note": "Calls the menu a plant-based taqueria menu. Lists Upland Vegan Kitchen at 5704 W Charleston Blvd, Las Vegas, Nevada 89146-1236, phone (702) 445-5202, and the hours copied here."
+        },
+        {
+          "title": "Yaqui Zen Kitchen dishes",
+          "url": "https://www.yaquizen.com/product/combination-plate/261",
+          "accessed": "2026-12-09",
+          "note": "The dishes copied here are the product pages linked from the menu. Each offering uses that product page as its source."
+        },
+        {
+          "title": "OpenStreetMap",
+          "url": "https://www.openstreetmap.org/copyright",
+          "accessed": "2026-12-09",
+          "note": "Way named Upland Market at 5704 West Charleston Boulevard, Las Vegas, postcode 89146. OpenStreetMap does not have a feature named Yaqui Zen Kitchen. The way does not list a phone."
+        }
+      ]
+    },
+    {
+      "id": "china-poblano",
+      "name": "China Poblano",
+      "kind": "restaurant",
+      "city": "Las Vegas",
+      "address": "3708 S. Las Vegas Boulevard, Las Vegas, NV 89109",
+      "lat": 36.1099026,
+      "lng": -115.1745511,
+      "phone": "702-698-7900",
+      "website": "https://www.chinapoblano.com/",
+      "hoursNote": "The restaurant’s location page does not print weekly hours. Copied from The Cosmopolitan’s China Poblano page on December 9, 2026: Monday–Thursday 11:00am–10:00pm, Friday 11:00am–10:30pm, Saturday 10:00am–10:30pm, Sunday 10:00am–10:00pm. That page also lists cocktail hour Monday–Thursday 4:00pm–6:00pm. Hours change.",
+      "coordinateNote": "The pin is the OpenStreetMap node named China Poblano. The node is tagged as a restaurant with cuisine mexican and chinese. It does not print a street address, a phone, or hours. Nominatim places that node on West Harmon Avenue in Paradise with postcode 89158. The restaurant’s location page prints 3708 S. Las Vegas Boulevard, Las Vegas, NV 89109, on the second floor of the Boulevard Tower at The Cosmopolitan. The Cosmopolitan way is tagged 3708 South Las Vegas Boulevard, postcode 89109.",
+      "summary": "China Poblano at The Cosmopolitan, from José Andrés. The location page gives the boulevard address and the phone. The main menu names sesame oil on the steamed fish, sesame chile oil on the cold noodles, and garlic chili oil on the eggplant. Fried lines, including the cobia taco and the churros, do not name a frying oil. Those lines are not one cooking fat for the kitchen, so the restaurant stays unrated.",
+      "offerings": [
+        {
+          "name": "Guacamole",
+          "basis": "official-menu",
+          "note": "Listed on the main menu: made fresh tableside with onion, cilantro, serrano, lime, tomatillos, and queso fresco. The line does not name a cooking fat.",
+          "sourceUrl": "https://www.chinapoblano.com/menu/main-menu/"
+        },
+        {
+          "name": "Rou Jia Mo",
+          "basis": "official-menu",
+          "note": "Listed on the main menu: a Chinese street sandwich with red-braised pork belly, cilantro, and green onions stuffed into a house-made naan-style bread. The line does not name a cooking fat.",
+          "sourceUrl": "https://www.chinapoblano.com/menu/main-menu/"
+        },
+        {
+          "name": "La Leng Mian",
+          "basis": "official-menu",
+          "note": "Listed on the main menu: a cold noodle salad of wheat noodles, peanuts, fresh vegetables, Fresno, garlic, Chinkiang black vinegar, and aromatic sesame chile oil. The line names sesame chile oil. That is one salad, not a claim about the fryer.",
+          "sourceUrl": "https://www.chinapoblano.com/menu/main-menu/"
+        },
+        {
+          "name": "Cantonese Steamed Fish",
+          "basis": "official-menu",
+          "note": "Listed on the main menu: a seasonal white fish fillet over napa cabbage, topped with serrano, teardrop peppers, cilantro, sesame oil, and Chinkiang black vinegar, with hot garlic and ginger oil. The line names sesame oil. It says garlic and ginger oil and does not say which oil that is.",
+          "sourceUrl": "https://www.chinapoblano.com/menu/main-menu/"
+        },
+        {
+          "name": "Pescado Estilo Baja",
+          "basis": "official-menu",
+          "note": "Listed on the main menu: battered and fried Open Blue cobia, lime mayonnaise, cabbage, and salsa pico. The line says fried. It does not name a frying oil.",
+          "sourceUrl": "https://www.chinapoblano.com/menu/main-menu/"
+        },
+        {
+          "name": "Yu Xiang Eggplant",
+          "basis": "official-menu",
+          "note": "Listed on the main menu: fire-roasted Chinese eggplant, shishito peppers, ginger, shallots, Chinkiang vinegar, garlic chili oil, and cilantro. The line names garlic chili oil. It does not say which fat is in that oil.",
+          "sourceUrl": "https://www.chinapoblano.com/menu/main-menu/"
+        },
+        {
+          "name": "Twenty Vegetable Fried Rice",
+          "basis": "official-menu",
+          "note": "Listed on the main menu: fried rice with mushrooms, egg, tofu, and twenty seasonal vegetables. The line says fried. It does not name a frying oil.",
+          "sourceUrl": "https://www.chinapoblano.com/menu/main-menu/"
+        },
+        {
+          "name": "Dan Dan Mian",
+          "basis": "official-menu",
+          "note": "Listed on the main menu: hand-cut wheat noodles with a Szechuan ground pork sauce, toasted peanuts, cilantro, and chile pequin, finished with Chinkiang vinegar. The line does not name a cooking fat.",
+          "sourceUrl": "https://www.chinapoblano.com/menu/main-menu/"
+        },
+        {
+          "name": "Churros",
+          "basis": "official-menu",
+          "note": "Listed on the main menu: a delicate fried pastry with sweet cinnamon sugar, served with Oaxacan hot chocolate espuma. The line says fried. It does not name a frying oil.",
+          "sourceUrl": "https://www.chinapoblano.com/menu/main-menu/"
+        },
+        {
+          "name": "Nopales y Queso",
+          "basis": "official-menu",
+          "note": "Listed on the main menu: seared queso fresco, salt-cured cactus, toasted pumpkin seeds, onions, cilantro, and salsa molcajete. The line does not name a cooking fat.",
+          "sourceUrl": "https://www.chinapoblano.com/menu/main-menu/"
+        }
+      ],
+      "sourcedNotes": [
+        {
+          "id": "china-poblano-named-oils-fryer-unnamed",
+          "kind": "menu-item",
+          "text": "The main menu names sesame chile oil on La Leng Mian, sesame oil on the Cantonese steamed fish, and garlic chili oil on the yu xiang eggplant. It says the Baja cobia, the vegetable fried rice, and the churros are fried, and it does not name the frying oil. The menu does not name one cooking fat for the kitchen.",
+          "fats": [],
+          "sourceUrl": "https://www.chinapoblano.com/menu/main-menu/",
+          "accessed": "2026-12-09"
+        }
+      ],
+      "sources": [
+        {
+          "title": "China Poblano location",
+          "url": "https://www.chinapoblano.com/location/china-poblano/",
+          "accessed": "2026-12-09",
+          "note": "Prints 3708 S. Las Vegas Boulevard, Las Vegas, NV 89109, on the second floor of the Boulevard Tower at The Cosmopolitan, and phone 702.698.7900. It does not print weekly hours."
+        },
+        {
+          "title": "China Poblano main menu",
+          "url": "https://www.chinapoblano.com/menu/main-menu/",
+          "accessed": "2026-12-09",
+          "note": "The dishes copied here are on this page."
+        },
+        {
+          "title": "The Cosmopolitan, China Poblano",
+          "url": "https://cosmopolitanlasvegas.mgmresorts.com/en/restaurants/china-poblano.html",
+          "accessed": "2026-12-09",
+          "note": "Prints 3708 Las Vegas Boulevard South, Las Vegas, NV 89109, and the hours copied here."
+        },
+        {
+          "title": "OpenStreetMap",
+          "url": "https://www.openstreetmap.org/copyright",
+          "accessed": "2026-12-09",
+          "note": "Node named China Poblano, tagged amenity=restaurant and cuisine=mexican;chinese. The node does not print a street address or a phone. Nominatim places it on West Harmon Avenue in Paradise with postcode 89158."
+        }
+      ]
+    },
+    {
+      "id": "pizza-rock-downtown",
+      "name": "Pizza Rock Downtown",
+      "kind": "restaurant",
+      "city": "Las Vegas",
+      "address": "201 North 3rd Street, Las Vegas, NV 89101",
+      "lat": 36.1716833,
+      "lng": -115.1423027,
+      "phone": "702-385-0838",
+      "website": "https://pizzarocklasvegas.com/",
+      "hoursNote": "Copied from the locations page on December 9, 2026, for Downtown Las Vegas: Sunday 10am–10pm, Monday–Thursday 11:30am–10pm, Friday and Saturday 11:30am–12am. The page says the restaurant is at Downtown Grand. Hours change.",
+      "coordinateNote": "The pin is the OpenStreetMap way named Pizza Rock - Downtown at 201 North 3rd Street, Las Vegas, postcode 89101. The phone on that way is +1-702-385-0838, matching the locations page. The website on that way is https://www.pizzarocklasvegas.com. The way’s opening hours are Sunday–Thursday 11:00–24:00 and Friday–Saturday 11:00–02:00. Those are not the hours copied from the locations page.",
+      "summary": "Pizza Rock downtown, at Downtown Grand. The locations page gives this address, the phone, and the hours. The menu prints EVOO on the fried green beans, the marinara pizza, the margherita, and the Italian chop salad, and it does not spell that abbreviation out. Fried lines do not name a frying oil, so the restaurant stays unrated.",
+      "offerings": [
+        {
+          "name": "Fried Green Beans",
+          "basis": "official-menu",
+          "note": "Listed on the Las Vegas menu: flashed fried, tossed in garlic and EVOO. The line uses the abbreviation EVOO. It does not spell out the oil. It says flashed fried and does not name a frying oil.",
+          "sourceUrl": "https://pizzarocklasvegas.com/menu/prlv/"
+        },
+        {
+          "name": "Marinara",
+          "basis": "official-menu",
+          "note": "Listed on the Las Vegas menu: San Marzano tomato, sea salt, roasted garlic, oregano, and EVOO, with no cheese. The page says the 12 to 13 inch pizzas are baked in a 900 degree wood-fired oven using Caputo 00 flour. The line uses the abbreviation EVOO. It does not spell out the oil.",
+          "sourceUrl": "https://pizzarocklasvegas.com/menu/prlv/"
+        },
+        {
+          "name": "Margherita",
+          "basis": "official-menu",
+          "note": "Listed on the Las Vegas menu: San Marzano tomato, mozzarella fior di latte, basil, EVOO, and sea salt. The page calls it a World Pizza Cup winner from Naples and says a limit of 73 are made per day. The line uses the abbreviation EVOO. It does not spell out the oil.",
+          "sourceUrl": "https://pizzarocklasvegas.com/menu/prlv/"
+        },
+        {
+          "name": "Italian Chop Salad",
+          "basis": "official-menu",
+          "note": "Listed on the Las Vegas menu: hearts of romaine, Italian dry salami, soppressata, banana peppers, kalamata olives, Peppadew peppers, artichoke hearts, feta, EVOO, and red wine vinegar. The line uses the abbreviation EVOO. It does not spell out the oil.",
+          "sourceUrl": "https://pizzarocklasvegas.com/menu/prlv/"
+        },
+        {
+          "name": "Classic Meatballs",
+          "basis": "official-menu",
+          "note": "Listed on the Las Vegas menu: smothered in marinara. The line does not name a cooking fat.",
+          "sourceUrl": "https://pizzarocklasvegas.com/menu/prlv/"
+        },
+        {
+          "name": "Honey Calabrese Sausage",
+          "basis": "official-menu",
+          "note": "Listed on the Las Vegas menu: hot honey sausage served with local honey. The line names honey. It does not name a cooking fat.",
+          "sourceUrl": "https://pizzarocklasvegas.com/menu/prlv/"
+        },
+        {
+          "name": "House Salad",
+          "basis": "official-menu",
+          "note": "Listed on the Las Vegas menu: mixed greens, cherry tomatoes, red onions, mozzarella, croutons, and balsamic vinaigrette. The line does not name a cooking fat.",
+          "sourceUrl": "https://pizzarocklasvegas.com/menu/prlv/"
+        },
+        {
+          "name": "Calamari Fritti",
+          "basis": "official-menu",
+          "note": "Listed on the Las Vegas menu: traditional or Calabrese style, served with Calabrese aioli and marinara. The name says fritti. The line does not name a frying oil.",
+          "sourceUrl": "https://pizzarocklasvegas.com/menu/prlv/"
+        },
+        {
+          "name": "Classic Pepperoni",
+          "basis": "official-menu",
+          "note": "Listed on the Las Vegas menu with natural cased pepperoni. The page spells pepperoni as Pepperon on this line. The line does not name a cooking fat.",
+          "sourceUrl": "https://pizzarocklasvegas.com/menu/prlv/"
+        }
+      ],
+      "sourcedNotes": [
+        {
+          "id": "pizza-rock-downtown-evoo-not-spelled-out",
+          "kind": "menu-item",
+          "text": "The Las Vegas menu prints EVOO on the fried green beans, the marinara pizza, the margherita, and the Italian chop salad, and it does not spell out that abbreviation. The fried green beans are flashed fried, and the calamari is listed as fritti. The page does not name a frying oil. The menu does not name one cooking fat for the kitchen.",
+          "fats": [],
+          "sourceUrl": "https://pizzarocklasvegas.com/menu/prlv/",
+          "accessed": "2026-12-09"
+        }
+      ],
+      "sources": [
+        {
+          "title": "Pizza Rock locations",
+          "url": "https://pizzarocklasvegas.com/all-locations/",
+          "accessed": "2026-12-09",
+          "note": "Lists Downtown Las Vegas at 201 North 3rd Street at Downtown Grand, Las Vegas, NV 89101, phone (702) 385-0838, and the hours copied here."
+        },
+        {
+          "title": "Pizza Rock Las Vegas menu",
+          "url": "https://pizzarocklasvegas.com/menu/prlv/",
+          "accessed": "2026-12-09",
+          "note": "The dishes copied here are on this page."
+        },
+        {
+          "title": "OpenStreetMap",
+          "url": "https://www.openstreetmap.org/copyright",
+          "accessed": "2026-12-09",
+          "note": "Way named Pizza Rock - Downtown at 201 North 3rd Street, Las Vegas, postcode 89101. The phone on that way is +1-702-385-0838. The website on that way is https://www.pizzarocklasvegas.com. The way’s opening hours are not the hours copied here."
         }
       ]
     }

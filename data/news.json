@@ -5,6 +5,69 @@
   "editorial": "Dial down FDA recall items unless they clearly affect people using this app, for example a product sold in Nevada or a nationally relevant clean-living product. Prefer clean-product launches, studies, and clean-living policy news.",
   "reports": [
     {
+      "id": "2026-12-10",
+      "date": "2026-12-10",
+      "timezone": "America/Los_Angeles",
+      "title": "Thursday, December 10, 2026",
+      "dek": "Artemis launches an organic, lab-tested beef stick with no seed oils, drench rolls out seed-oil-free copycat fast-food sauces, Spacemilk’s yeast protein heads to Sprouts, a Virginia Tech study ties some ultra-processed foods to faster biological aging, a mouse study finds sweetener effects lasting two generations, and a UN report says microplastics and PFAS are showing up more in food.",
+      "items": [
+        {
+          "id": "artemis-organic-original-beef-stick",
+          "category": "launch",
+          "headline": "Artemis launches an organic, grass-fed beef stick it tests for heavy metals and PFAS",
+          "summary": "Encinitas brand Artemis released its Organic Original Beef Stick, made with USDA Organic, 100% grass-fed, regeneratively raised beef and fermented for 12+ hours. Each 1.15 oz stick has 7 g of protein and 0 g added sugar, with no seed oils, dyes, binders, or fillers. The brand says an independent lab routinely tests it for heavy metals, pesticides, plastic chemicals, PFAS, and allergens, and posts the results online. It’s sold at eatartemis.com and San Diego farmers’ markets, not in Nevada stores yet. These are the brand’s claims; Tortuga hasn’t graded a barcode.",
+          "sourceName": "GlobeNewswire (Artemis)",
+          "sourceUrl": "https://www.globenewswire.com/news-release/2026/12/10/3418815/0/en/artemis-revolutionizes-the-classic-snack-launching-the-organic-original-beef-stick.html",
+          "sourceDate": "2026-12-10"
+        },
+        {
+          "id": "drench-dupes-sauces",
+          "category": "launch",
+          "headline": "drench rolls out DUPES, copycat fast-food sauces made without seed oils",
+          "summary": "Michigan brand drench launched DUPES, cleaner takes on drive-thru favorites: Mac Daddy (burger sauce), Chick, Buffalo, dairy-free Ranch, and BBQ, plus a limited chocolate hazelnut spread called Naturella. The brand says they’re made without seed oils or artificial preservatives and are gluten-free, dairy-free, and non-GMO. The announcement doesn’t say which stores carry them, so check before you go. Tortuga hasn’t graded these yet.",
+          "sourceName": "Specialty Food Association (drench)",
+          "sourceUrl": "https://www.specialtyfood.com/news-media/news-features/member-press-releases/drench%C2%AE-launches-dupes-a-new-collection-of-clean-label-sauces-inspired-by-america%E2%80%99s-most-craveable/",
+          "sourceDate": "2026-12-09"
+        },
+        {
+          "id": "spacemilk-sprouts-december-28",
+          "category": "launch",
+          "headline": "Spacemilk’s baker’s-yeast protein powder hits Sprouts nationwide December 28",
+          "summary": "Spacemilk makes a Complete Protein powder from non-GMO baker’s yeast (no live yeast left in the powder), with 20 g protein and 0 g sugar per scoop. It’s set to reach Sprouts stores nationwide on December 28, after selling online and at Target.com. The brand hasn’t said which flavors Sprouts will stock. Worth a scan once it’s on the shelf.",
+          "sourceName": "PPTI News",
+          "sourceUrl": "https://www.proteinproductiontechnology.com/post/spacemilk-bakers-yeast-protein-sprouts-national-rollout",
+          "sourceDate": "2026-12-01"
+        },
+        {
+          "id": "upf-epigenetic-aging-virginia-tech",
+          "category": "study",
+          "headline": "Some ultra-processed foods go with faster biological aging, ultra-processed animal products most of all",
+          "summary": "Virginia Tech researchers looked at blood samples and diet surveys from 1,769 middle-aged and older adults in the Health and Retirement Study, using five epigenetic “aging clocks.” More ultra-processed food overall went with older biological age. Ultra-processed animal products stood out in four of the five clocks, and savory snacks and sugary drinks were also linked. Ultra-processed yogurt went the other way. It was published in the Journal of the Academy of Nutrition and Dietetics. It’s a snapshot study, so it shows a link, not cause.",
+          "sourceName": "Newswise (Virginia Tech)",
+          "sourceUrl": "https://www.newswise.com/articles/study-links-some-ultraprocessed-foods-to-faster-aging",
+          "sourceDate": "2026-12-10"
+        },
+        {
+          "id": "sucralose-stevia-mouse-generations",
+          "category": "study",
+          "headline": "Mouse study: sucralose and stevia effects on gut and blood sugar lasted two generations",
+          "summary": "In a Frontiers in Nutrition study from the Universidad de Chile, 47 mice drank plain water or water with sucralose or stevia at doses like people’s typical intake. Both sweeteners changed gut bacteria and markers of blood sugar control and inflammation, and some changes showed up in two later generations that never had the sweeteners. Sucralose had the longer-lasting effects. It’s a mouse study, so it doesn’t prove the same happens in people.",
+          "sourceName": "ScienceDaily (Frontiers)",
+          "sourceUrl": "https://www.sciencedaily.com/releases/2026/12/261203013104.htm",
+          "sourceDate": "2026-12-07"
+        },
+        {
+          "id": "fao-microplastics-pfas-food-report",
+          "category": "study",
+          "headline": "UN food agency says microplastics and PFAS are being found in food more often",
+          "summary": "A new report from the UN Food and Agriculture Organization says microplastics, nanoplastics, PFAS “forever chemicals,” and rare earth metals are increasingly detected in food. They get in through soil and water, into crops, livestock, and seafood. The FAO says the health risk at the levels found isn’t clear yet, and better testing is part of why we’re finding more. It also flagged AI diet advice and social media trends as new food-safety questions.",
+          "sourceName": "The Guardian",
+          "sourceUrl": "https://www.theguardian.com/world/2026/dec/10/microplastics-and-forever-chemicals-increasingly-detected-in-food-says-un-report",
+          "sourceDate": "2026-12-10"
+        }
+      ]
+    },
+    {
       "id": "2026-12-09",
       "date": "2026-12-09",
       "timezone": "America/Los_Angeles",

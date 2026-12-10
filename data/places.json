@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated": "2026-12-09",
+  "updated": "2026-12-10",
   "area": {
     "name": "Las Vegas and Henderson, Nevada",
     "center": [-115.14, 36.08],
@@ -8622,6 +8622,388 @@
           "url": "https://www.openstreetmap.org/copyright",
           "accessed": "2026-12-09",
           "note": "Way named Pizza Rock - Downtown at 201 North 3rd Street, Las Vegas, postcode 89101. The phone on that way is +1-702-385-0838. The website on that way is https://www.pizzarocklasvegas.com. The way’s opening hours are not the hours copied here."
+        }
+      ]
+    },
+    {
+      "id": "poma-venetian",
+      "name": "POMA at The Venetian",
+      "kind": "cafe",
+      "city": "Las Vegas",
+      "address": "3355 S Las Vegas Blvd, Las Vegas, NV 89109",
+      "lat": 36.1217073,
+      "lng": -115.1693352,
+      "website": "https://www.venetianlasvegas.com/dining/restaurants/poma.html",
+      "hoursNote": "Copied from the restaurant page on December 10, 2026: open daily from 7 a.m. to 7 p.m. The page’s structured data lists opening hours Monday–Sunday 07:00–19:00 for POMA at The Venetian Casino Floor, and it sets acceptsReservations to No. Hours change.",
+      "coordinateNote": "The pin is the OpenStreetMap relation named The Venetian Las Vegas at 3355 South Las Vegas Boulevard, Las Vegas, postcode 89109. The website on that relation is https://www.venetian.com/. The relation’s opening hours are 24/7. Those are not the hours copied from the POMA page. OpenStreetMap does not have a feature named POMA. The pin is the resort, not a separate door for the casino-floor counter.",
+      "summary": "POMA at The Venetian, a juice and smoothie counter. The restaurant page says it is open daily from 7 a.m. to 7 p.m. The page’s structured data names POMA at The Venetian Casino Floor at 3355 S Las Vegas Blvd, Las Vegas, NV 89109, and links the menu PDF. The menu names MCT oil on one smoothie and peanut butter and nut butter on others. Those lines are not a cooking fat for a kitchen, so the cafe stays unrated.",
+      "offerings": [
+        {
+          "name": "Strawberry Fields",
+          "basis": "official-menu",
+          "note": "Listed on the POMA menu: strawberries, almond milk, banana, avocado, dates, agave, coconut cream, and coconut topping. The line does not name a cooking fat.",
+          "sourceUrl": "https://www.venetianlasvegas.com/content/dam/vlvweb/restaurants/poma/menu.pdf"
+        },
+        {
+          "name": "Matcha Madness",
+          "basis": "official-menu",
+          "note": "Listed on the POMA menu: organic matcha, banana, avocado, green spirulina, organic oat milk, coconut cream, raw honey, vanilla collagen peptides, sea salt, and coconut topping. The line names raw honey. It does not name a cooking fat.",
+          "sourceUrl": "https://www.venetianlasvegas.com/content/dam/vlvweb/restaurants/poma/menu.pdf"
+        },
+        {
+          "name": "Green With Envy",
+          "basis": "official-menu",
+          "note": "Listed on the POMA menu: avocado, spinach, mango, pineapple, dates, ginger, almond milk, coconut H2O, moringa, green spirulina, maca superfood, agave, sea salt, and vanilla plant-based protein. The line does not name a cooking fat.",
+          "sourceUrl": "https://www.venetianlasvegas.com/content/dam/vlvweb/restaurants/poma/menu.pdf"
+        },
+        {
+          "name": "Choconut",
+          "basis": "official-menu",
+          "note": "Listed on the POMA menu: banana, organic cacao, peanut butter, dates, raw honey, tocos powder, almond milk, and cacao nibs. The line names peanut butter. That is not a cooking fat.",
+          "sourceUrl": "https://www.venetianlasvegas.com/content/dam/vlvweb/restaurants/poma/menu.pdf"
+        },
+        {
+          "name": "Operation Regeneration",
+          "basis": "official-menu",
+          "note": "Listed on the POMA menu: strawberries, dragon fruit, pineapple, banana, almond milk, agave, creatine, maca superfood, MCT oil, coconut cream, sea salt, and coconut topping. The line names MCT oil. That is one smoothie, not a claim about a fryer.",
+          "sourceUrl": "https://www.venetianlasvegas.com/content/dam/vlvweb/restaurants/poma/menu.pdf"
+        },
+        {
+          "name": "Basic “Bee”",
+          "basis": "official-menu",
+          "note": "Listed on the POMA menu: banana, strawberries, blueberries, pineapple, raw honey, coconut H2O, bee pollen, and coconut topping. The line names raw honey. It does not name a cooking fat.",
+          "sourceUrl": "https://www.venetianlasvegas.com/content/dam/vlvweb/restaurants/poma/menu.pdf"
+        },
+        {
+          "name": "Poma Bowl",
+          "basis": "official-menu",
+          "note": "Listed on the POMA menu under açaí bowls: soft serve açaí, housemade granola, banana, strawberries, blueberries, cacao nibs, goji berries, POMA nut butter, and date syrup. The line names POMA nut butter. That is not a cooking fat.",
+          "sourceUrl": "https://www.venetianlasvegas.com/content/dam/vlvweb/restaurants/poma/menu.pdf"
+        },
+        {
+          "name": "Desert Oasis Bowl",
+          "basis": "official-menu",
+          "note": "Listed on the POMA menu under açaí bowls: soft serve açaí, housemade granola, pineapple, banana, coconut shavings, pomegranate seeds, and date syrup. The line does not name a cooking fat.",
+          "sourceUrl": "https://www.venetianlasvegas.com/content/dam/vlvweb/restaurants/poma/menu.pdf"
+        },
+        {
+          "name": "Daily Greens with Ginger",
+          "basis": "official-menu",
+          "note": "Listed on the POMA menu under fresh-pressed juices. The line does not print a blend. The page says fresh-pressed juices are $8 each.",
+          "sourceUrl": "https://www.venetianlasvegas.com/content/dam/vlvweb/restaurants/poma/menu.pdf"
+        },
+        {
+          "name": "Strawberry Basil Probiotic Lemonade",
+          "basis": "official-menu",
+          "note": "Listed on the POMA menu under fresh-pressed juices. The line does not print a blend. The page says fresh-pressed juices are $8 each.",
+          "sourceUrl": "https://www.venetianlasvegas.com/content/dam/vlvweb/restaurants/poma/menu.pdf"
+        }
+      ],
+      "sourcedNotes": [
+        {
+          "id": "poma-venetian-named-fats-not-a-kitchen",
+          "kind": "menu-item",
+          "text": "The POMA menu names MCT oil in Operation Regeneration, peanut butter in Choconut, and POMA nut butter on the Poma Bowl. It names raw honey on several smoothies. Peanut butter and nut butter are not cooking fats. MCT oil is named on one smoothie. The menu does not name a fryer oil or one cooking fat for the counter.",
+          "fats": [],
+          "sourceUrl": "https://www.venetianlasvegas.com/content/dam/vlvweb/restaurants/poma/menu.pdf",
+          "accessed": "2026-12-10"
+        }
+      ],
+      "sources": [
+        {
+          "title": "POMA at The Venetian",
+          "url": "https://www.venetianlasvegas.com/dining/restaurants/poma.html",
+          "accessed": "2026-12-10",
+          "note": "Says POMA is open daily from 7 a.m. to 7 p.m. and links the menu PDF. The page’s structured data names POMA at The Venetian Casino Floor at 3355 S Las Vegas Blvd, Las Vegas, NV 89109, with hours Monday–Sunday 07:00–19:00, and sets acceptsReservations to No. The same structured data also lists a department named POMA at The Palazzo Casino Floor at 3325 S Las Vegas Blvd with the same hours and the same menu PDF. This entry is the Venetian department. The page does not print a POMA phone. The site footer lists resort reservation and concierge numbers, which are not copied here as this counter’s phone."
+        },
+        {
+          "title": "POMA menu",
+          "url": "https://www.venetianlasvegas.com/content/dam/vlvweb/restaurants/poma/menu.pdf",
+          "accessed": "2026-12-10",
+          "note": "The smoothies, bowls, and juices copied here are on this PDF. The restaurant page links it."
+        },
+        {
+          "title": "OpenStreetMap",
+          "url": "https://www.openstreetmap.org/copyright",
+          "accessed": "2026-12-10",
+          "note": "Relation named The Venetian Las Vegas at 3355 South Las Vegas Boulevard, Las Vegas, postcode 89109. The website on that relation is https://www.venetian.com/. The relation’s opening hours are 24/7. OpenStreetMap does not have a feature named POMA."
+        }
+      ]
+    },
+    {
+      "id": "pure-green-south-maryland",
+      "name": "Pure Green, South Maryland Parkway",
+      "kind": "cafe",
+      "city": "Las Vegas",
+      "address": "9850 S Maryland Pkwy Ste 9, Las Vegas, NV 89183",
+      "lat": 36.0108199,
+      "lng": -115.1340134,
+      "phone": "725-206-5673",
+      "website": "https://www.puregreenfranchise.com/nevada/las-vegas/",
+      "orderUrl": "https://order.puregreenfranchise.com/menu/?restaurantId=162",
+      "hoursNote": "Copied from the Las Vegas location page on December 10, 2026: Monday–Sunday 7 AM–8 PM, Pacific time. That page says holiday hours may vary. Hours change.",
+      "coordinateNote": "The pin is the OpenStreetMap way named PJO Insurance Brokerage. That way is tagged 9850 S Maryland Parkway #5, Las Vegas, postcode 89183. The phone on that way is +1 702-370-4799, and the website is https://pjobrokerage.com/nevada. Those are not Pure Green’s phone or site. Nominatim’s display name for the way places it on Ramhorn Canyon Street. OpenStreetMap does not have a feature named Pure Green. The location page says Pure Green is suite 9 at 9850 S Maryland Pkwy. The suite is from that page. The pin is not a separate door for suite 9.",
+      "summary": "Pure Green juice bar on South Maryland Parkway in Silverado Ranch. The location page gives this address, the phone, and daily hours, and it prints the smoothies, bowls, toasts, and juices. It names peanut butter and other nut butters in drinks and bowls. Peanut butter is not a cooking fat. The page does not name a cooking oil, so the cafe stays unrated.",
+      "offerings": [
+        {
+          "name": "Pure Green Smoothie",
+          "basis": "official-menu",
+          "note": "Listed on the Las Vegas location page: kale, spinach, mango, banana, pineapple, and coconut water. The line does not name a cooking fat.",
+          "sourceUrl": "https://www.puregreenfranchise.com/nevada/las-vegas/"
+        },
+        {
+          "name": "Pumpkin Spice Smoothie",
+          "basis": "official-menu",
+          "note": "Listed on the Las Vegas location page: pumpkin puree, pumpkin pie spice, grass-fed whey protein, banana, cashew butter, coconut butter, almond milk, and cinnamon. The line names cashew butter and coconut butter. It does not name a cooking oil.",
+          "sourceUrl": "https://www.puregreenfranchise.com/nevada/las-vegas/"
+        },
+        {
+          "name": "PB Power Blend Smoothie",
+          "basis": "official-menu",
+          "note": "Listed on the Las Vegas location page: almond milk, banana, blueberry, peanut butter, grass-fed whey protein, creatine, raw honey, and peanut butter swirl. The line names peanut butter. That is not a cooking fat.",
+          "sourceUrl": "https://www.puregreenfranchise.com/nevada/las-vegas/"
+        },
+        {
+          "name": "Pure Pitaya Bowl",
+          "basis": "official-menu",
+          "note": "Listed on the Las Vegas location page. Base: organic pitaya (dragon fruit), mango, pineapple, banana, and coconut water. Toppings: blueberries, strawberries, and hemp granola. The line does not name a cooking fat.",
+          "sourceUrl": "https://www.puregreenfranchise.com/nevada/las-vegas/"
+        },
+        {
+          "name": "Classic Avocado Smash Toast",
+          "basis": "official-menu",
+          "note": "Listed on the Las Vegas location page. The page prints the line as “Toasted sourdough, avocado, lemon, red.” and then “Pepper flakes, pink Himalayan salt.” The line does not name a cooking fat.",
+          "sourceUrl": "https://www.puregreenfranchise.com/nevada/las-vegas/"
+        },
+        {
+          "name": "Golden Girl",
+          "basis": "official-menu",
+          "note": "Listed on the Las Vegas location page under cold-pressed juice: turmeric, carrot, pineapple, lemon, and ginger. The line does not name a cooking fat.",
+          "sourceUrl": "https://www.puregreenfranchise.com/nevada/las-vegas/"
+        },
+        {
+          "name": "Pure Greens Apple, Lemon & Ginger",
+          "basis": "official-menu",
+          "note": "Listed on the Las Vegas location page under cold-pressed juice: apple, kale, spinach, cucumber, celery, zucchini, romaine, lemon, and ginger. The line does not name a cooking fat.",
+          "sourceUrl": "https://www.puregreenfranchise.com/nevada/las-vegas/"
+        },
+        {
+          "name": "Berry Wake-Up Oatmeal",
+          "basis": "official-menu",
+          "note": "Listed on the Las Vegas location page: organic steel-cut oats, blueberries, coconut flakes, raw honey, and hemp granola. The line names raw honey. It does not name a cooking fat.",
+          "sourceUrl": "https://www.puregreenfranchise.com/nevada/las-vegas/"
+        }
+      ],
+      "sourcedNotes": [
+        {
+          "id": "pure-green-maryland-butters-not-cooking-fat",
+          "kind": "menu-item",
+          "text": "The Las Vegas location page names peanut butter in the PB Power Blend smoothie, cashew butter and coconut butter in the Pumpkin Spice smoothie, and raw honey on several lines. Peanut butter is not a cooking fat. The page does not name a cooking oil.",
+          "fats": [],
+          "sourceUrl": "https://www.puregreenfranchise.com/nevada/las-vegas/",
+          "accessed": "2026-12-10"
+        }
+      ],
+      "sources": [
+        {
+          "title": "Pure Green Las Vegas",
+          "url": "https://www.puregreenfranchise.com/nevada/las-vegas/",
+          "accessed": "2026-12-10",
+          "note": "Prints 9850 S Maryland Pkwy Ste 9, Las Vegas, NV 89183, phone (725) 206-5673, and Monday–Sunday 7 AM–8 PM Pacific time. The dishes copied here are on this page. The page says the local menu snapshot was checked September 25, 2026."
+        },
+        {
+          "title": "Pure Green Las Vegas order menu",
+          "url": "https://order.puregreenfranchise.com/menu/?restaurantId=162",
+          "accessed": "2026-12-10",
+          "note": "Order link on the Las Vegas location page. The dishes copied here are from the location page, not from this order screen."
+        },
+        {
+          "title": "OpenStreetMap",
+          "url": "https://www.openstreetmap.org/copyright",
+          "accessed": "2026-12-10",
+          "note": "Way named PJO Insurance Brokerage, tagged 9850 S Maryland Parkway #5, Las Vegas, postcode 89183. The phone on that way is +1 702-370-4799. OpenStreetMap does not have a feature named Pure Green. Nominatim’s display name places the way on Ramhorn Canyon Street."
+        }
+      ]
+    },
+    {
+      "id": "partage",
+      "name": "Partage",
+      "kind": "restaurant",
+      "city": "Las Vegas",
+      "address": "3839 Spring Mountain Road, Las Vegas, NV 89102",
+      "lat": 36.1264368,
+      "lng": -115.1908959,
+      "phone": "702-582-5852",
+      "website": "https://partage.vegas/",
+      "hoursNote": "Copied from the menu page on December 10, 2026: Sunday and Monday closed. Tuesday–Saturday 5 pm–9 pm, last reservation at 8:30 pm. Hours change.",
+      "coordinateNote": "The pin is the address point Nominatim returns for 3839 Spring Mountain Road, postcode 89102. That hit is tied to the Spring Mountain Road way and is a small interpolated point, not a building outline. Nominatim places the point in Chinatown, Paradise. The menu page says Las Vegas, NV 89102. OpenStreetMap does not have a feature named Partage.",
+      "summary": "Partage, a modern French restaurant on Spring Mountain Road. The menu page gives this address, the phone, and the hours. It publishes 5-course, 7-course, and signature tasting menus and says each course comes as a surprise. The caviar add-on names crème fraîche. That is not a cooking fat for the kitchen, so the restaurant stays unrated.",
+      "offerings": [
+        {
+          "name": "5 Courses",
+          "basis": "official-menu",
+          "note": "Listed on the menu page at $130, about 1.5 hours: 2 appetizers, 1 seafood course, 1 meat course, and 1 dessert. The page says each course comes as a surprise and the menu changes every month. The line does not name a cooking fat.",
+          "sourceUrl": "https://partage.vegas/menu"
+        },
+        {
+          "name": "7 Courses",
+          "basis": "official-menu",
+          "note": "Listed on the menu page at $160, about 2.5 hours: 3 appetizers, 1 seafood course, 1 meat course, 1 cheese course, and 1 dessert. The page says each course comes as a surprise. The line does not name a cooking fat.",
+          "sourceUrl": "https://partage.vegas/menu"
+        },
+        {
+          "name": "Signature",
+          "basis": "official-menu",
+          "note": "Listed on the menu page at $210, about 3 hours: 3 appetizers, 1 foie gras signature, 1 seafood course, 1 signature course, 1 meat course, 1 cheese course, and 1 dessert. The line names foie gras. It does not name a cooking fat.",
+          "sourceUrl": "https://partage.vegas/menu"
+        },
+        {
+          "name": "Seared foie gras",
+          "basis": "official-menu",
+          "note": "Listed on the menu page as a tasting-menu add-on: seared foie gras with seasonal garnish, $33 per guest. The line does not name a cooking fat.",
+          "sourceUrl": "https://partage.vegas/menu"
+        },
+        {
+          "name": "Caviar",
+          "basis": "official-menu",
+          "note": "Listed on the menu page as a tasting-menu add-on: caviar served with blinis and crème fraîche, and truffle depending on the season, at market price. The line names crème fraîche. It does not name a cooking oil.",
+          "sourceUrl": "https://partage.vegas/menu"
+        }
+      ],
+      "sourcedNotes": [
+        {
+          "id": "partage-surprise-menu-no-kitchen-fat",
+          "kind": "menu-item",
+          "text": "The menu page says the 5-course, 7-course, and signature menus are surprise tasting menus that change every month, and that the kitchen cannot accommodate vegan, dairy-free, celiac, or garlic-and-onion-free diets. The caviar add-on names crème fraîche. The page does not name a cooking oil or one cooking fat for the kitchen.",
+          "fats": [],
+          "sourceUrl": "https://partage.vegas/menu",
+          "accessed": "2026-12-10"
+        }
+      ],
+      "sources": [
+        {
+          "title": "Partage",
+          "url": "https://partage.vegas/",
+          "accessed": "2026-12-10",
+          "note": "Calls Partage a modern French dining experience and repeats the Spring Mountain address, phone, and hours."
+        },
+        {
+          "title": "Partage menu",
+          "url": "https://partage.vegas/menu",
+          "accessed": "2026-12-10",
+          "note": "Prints 3839 Spring Mountain Road, Las Vegas, NV 89102, phone 702-582-5852, and the hours copied here. The courses copied here are on this page."
+        },
+        {
+          "title": "OpenStreetMap",
+          "url": "https://www.openstreetmap.org/copyright",
+          "accessed": "2026-12-10",
+          "note": "Nominatim address point for 3839 Spring Mountain Road, postcode 89102, tied to the Spring Mountain Road way. The hit is an interpolated point. Nominatim places it in Chinatown, Paradise. OpenStreetMap does not have a feature named Partage."
+        }
+      ]
+    },
+    {
+      "id": "joes-seafood-las-vegas",
+      "name": "Joe’s Seafood, Prime Steak & Stone Crab, Las Vegas",
+      "kind": "restaurant",
+      "city": "Las Vegas",
+      "address": "3500 Las Vegas Blvd S, Las Vegas, NV 89109",
+      "lat": 36.1190618,
+      "lng": -115.173594,
+      "phone": "702-792-9222",
+      "website": "https://www.joes.net/las-vegas",
+      "hoursNote": "The Las Vegas page and the menus page print the address and the phone under an HOURS heading. The loaded text on December 10, 2026 did not include opening and closing times. Hours change.",
+      "coordinateNote": "The pin is the OpenStreetMap node named The Escape Game Las Vegas at 3500 South Las Vegas Boulevard, Las Vegas, postcode 89109. The phone on that node is +1-702-710-8144, and the website is https://theescapegame.com/lasvegas/. Those are not Joe’s phone or site. Another node at the same street number is named The 3D Crystal. OpenStreetMap does not have a feature named Joe’s Seafood. The pin is not a separate door for the restaurant.",
+      "summary": "Joe’s Seafood, Prime Steak & Stone Crab in Las Vegas. The Las Vegas page gives this address and the phone. The all-day menu names butter on the scallops, the Dover sole, the green beans, and the asparagus, and herb oil on the branzino. Fried lines do not name a frying oil. Those lines are not one cooking fat for the kitchen, so the restaurant stays unrated.",
+      "offerings": [
+        {
+          "name": "Jumbo Shrimp Cocktail",
+          "basis": "official-menu",
+          "note": "Listed on the Las Vegas all-day menu under chilled appetizers. The line does not name a cooking fat.",
+          "sourceUrl": "https://www.joes.net/las-vegas/menus"
+        },
+        {
+          "name": "Fried Calamari",
+          "basis": "official-menu",
+          "note": "Listed on the Las Vegas all-day menu under warm appetizers. The line says fried. It does not name a frying oil.",
+          "sourceUrl": "https://www.joes.net/las-vegas/menus"
+        },
+        {
+          "name": "Joe’s Chopped Salad",
+          "basis": "official-menu",
+          "note": "Listed on the Las Vegas all-day menu: tomato, cucumber, carrot, black olives, feta, peanuts, and Joe’s vinaigrette. The line does not name a cooking fat.",
+          "sourceUrl": "https://www.joes.net/las-vegas/menus"
+        },
+        {
+          "name": "Butter-Poached Sea Scallops",
+          "basis": "official-menu",
+          "note": "Listed on the Las Vegas all-day menu. The name says butter-poached. That is one dish, not a claim about the rest of the kitchen.",
+          "sourceUrl": "https://www.joes.net/las-vegas/menus"
+        },
+        {
+          "name": "Pan Sautéed Branzino",
+          "basis": "official-menu",
+          "note": "Listed on the Las Vegas all-day menu with herb oil and caramelized lemon. The line says herb oil. It does not say which oil that is.",
+          "sourceUrl": "https://www.joes.net/las-vegas/menus"
+        },
+        {
+          "name": "Dover Sole",
+          "basis": "official-menu",
+          "note": "Listed on the Las Vegas all-day menu with brown butter sauce. The line names brown butter. That is one dish, not a claim about the fryer.",
+          "sourceUrl": "https://www.joes.net/las-vegas/menus"
+        },
+        {
+          "name": "Colorado Lamb Chops",
+          "basis": "official-menu",
+          "note": "Listed on the Las Vegas all-day menu with mint chimichurri. The line does not name a cooking fat.",
+          "sourceUrl": "https://www.joes.net/las-vegas/menus"
+        },
+        {
+          "name": "Joe’s Fried Chicken",
+          "basis": "official-menu",
+          "note": "Listed on the Las Vegas all-day menu. The line says fried. It does not name a frying oil.",
+          "sourceUrl": "https://www.joes.net/las-vegas/menus"
+        },
+        {
+          "name": "Sautéed Green Beans",
+          "basis": "official-menu",
+          "note": "Listed on the Las Vegas all-day menu with garlic butter and lemon zest. The line names garlic butter. That is one side, not a claim about the kitchen.",
+          "sourceUrl": "https://www.joes.net/las-vegas/menus"
+        },
+        {
+          "name": "Jumbo Asparagus",
+          "basis": "official-menu",
+          "note": "Listed on the Las Vegas all-day menu: steamed or fried, lemon butter. The line says fried and does not name a frying oil. It names lemon butter.",
+          "sourceUrl": "https://www.joes.net/las-vegas/menus"
+        }
+      ],
+      "sourcedNotes": [
+        {
+          "id": "joes-las-vegas-named-butters-fryer-unnamed",
+          "kind": "menu-item",
+          "text": "The Las Vegas all-day menu names butter on the butter-poached sea scallops, brown butter on the Dover sole, garlic butter on the sautéed green beans, and lemon butter on the jumbo asparagus. It says the branzino is served with herb oil and does not say which oil that is. It says the calamari, the asparagus, and Joe’s fried chicken are fried, and it does not name a frying oil. A steak add-on is named bone marrow butter, and the char-broiled beef tenderloin sandwich is listed with Matre D’Butter, which is the page’s spelling. The menu does not name one cooking fat for the kitchen.",
+          "fats": [],
+          "sourceUrl": "https://www.joes.net/las-vegas/menus",
+          "accessed": "2026-12-10"
+        }
+      ],
+      "sources": [
+        {
+          "title": "Joe’s Seafood, Prime Steak & Stone Crab, Las Vegas",
+          "url": "https://www.joes.net/las-vegas",
+          "accessed": "2026-12-10",
+          "note": "Prints 3500 Las Vegas Blvd S, Las Vegas, NV 89109, and phone (702) 792-9222. The page has an HOURS heading. The loaded text did not include opening and closing times."
+        },
+        {
+          "title": "Joe’s Las Vegas menus",
+          "url": "https://www.joes.net/las-vegas/menus",
+          "accessed": "2026-12-10",
+          "note": "The dishes copied here are on the all-day menu. The page repeats 3500 Las Vegas Blvd S, Las Vegas, NV 89109, and phone (702) 792-9222."
+        },
+        {
+          "title": "OpenStreetMap",
+          "url": "https://www.openstreetmap.org/copyright",
+          "accessed": "2026-12-10",
+          "note": "Node named The Escape Game Las Vegas at 3500 South Las Vegas Boulevard, Las Vegas, postcode 89109. The phone on that node is +1-702-710-8144. Another node at the same street number is named The 3D Crystal. OpenStreetMap does not have a feature named Joe’s Seafood."
         }
       ]
     }

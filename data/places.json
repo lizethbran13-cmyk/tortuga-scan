@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated": "2026-12-10",
+  "updated": "2026-12-11",
   "area": {
     "name": "Las Vegas and Henderson, Nevada",
     "center": [-115.14, 36.08],
@@ -9004,6 +9004,324 @@
           "url": "https://www.openstreetmap.org/copyright",
           "accessed": "2026-12-10",
           "note": "Node named The Escape Game Las Vegas at 3500 South Las Vegas Boulevard, Las Vegas, postcode 89109. The phone on that node is +1-702-710-8144. Another node at the same street number is named The 3D Crystal. OpenStreetMap does not have a feature named Joe’s Seafood."
+        }
+      ]
+    },
+    {
+      "id": "toastique-henderson",
+      "name": "Toastique Henderson",
+      "kind": "cafe",
+      "city": "Henderson",
+      "address": "665 S Green Valley Pkwy #140, Henderson, NV 89052",
+      "lat": 36.0036355,
+      "lng": -115.0837531,
+      "phone": "702-685-7851",
+      "website": "https://toastique.com/pages/henderson",
+      "hoursNote": "Copied from the Henderson page on December 11, 2026: Monday–Sunday 7:00 AM–4:00 PM. Hours change.",
+      "coordinateNote": "The pin is the OpenStreetMap way named Toastique at 665 South Green Valley Parkway, Henderson, postcode 89052. That way does not list a suite, a phone, a website, or opening hours. The Henderson page says suite 140 and prints the phone and the hours. The pin is that cafe way.",
+      "summary": "Toastique cafe on South Green Valley Parkway in Henderson. The location page gives this address, the phone, and daily hours, and says the menu features gourmet toasts, smoothies, cold-pressed juices, smoothie bowls, coffee, and espresso. It also says protein waffles are on the permanent menu. The dish lines are on the brand nutrition page. That page names chili oil on Avocado Smash and olive oil on a few toasts. Those lines are not one cooking fat for the kitchen, so the cafe stays unrated.",
+      "offerings": [
+        {
+          "name": "Avocado Smash",
+          "basis": "official-menu",
+          "note": "Listed on the Toastique nutrition page: avocado with watermelon radish, marinated tomatoes and onions, chili oil, a pinch of Maldon salt, and microgreens on multigrain toast. The page says it can be served vegan and gluten-free upon request. The line names chili oil. It does not say what that oil is.",
+          "sourceUrl": "https://toastique.com/pages/nutritional-information"
+        },
+        {
+          "name": "Greek",
+          "basis": "official-menu",
+          "note": "Listed on the Toastique nutrition page: hummus, arugula, marinated tomatoes and onions, cucumber, red onion, kalamata olives, feta, paprika, and a lemon twist on rustico toast. The page says it can be served vegan and gluten-free upon request. The line does not name a cooking fat.",
+          "sourceUrl": "https://toastique.com/pages/nutritional-information"
+        },
+        {
+          "name": "3 Cheese Italian",
+          "basis": "official-menu",
+          "note": "Listed on the Toastique nutrition page: prosciutto, melted Swiss and fontina cheese with roasted garlic onion jam, topped with dressed arugula, Maldon salt, olive oil, and balsamic glaze on jalapeño cheddar toast. The line names olive oil. That is one toast, not a claim about the kitchen.",
+          "sourceUrl": "https://toastique.com/pages/nutritional-information"
+        },
+        {
+          "name": "Tomato Burrata",
+          "basis": "official-menu",
+          "note": "Listed on the Toastique nutrition page: herbed ricotta, pesto, tomatoes, burrata, basil, olive oil, Maldon salt, pepper, and balsamic glaze on rustico toast. The line names olive oil. That is one toast, not a claim about the kitchen.",
+          "sourceUrl": "https://toastique.com/pages/nutritional-information"
+        },
+        {
+          "name": "PB Crunch",
+          "basis": "official-menu",
+          "note": "Listed on the Toastique nutrition page: honey roasted peanut butter, bananas, strawberries, blueberries, berry jam, granola, peanuts, honey drizzle, and mint on walnut raisin toast. The line names peanut butter and honey. Peanut butter is not a cooking fat.",
+          "sourceUrl": "https://toastique.com/pages/nutritional-information"
+        },
+        {
+          "name": "Protein Waffle",
+          "basis": "official-menu",
+          "note": "The Henderson page says protein waffles are on the permanent menu. The nutrition page lists the waffle mix as oats, egg, vanilla Greek yogurt, vanilla protein, baking powder, vanilla extract, and cinnamon, topped with bananas, strawberries, coconut flakes, cacao nibs, and coconut whip, with a choice of drizzle. It says the nutrition facts are based on a maple syrup drizzle. The allergen table for this item says seed oils are not present. That is one item, not a claim about the kitchen.",
+          "sourceUrl": "https://toastique.com/pages/nutritional-information"
+        },
+        {
+          "name": "Açaí",
+          "basis": "official-menu",
+          "note": "Listed on the Toastique nutrition page under bowls: a blend of açaí, strawberry, blueberry, banana, and cold-pressed apple juice, topped with cacao nibs, strawberries, blueberries, banana, granola, and a honey drizzle. The line names honey. It does not name a cooking fat.",
+          "sourceUrl": "https://toastique.com/pages/nutritional-information"
+        },
+        {
+          "name": "Green Machine",
+          "basis": "official-menu",
+          "note": "Listed on the Toastique nutrition page as a 16 oz smoothie: banana, mango, pineapple, spinach, kale, hemp seed, flax seed, coconut water, and lime. The line does not name a cooking fat.",
+          "sourceUrl": "https://toastique.com/pages/nutritional-information"
+        },
+        {
+          "name": "Balance",
+          "basis": "official-menu",
+          "note": "Listed on the Toastique nutrition page as an 8 oz cold-pressed juice: celery, cucumber, apple, kale, romaine, spinach, parsley, lemon, and ginger. The line does not name a cooking fat.",
+          "sourceUrl": "https://toastique.com/pages/nutritional-information"
+        },
+        {
+          "name": "Immunity+",
+          "basis": "official-menu",
+          "note": "Listed on the Toastique nutrition page under wellness shots: turmeric, ginger, lemon, and black pepper. The line does not name a cooking fat.",
+          "sourceUrl": "https://toastique.com/pages/nutritional-information"
+        }
+      ],
+      "sourcedNotes": [
+        {
+          "id": "toastique-henderson-named-oils-not-a-kitchen",
+          "kind": "menu-item",
+          "text": "The Toastique nutrition page names chili oil on Avocado Smash and olive oil on the 3 Cheese Italian and the Tomato Burrata. It does not say what the chili oil is. It names peanut butter and honey on PB Crunch. Peanut butter is not a cooking fat. The allergen table for the Protein Waffle says seed oils are not present on that item. The Henderson page says the cafe serves gourmet toasts, smoothies, cold-pressed juices, smoothie bowls, coffee, espresso, and protein waffles, and it does not name one cooking fat for the kitchen.",
+          "fats": [],
+          "sourceUrl": "https://toastique.com/pages/nutritional-information",
+          "accessed": "2026-12-11"
+        }
+      ],
+      "sources": [
+        {
+          "title": "Toastique Henderson",
+          "url": "https://toastique.com/pages/henderson",
+          "accessed": "2026-12-11",
+          "note": "Prints 665 S Green Valley Pkwy #140, Henderson, NV 89052, phone (702) 685-7851, and Monday–Sunday 7:00 AM–4:00 PM. Says the menu features gourmet toasts, smoothies, cold-pressed juices, smoothie bowls, coffee, and espresso, and that protein waffles are on the permanent menu. The page says that waffle can be seen on in-store menu boards, printed menus, and table-top displays. It does not reprint the other dish lines."
+        },
+        {
+          "title": "Toastique nutritional information",
+          "url": "https://toastique.com/pages/nutritional-information",
+          "accessed": "2026-12-11",
+          "note": "The toasts, waffle, bowl, smoothie, juice, and shot copied here are on this page, with the ingredient lines quoted in the offerings."
+        },
+        {
+          "title": "OpenStreetMap",
+          "url": "https://www.openstreetmap.org/copyright",
+          "accessed": "2026-12-11",
+          "note": "Way named Toastique at 665 South Green Valley Parkway, Henderson, postcode 89052. The way does not list a suite, a phone, a website, or opening hours."
+        }
+      ]
+    },
+    {
+      "id": "torino-cafe-henderson",
+      "name": "Torino Cafe",
+      "kind": "cafe",
+      "city": "Henderson",
+      "address": "10604 S. Eastern Ave, Suite A, Henderson, NV 89052",
+      "lat": 35.9992281,
+      "lng": -115.1040070,
+      "phone": "702-659-6975",
+      "website": "https://torinocafelv.com/",
+      "hoursNote": "Copied from the menu page on December 11, 2026: open daily 7 AM to 3 PM. The homepage prints the same hours. Hours change.",
+      "coordinateNote": "The pin is the OpenStreetMap address node for 10604 South Eastern Avenue, Henderson, postcode 89052. That node has no name, phone, or website. OpenStreetMap does not have a feature named Torino Cafe. The suite A is from the cafe’s pages. The pin is the address point, not a building outline.",
+      "summary": "Torino Cafe, an Italian cafe on South Eastern Avenue in Henderson. The menu page gives this address, the phone, and the hours. It names extra virgin olive oil on the Parma panini, the Gobbo salad, and the Caprese salad. The homepage says the Bicerin layers chocolate, espresso, and whipped cream. Those lines are not one cooking fat for the kitchen, so the cafe stays unrated.",
+      "offerings": [
+        {
+          "name": "Parma",
+          "basis": "official-menu",
+          "note": "Listed on the menu page under Italian panini: prosciutto di Parma, Fior di Latte mozzarella, sun-dried tomato, arugula, and extra virgin olive oil. The line names extra virgin olive oil. That is one panini, not a claim about the kitchen.",
+          "sourceUrl": "https://torinocafelv.com/pages/menus"
+        },
+        {
+          "name": "Italia",
+          "basis": "official-menu",
+          "note": "Listed on the menu page under Italian panini: Fior di Latte mozzarella, tomato, and pesto. The line does not name a cooking fat.",
+          "sourceUrl": "https://torinocafelv.com/pages/menus"
+        },
+        {
+          "name": "Cotto e Formaggio",
+          "basis": "official-menu",
+          "note": "Listed on the menu page under Italian panini: ham, Swiss cheese, cetriolini, and mayo. The line names mayo. That is not a cooking fat for the kitchen.",
+          "sourceUrl": "https://torinocafelv.com/pages/menus"
+        },
+        {
+          "name": "Calabria",
+          "basis": "official-menu",
+          "note": "Listed on the menu page under Italian panini: spicy salami, ’nduja spread, bell peppers, Calabrian chili, and cheese. The line does not name a cooking fat.",
+          "sourceUrl": "https://torinocafelv.com/pages/menus"
+        },
+        {
+          "name": "Crin Porchetta",
+          "basis": "official-menu",
+          "note": "Listed on the menu page under Italian panini: roasted pork, caramelized onions, provolone, giardiniera, and arugula. The line does not name a cooking fat.",
+          "sourceUrl": "https://torinocafelv.com/pages/menus"
+        },
+        {
+          "name": "Avocado Toast Torino",
+          "basis": "official-menu",
+          "note": "Listed on the menu page under Italian panini: smashed avocado, roasted tomatoes, and boiled eggs. The line does not name a cooking fat.",
+          "sourceUrl": "https://torinocafelv.com/pages/menus"
+        },
+        {
+          "name": "Gobbo Salad",
+          "basis": "official-menu",
+          "note": "Listed on the menu page: bresaola, arugula, Parmigiano, extra virgin olive oil, and lemon. The line names extra virgin olive oil. That is one salad, not a claim about the kitchen.",
+          "sourceUrl": "https://torinocafelv.com/pages/menus"
+        },
+        {
+          "name": "Caprese Salad",
+          "basis": "official-menu",
+          "note": "Listed on the menu page: Fior di Latte mozzarella, tomato, extra virgin olive oil, and pesto. The line names extra virgin olive oil. That is one salad, not a claim about the kitchen.",
+          "sourceUrl": "https://torinocafelv.com/pages/menus"
+        },
+        {
+          "name": "Granata Beets Salad",
+          "basis": "official-menu",
+          "note": "Listed on the menu page: arugula, red and yellow beets, ricotta, nut crumble, and citrus vinaigrette. The line does not name a cooking fat.",
+          "sourceUrl": "https://torinocafelv.com/pages/menus"
+        },
+        {
+          "name": "Bicerin",
+          "basis": "official-menu",
+          "note": "Listed on the menu page under Italian coffee as Bicerin (Signature). The homepage says the Bicerin layers rich chocolate, espresso, and whipped cream. The line names whipped cream. It does not name a cooking oil.",
+          "sourceUrl": "https://torinocafelv.com/"
+        }
+      ],
+      "sourcedNotes": [
+        {
+          "id": "torino-cafe-evoo-on-dishes-not-a-kitchen",
+          "kind": "menu-item",
+          "text": "The menu page names extra virgin olive oil on the Parma panini, the Gobbo salad, and the Caprese salad. It names mayo on the Cotto e Formaggio panini. Mayo is not a cooking fat. The homepage says the Bicerin layers chocolate, espresso, and whipped cream. The pages do not name a fryer oil or one cooking fat for the kitchen.",
+          "fats": [],
+          "sourceUrl": "https://torinocafelv.com/pages/menus",
+          "accessed": "2026-12-11"
+        }
+      ],
+      "sources": [
+        {
+          "title": "Torino Cafe",
+          "url": "https://torinocafelv.com/",
+          "accessed": "2026-12-11",
+          "note": "Calls the shop Torino Cafe and Torino Cafè. Prints 10604 S. Eastern Ave, Suite A, Henderson, NV 89052, phone (702) 659-6975, and open daily 7 AM to 3 PM. Says the Bicerin layers rich chocolate, espresso, and whipped cream."
+        },
+        {
+          "title": "Torino Cafe menu",
+          "url": "https://torinocafelv.com/pages/menus",
+          "accessed": "2026-12-11",
+          "note": "Prints 10604 S. Eastern Ave, Suite A, Henderson NV 89052, phone (702) 659-6975, and open daily 7 AM to 3 PM. The panini and salads copied here are on this page."
+        },
+        {
+          "title": "OpenStreetMap",
+          "url": "https://www.openstreetmap.org/copyright",
+          "accessed": "2026-12-11",
+          "note": "Address node for 10604 South Eastern Avenue, Henderson, postcode 89052. The node has no name, phone, or website. OpenStreetMap does not have a feature named Torino Cafe."
+        }
+      ]
+    },
+    {
+      "id": "sw-steakhouse",
+      "name": "SW Steakhouse",
+      "kind": "restaurant",
+      "city": "Las Vegas",
+      "address": "3131 S Las Vegas Blvd, Las Vegas, NV 89109",
+      "lat": 36.1262145,
+      "lng": -115.1669146,
+      "phone": "702-770-3325",
+      "website": "https://www.wynnlasvegas.com/dining/fine-dining/sw-steakhouse",
+      "hoursNote": "Copied from the restaurant page on December 11, 2026: Sunday–Thursday 5:30 p.m.–10 p.m. Friday and Saturday 5:30 p.m.–10:30 p.m. The menu page prints the address, the phone, and an hours list for each day. Hours change.",
+      "coordinateNote": "The pin is the OpenStreetMap node named SW Steakhouse. Nominatim places that node on Wynn South Gate in Paradise, postcode 89109. The website on that node is https://www.wynnlasvegas.com/. The node does not have a house number or a phone. The menu page prints 3131 S Las Vegas Blvd, Las Vegas, NV 89109, and phone (702) 770-3325. The restaurant page says SW is inside Wynn Las Vegas. The pin is the restaurant node, not the resort’s street-number door.",
+      "summary": "SW Steakhouse at Wynn Las Vegas. The menu page gives this address and the phone. It names Dijon butter on the short rib ravioli, Calabrian chili butter on the grilled tiger prawns, orange-tarragon butter on the broiled red king crab, butter on the butter-poached Maine lobster, and café de Paris butter on the braised short rib. Those lines are not one cooking fat for the kitchen, so the restaurant stays unrated.",
+      "offerings": [
+        {
+          "name": "Maryland Blue Crab Cake",
+          "basis": "official-menu",
+          "note": "Listed on the main menu: mango and cucumber slaw, Anaheim chili, and smoked paprika aïoli. The line does not name a cooking fat.",
+          "sourceUrl": "https://www.wynnlasvegas.com/menus/sw-steakhouse/main"
+        },
+        {
+          "name": "Short Rib Ravioli",
+          "basis": "official-menu",
+          "note": "Listed on the main menu: Dijon butter sauce, parmesan, and crispy horseradish. The line names Dijon butter. That is one dish, not a claim about the kitchen.",
+          "sourceUrl": "https://www.wynnlasvegas.com/menus/sw-steakhouse/main"
+        },
+        {
+          "name": "Grilled Tiger Prawns",
+          "basis": "official-menu",
+          "note": "Listed on the main menu: labneh sauce and Calabrian chili butter. The line names Calabrian chili butter. That is one dish, not a claim about the kitchen.",
+          "sourceUrl": "https://www.wynnlasvegas.com/menus/sw-steakhouse/main"
+        },
+        {
+          "name": "SW Chopped Salad",
+          "basis": "official-menu",
+          "note": "Listed on the main menu: avocado, crisp potatoes, and Dijon vinaigrette. The line does not name a cooking fat.",
+          "sourceUrl": "https://www.wynnlasvegas.com/menus/sw-steakhouse/main"
+        },
+        {
+          "name": "Grass-Fed Filet Mignon",
+          "basis": "official-menu",
+          "note": "Listed on the main menu under prime cut steaks: 8 oz, Imperial Valley, California. The line says grass-fed. It does not name a cooking fat.",
+          "sourceUrl": "https://www.wynnlasvegas.com/menus/sw-steakhouse/main"
+        },
+        {
+          "name": "Grazing Star Ranch Wagyu",
+          "basis": "official-menu",
+          "note": "Listed on the main menu under American Wagyu. The page says Grazing Star is a family-owned ranch in Freedom, Wyoming, raising 100% full-blood grass-fed Japanese Wagyu, exclusively offered at Wynn Las Vegas, and that guests should inquire about daily cuts. The line does not name a cooking fat.",
+          "sourceUrl": "https://www.wynnlasvegas.com/menus/sw-steakhouse/main"
+        },
+        {
+          "name": "Broiled Red King Crab",
+          "basis": "official-menu",
+          "note": "Listed on the main menu with orange-tarragon butter. The line names orange-tarragon butter. That is one dish, not a claim about the kitchen.",
+          "sourceUrl": "https://www.wynnlasvegas.com/menus/sw-steakhouse/main"
+        },
+        {
+          "name": "Butter Poached Maine Lobster",
+          "basis": "official-menu",
+          "note": "Listed on the main menu: roasted garlic and cauliflower purée, lobster glace. The name says butter poached. That is one dish, not a claim about the kitchen.",
+          "sourceUrl": "https://www.wynnlasvegas.com/menus/sw-steakhouse/main"
+        },
+        {
+          "name": "Mishima Ranch Braised Short Rib",
+          "basis": "official-menu",
+          "note": "Listed on the main menu: sunchokes, caramelized shallots, and café de Paris butter. The line names café de Paris butter. That is one dish, not a claim about the kitchen.",
+          "sourceUrl": "https://www.wynnlasvegas.com/menus/sw-steakhouse/main"
+        },
+        {
+          "name": "Chocolate Chip Cookie Soufflé",
+          "basis": "official-menu",
+          "note": "Listed on the main menu under desserts: vanilla anglaise, brown butter cookie, and vanilla ice cream. The line names brown butter in the cookie. That is one dessert, not a claim about the kitchen.",
+          "sourceUrl": "https://www.wynnlasvegas.com/menus/sw-steakhouse/main"
+        }
+      ],
+      "sourcedNotes": [
+        {
+          "id": "sw-steakhouse-named-butters-not-a-kitchen",
+          "kind": "menu-item",
+          "text": "The main menu names Dijon butter on the short rib ravioli, Calabrian chili butter on the grilled tiger prawns, orange-tarragon butter on the broiled red king crab, butter in the name of the butter-poached Maine lobster, café de Paris butter on the Mishima Ranch braised short rib, and brown butter in the chocolate chip cookie soufflé. The American Wagyu introduction says the meat has a rich and buttery flavor. That sentence is about the beef, not a cooking fat. The grass-fed filet and the Grazing Star line name grass-fed beef and do not name a cooking oil. The menu does not name a fryer oil or one cooking fat for the kitchen.",
+          "fats": [],
+          "sourceUrl": "https://www.wynnlasvegas.com/menus/sw-steakhouse/main",
+          "accessed": "2026-12-11"
+        }
+      ],
+      "sources": [
+        {
+          "title": "SW Steakhouse",
+          "url": "https://www.wynnlasvegas.com/dining/fine-dining/sw-steakhouse",
+          "accessed": "2026-12-11",
+          "note": "Says SW Steakhouse is inside Wynn Las Vegas, next to PISCES and Bar Parasol, and prints phone +1 (702) 770-3325. Hours on the page: Sunday–Thursday 5:30 p.m.–10 p.m., Friday and Saturday 5:30 p.m.–10:30 p.m. The resort footer prints Wynn and Encore Las Vegas at 3131 Las Vegas Blvd. Las Vegas, NV 89109."
+        },
+        {
+          "title": "SW Steakhouse main menu",
+          "url": "https://www.wynnlasvegas.com/menus/sw-steakhouse/main",
+          "accessed": "2026-12-11",
+          "note": "The dishes copied here are on this menu. The contact block prints (702) 770-3325 and 3131 S Las Vegas Blvd, Las Vegas, NV 89109, and lists hours for each day."
+        },
+        {
+          "title": "OpenStreetMap",
+          "url": "https://www.openstreetmap.org/copyright",
+          "accessed": "2026-12-11",
+          "note": "Node named SW Steakhouse. Nominatim places it on Wynn South Gate in Paradise, postcode 89109. The website on that node is https://www.wynnlasvegas.com/. The node does not have a house number or a phone."
         }
       ]
     }

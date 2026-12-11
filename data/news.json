@@ -5,6 +5,69 @@
   "editorial": "Dial down FDA recall items unless they clearly affect people using this app, for example a product sold in Nevada or a nationally relevant clean-living product. Prefer clean-product launches, studies, and clean-living policy news.",
   "reports": [
     {
+      "id": "2026-12-11",
+      "date": "2026-12-11",
+      "timezone": "America/Los_Angeles",
+      "title": "Friday, December 11, 2026",
+      "dek": "Just Ice Tea brings organic cold-brew Awaken teas to Whole Foods, Lorissa’s adds an organic chili crisp chicken stick, a big Taiwan study ties a sweets-and-processed-food diet to higher death risk, UPF and Crohn’s risk may hinge on gut bacteria, sugary and diet drinks are linked to sepsis, and school meal comments are due January 4.",
+      "items": [
+        {
+          "id": "just-ice-tea-awaken-whole-foods",
+          "category": "launch",
+          "headline": "Just Ice Tea launches Awaken, organic cold-brew teas with caffeine, at Whole Foods",
+          "summary": "Just Ice Tea, from Honest Tea co-founder Seth Goldman and chef Spike Mendelsohn, released Awaken: ready-to-drink cold-brew teas made from organic yerba mate, green tea, and white tea, with 120 mg of caffeine per can (about two espresso shots). Flavors are Strawberry Spark, Tropical Takeoff, and Honeydew Lime Lift. The brand says they use organic fruit juice and no artificial sweeteners, and they’re Fair Trade certified. Sold nationwide only at Whole Foods (so Las Vegas-area stores should get it), suggested $3.29 per 12 oz can. Heads up: that’s a lot of caffeine, not a kids’ drink. Tortuga hasn’t graded a barcode yet.",
+          "sourceName": "Progressive Grocer",
+          "sourceUrl": "https://progressivegrocer.com/just-ice-tea-awaken-organic-cold-brew-teas",
+          "sourceDate": "2026-12-08"
+        },
+        {
+          "id": "lorissas-chili-crisp-chicken-stick",
+          "category": "launch",
+          "headline": "Lorissa’s adds an organic Chili Crisp Seasoned Chicken meat stick",
+          "summary": "Lorissa’s Organic Snacks added a Chili Crisp Seasoned Chicken stick next to its beef and turkey sticks. The brand says it’s USDA Organic, certified free of the top nine allergens, naturally fermented, and has zero sugar. For now it’s at select Hy-Vee stores and Hy-Vee.com, which means it isn’t on Nevada shelves yet. Tortuga hasn’t graded it.",
+          "sourceName": "Tribeca Curations",
+          "sourceUrl": "https://tribecacurations.com/news/lorissa-s-organic-snacks-chili-crisp-seasoned-chicken-organic-meat-sticks",
+          "sourceDate": "2026-12-01"
+        },
+        {
+          "id": "taiwan-processed-food-pattern-mortality",
+          "category": "study",
+          "headline": "Big Taiwan study: a diet heavy in sweets, instant noodles, and processed food went with higher death risk",
+          "summary": "Researchers followed 258,641 adults from Taiwan’s MJ Health checkup database (average age 39) for a median of about 18 years. They sorted people into four eating patterns. Among people without high blood pressure, stroke, or heart disease, the pattern built around sweets, instant noodles, and processed foods had about 13% higher risk of dying from any cause than a usual diet. Published December 11 in the International Journal of Public Health. It’s observational, so it shows a link, not proof.",
+          "sourceName": "International Journal of Public Health",
+          "sourceUrl": "https://www.ssph-journal.org/journals/international-journal-of-public-health/articles/10.3389/ijph.2026.1610211/full",
+          "sourceDate": "2026-12-11"
+        },
+        {
+          "id": "upf-crohns-first-degree-relatives",
+          "category": "study",
+          "headline": "Ultra-processed food and Crohn’s risk may depend on your gut bacteria",
+          "summary": "A study of 2,336 healthy relatives of people with Crohn’s disease (the GEM Project) found that ultra-processed food overall wasn’t tied to who later got Crohn’s. But more UPF went with lower gut microbe diversity, signs of immune activation in the blood, and fewer antioxidant compounds. In an exploratory look, people carrying a gut microbe called Marvinbryantia did show higher Crohn’s risk with more UPF. Published December 9 in Gut Microbes. Early, mixed findings, worth watching.",
+          "sourceName": "Gut Microbes (Taylor & Francis)",
+          "sourceUrl": "https://www.tandfonline.com/doi/full/10.1080/19490976.2026.2773830",
+          "sourceDate": "2026-12-09"
+        },
+        {
+          "id": "sweetened-drinks-sepsis-uk-biobank",
+          "category": "study",
+          "headline": "More than one sugary or diet drink a day went with higher sepsis risk; real juice went the other way",
+          "summary": "Using UK Biobank data on 199,085 adults, researchers found that drinking more than one sugar-sweetened drink a day went with about 15% higher risk of sepsis, and more than one artificially sweetened drink a day with about 20% higher risk. Natural juice was linked to slightly lower risk. When they accounted for competing risks, only the artificially sweetened drinks stayed significant. It’s an association study, not proof of cause.",
+          "sourceName": "EM consulte (journal abstract)",
+          "sourceUrl": "https://www.em-consulte.com/article/1856963",
+          "sourceDate": "2026-12-06"
+        },
+        {
+          "id": "usda-school-meals-comments-jan-4",
+          "category": "policy",
+          "headline": "Comments on USDA’s new school meal rules are due January 4, 2027",
+          "summary": "USDA’s proposed school meal rule, published in the Federal Register on December 4, would line school meals up with the 2025–2030 Dietary Guidelines: more protein and whole foods, less added sugar and highly processed food, and no deep-fat frying. USDA specifically asks how “highly processed foods” should be defined. Public comments close January 4, 2027. Schools and some experts have raised cost concerns.",
+          "sourceName": "Federal Register (USDA)",
+          "sourceUrl": "https://www.federalregister.gov/documents/2026/12/04/2026-24643/proposed-rule-child-nutrition-programs-aligning-program-requirements-with-the-2025-2030-dietary",
+          "sourceDate": "2026-12-04"
+        }
+      ]
+    },
+    {
       "id": "2026-12-10",
       "date": "2026-12-10",
       "timezone": "America/Los_Angeles",

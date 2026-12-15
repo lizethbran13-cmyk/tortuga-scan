@@ -5,6 +5,75 @@
   "editorial": "Dial down FDA recall items unless they clearly affect people using this app, for example a product sold in Nevada or a nationally relevant clean-living product. Prefer clean-product launches, studies, and clean-living policy news.",
   "reports": [
     {
+      "id": "2026-12-15",
+      "date": "2026-12-15",
+      "timezone": "America/Los_Angeles",
+      "title": "Tuesday, December 15, 2026",
+      "dek": "A single-ingredient macadamia cooking oil heads to Sprouts nationwide, noosa launches kids’ yogurt tubes with no artificial dyes, SAMBAZON puts organic açaí bowl minis in Target freezers, a big Harvard study says diet quality matters more than processing level, West Virginia fights to revive its dye ban in court, and FDA clears a fermented sweet protein.",
+      "items": [
+        {
+          "id": "jindilli-macadamia-cooking-oil-sprouts",
+          "category": "launch",
+          "headline": "Jindilli Farms brings a single-ingredient macadamia cooking oil to Sprouts nationwide",
+          "summary": "Jindilli Farms, the family behind Milkadamia, is putting its Macadamia Cooking Oil in more than 500 Sprouts stores nationwide in late December. It’s one ingredient: Australian-grown macadamias. The brand pitches it for high-heat cooking, roasting, baking, and drizzling. It’s a nut oil, not a seed oil, so it’s a possible swap for canola or vegetable oil. Sprouts has Las Vegas and Henderson stores, so it should show up locally. Tortuga hasn’t graded a barcode yet.",
+          "sourceName": "Foodbevy",
+          "sourceUrl": "https://www.foodbevy.com/this-week-in-cpg-12-14-2026/",
+          "sourceDate": "2026-12-14"
+        },
+        {
+          "id": "noosa-whole-milk-yoghurt-tubes",
+          "category": "launch",
+          "headline": "noosa launches Whole Milk Yoghurt Tubes for kids, with no artificial dyes or HFCS",
+          "summary": "noosa’s first kids’ product is Whole Milk Yoghurt Tubes made with whole milk and real fruit, in Strawberry Burst, Strawberry Banana Blast, Mixed Berry Magic, and Very Vanilla. The brand says there are no artificial dyes, no artificial flavors, and no high-fructose corn syrup. They’re $5.99 for an 8-count carton. They aren’t labeled organic or grass-fed, so under Tortuga’s dairy rules they’d likely land yellow, not green. Check the sugar too. Tortuga hasn’t graded them yet.",
+          "sourceName": "Foodbevy",
+          "sourceUrl": "https://www.foodbevy.com/this-week-in-cpg-12-14-2026/",
+          "sourceDate": "2026-12-14"
+        },
+        {
+          "id": "sambazon-organic-acai-bowl-minis",
+          "category": "launch",
+          "headline": "SAMBAZON’s Organic Açaí Bowl Minis land in Target freezers",
+          "summary": "SAMBAZON launched Organic Açaí Bowl Minis, its first snack-size product: frozen single-serve cups you eat straight from the freezer. There are two flavors, Açaí Strawberry and Açaí Raspberry Passion Fruit. Each has organic açaí, a ribbon of fruit, and almonds or coconut on top, with 3 g of fiber per serving. The brand says they’re USDA Organic, non-GMO, vegan, and dairy- and gluten-free. They come in 4-packs of 3 oz cups at Target, suggested $7.99. Tortuga hasn’t graded them yet.",
+          "sourceName": "Progressive Grocer",
+          "sourceUrl": "https://progressivegrocer.com/sambazon-organic-acai-bowl-minis",
+          "sourceDate": "2026-12-07"
+        },
+        {
+          "id": "harvard-plant-based-diet-quality-vs-upf",
+          "category": "study",
+          "headline": "Harvard study: how healthy your diet is mattered more than how processed it was",
+          "summary": "Harvard researchers looked at 203,275 adults in three big US cohorts (the Nurses’ Health Studies and the Health Professionals Follow-Up Study). Healthier plant-based diets went with lower risk of heart disease, type 2 diabetes, and death. Less healthy plant-based diets went with higher risk. That held whether those diets had a lot of ultra-processed food or a little. The authors say diet quality should stay the main focus, and that better tools for measuring ultra-processed food are still needed. Published December 13 in the European Heart Journal. It’s observational, so it shows links, not proof.",
+          "sourceName": "European Heart Journal",
+          "sourceUrl": "https://academic.oup.com/eurheartj/advance-article/doi/10.1093/eurheartj/ehag957/9204523",
+          "sourceDate": "2026-12-13"
+        },
+        {
+          "id": "west-virginia-dye-ban-fourth-circuit",
+          "category": "policy",
+          "headline": "West Virginia asks an appeals court to revive its statewide synthetic dye ban",
+          "summary": "On December 11, West Virginia argued before the Fourth Circuit that a lower court was wrong to block its 2025 law adding seven synthetic dyes to its old food-safety statute. A color makers’ trade group says six of the dyes were added in a way that’s too vague to enforce. The statewide ban stays on hold until the court rules. A separate school-meal dye ban in West Virginia isn’t part of this case.",
+          "sourceName": "Courthouse News Service",
+          "sourceUrl": "https://www.courthousenews.com/west-virginia-defends-synthetic-food-dye-ban-before-fourth-circuit/",
+          "sourceDate": "2026-12-11"
+        },
+        {
+          "id": "oobli-fermented-thaumatin-gras",
+          "category": "policy",
+          "headline": "FDA has “no questions” about Oobli’s fermentation-made thaumatin sweet protein",
+          "summary": "Amyris, Oobli’s parent company, says FDA sent a GRAS “no questions” letter (GRN 1319) for thaumatin, a sweet protein found in West Africa’s katemfe fruit. Oobli makes it by fermentation, and it can now be used as a general sweetener and flavor enhancer. The company says it’s hundreds of times sweeter than sugar and doesn’t affect blood sugar. Expect to see it on labels as a sugar replacer. It’s fermentation-made, not squeezed from fruit, so clean eaters may want to read the label closely. Tortuga will judge each product on its full ingredient list.",
+          "sourceName": "Nutraceuticals World",
+          "sourceUrl": "https://www.nutraceuticalsworld.com/breaking-news/amyris-announces-fda-no-questions-letter-for-gras-notice-of-ooblis-thaumatin-sweet-protein/",
+          "sourceDate": "2026-12-09",
+          "alsoSee": [
+            {
+              "name": "Amyris announcement",
+              "url": "https://www.amyris.com/news-insights/oobli-thaumatin-fda-gras-no-questions-letter"
+            }
+          ]
+        }
+      ]
+    },
+    {
       "id": "2026-12-11",
       "date": "2026-12-11",
       "timezone": "America/Los_Angeles",

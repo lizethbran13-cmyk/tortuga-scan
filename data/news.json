@@ -5,6 +5,69 @@
   "editorial": "Dial down FDA recall items unless they clearly affect people using this app, for example a product sold in Nevada or a nationally relevant clean-living product. Prefer clean-product launches, studies, and clean-living policy news.",
   "reports": [
     {
+      "id": "2026-12-16",
+      "date": "2026-12-16",
+      "timezone": "America/Los_Angeles",
+      "title": "Wednesday, December 16, 2026",
+      "dek": "Post rolls out SIMPLY Pebbles with no artificial colors, Koia adds a seed-oil-free Strawberry Elite shake, a PNAS study finds lower-income households buy the most flagged additives, Chipotle pulls nonstick grill plates after PFAS worries, California’s four-additive ban starts January 1, and new polling says MAHA food goals have support across parties.",
+      "items": [
+        {
+          "id": "post-simply-pebbles",
+          "category": "launch",
+          "headline": "Post launches SIMPLY Fruity and SIMPLY Cocoa PEBBLES with no artificial colors or flavors",
+          "summary": "Post added two SIMPLY versions of its PEBBLES cereals. The company says they have 25% less sugar than the originals and no artificial colors or flavors. They come in 11 oz and 19.5 oz boxes and a 2 oz cup. It’s a nice step for a cereal kids already know, but it’s still a sweetened cereal, so check the label for sugar, oils, and non-organic corn or rice before calling it clean. Tortuga hasn’t graded a barcode yet.",
+          "sourceName": "Post Consumer Brands",
+          "sourceUrl": "https://www.postconsumerbrands.com/news/simply-pebbles-cereals/",
+          "sourceDate": "2026-12-15"
+        },
+        {
+          "id": "koia-strawberry-elite",
+          "category": "launch",
+          "headline": "Koia adds Strawberry Elite, a plant protein shake made with avocado oil and no seed oils",
+          "summary": "Koia expanded its Elite line with a strawberry flavor. Each shake has 32g of plant protein, 6g of fiber, and 4g of organic cane sugar. It uses avocado oil, and the brand says there are no seed oils, artificial flavors, sucralose, or carrageenan. For now it’s sold only on drinkkoia.com, at $49.99 for a 12-pack. Tortuga hasn’t graded it yet.",
+          "sourceName": "Prepared Foods",
+          "sourceUrl": "https://www.preparedfoods.com/articles/132114-koia-expands-elite-protein-shake-line-with-strawberry-flavor",
+          "sourceDate": "2026-12-08"
+        },
+        {
+          "id": "pnas-food-additives-income",
+          "category": "study",
+          "headline": "PNAS study: lower-income households buy the most foods with flagged additives",
+          "summary": "Researchers at Cornell and other schools looked at 34 additives that the EU restricts but the US allows, such as some dyes and titanium dioxide. They matched them to the ingredients of more than 430,000 products and to household shopping data. These additives showed up most in cheaper foods, especially drinks, stuffings and gravies, desserts and ice cream, and breakfast foods. Lower-income households bought the most of them. The authors also say nearly 99% of new additives since 2000 reached the market without an FDA safety review. This study looked at what people buy. It didn’t test health effects.",
+          "sourceName": "Cornell Chronicle",
+          "sourceUrl": "https://news.cornell.edu/stories/2026/12/low-income-americans-exposed-more-potentially-harmful-food-additives",
+          "sourceDate": "2026-12-14"
+        },
+        {
+          "id": "chipotle-removes-nonstick-grill-plates",
+          "category": "alert",
+          "headline": "Chipotle is taking the nonstick surface off its grill tops after PFAS worries",
+          "summary": "After customers raised PFAS concerns online, Chipotle says it’s removing the nonstick cooking surface from the top plate of its dual-sided grills in about 2,000 restaurants. Chipotle says it paid a lab to test chicken and steak cooked on those grills for 41 PFAS, including PFOA and PFOS, plus total fluorine. It says none were found, even below one part per billion. That’s the company’s own test, not an independent one. Still, it shows that pressure from customers can change how food gets made.",
+          "sourceName": "Chipotle Newsroom",
+          "sourceUrl": "https://newsroom.chipotle.com/Dual-Sided-Plancha-FAQ",
+          "sourceDate": "2026-12-14"
+        },
+        {
+          "id": "california-additive-ban-jan-1",
+          "category": "policy",
+          "headline": "California’s ban on Red No. 3 and three other additives starts January 1",
+          "summary": "Starting January 1, California food makers can’t use Red No. 3, brominated vegetable oil, potassium bromate, or propylparaben. CalMatters reports that candy makers have already changed recipes. Most big brands make one recipe for the whole country, so Nevada shelves may see the cleaner versions too. California’s school-food dye ban comes later, on December 31, 2027.",
+          "sourceName": "CalMatters",
+          "sourceUrl": "https://calmatters.org/health/2026/12/food-additive-ban/",
+          "sourceDate": "2026-12-16"
+        },
+        {
+          "id": "maha-food-polling-bipartisan",
+          "category": "policy",
+          "headline": "Polling: voters in both parties back phasing out dyes and additives",
+          "summary": "At a Food Tank policy summit, Democratic pollster Celinda Lake shared polling showing that the MAHA food agenda is popular with Republicans, Democrats, and independents, even when its leaders aren’t. That includes phasing out artificial dyes and chemical additives and improving school meals. Her takeaway was that these issues will likely stay on lawmakers’ agenda no matter which party is in charge.",
+          "sourceName": "FoodNavigator-USA",
+          "sourceUrl": "https://www.foodnavigator.com/Article/2026/12/15/bipartisan-voter-support-for-maha-food-policies/",
+          "sourceDate": "2026-12-15"
+        }
+      ]
+    },
+    {
       "id": "2026-12-15",
       "date": "2026-12-15",
       "timezone": "America/Los_Angeles",

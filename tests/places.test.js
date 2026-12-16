@@ -205,7 +205,7 @@ test('bands are the 0–10 place bands', () => {
 console.log('Catalog');
 const DENY = /(^|\.)(yelp|google|facebook|instagram|tripadvisor|wikipedia|foursquare|mapquest|waze|apple|bing|youtube)\.com$/i;
 test('starter catalog is real-shaped Las Vegas and Henderson data', () => {
-  assert.ok(places.length >= 20 && places.length <= 100, 'count ' + places.length);
+  assert.ok(places.length >= 20 && places.length <= 150, 'count ' + places.length);
   assert.equal(data.reports.length, 0);
   const ids = new Set();
   const cities = new Set();

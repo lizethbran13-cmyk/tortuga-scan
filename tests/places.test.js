@@ -302,14 +302,14 @@ test('an owner pick can be Tortuga approved without inventing a score, and a fat
   assert.ok(aub.offerings.length >= 10);
 });
 
-test('shell points at the map, place routes, and cache v12', () => {
+test('shell points at the map, place routes, and the shell cache', () => {
   const root = path.join(__dirname, '..');
   const html = fs.readFileSync(path.join(root, 'index.html'), 'utf8');
   const app = fs.readFileSync(path.join(root, 'app.js'), 'utf8');
   const sw = fs.readFileSync(path.join(root, 'sw.js'), 'utf8');
   const missing = fs.readFileSync(path.join(root, '404.html'), 'utf8');
   const rules = fs.readFileSync(path.join(root, 'rules.js'), 'utf8');
-  assert.match(sw, /tortuga-shell-v12/);
+  assert.match(sw, /tortuga-shell-v13/);
   assert.match(html, /id="addPlaceForm"[^>]*novalidate/);
   assert.match(html, /id="addPlaceStatus"[^>]*aria-live="assertive"/);
   assert.doesNotMatch(html, /id="addPlaceWeb"[^>]*type="url"/);

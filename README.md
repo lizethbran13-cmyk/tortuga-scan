@@ -25,7 +25,7 @@ rules.js               Package rules engine (browser + Node)
 places.js              Place scores, 0–10 (browser + Node)
 torty.js               On-device Torty chat
 scout.js               Report and catalog-upload payloads (no upload)
-sw.js                  Service worker (cache name tortuga-shell-v12)
+sw.js                  Service worker (cache name tortuga-shell-v13)
 404.html               GitHub Pages fallback so /product/… reloads
 manifest.webmanifest   Add to Home Screen
 data/catalog.json      Food catalog
@@ -42,6 +42,8 @@ vendor/                html5-qrcode 2.3.8 (Apache-2.0), MapLibre GL JS 5.15.0 (B
 tests/rules.test.js    Rules, meter, brands, routes
 tests/data.test.js     Catalog, household, labs, news, shell
 tests/places.test.js   Place scores and the starter map catalog
+tests/features.test.js Chat report flow, Scout payload, researched shelf
+tests/chat.test.js     Torty answers from catalog, book, news, map, and labs
 ```
 
 ## Run / deploy
@@ -51,7 +53,7 @@ No build step.
 - **Local:** `python3 -m http.server 8000` in this folder, then open <http://localhost:8000>. The camera works on `localhost`. A phone needs HTTPS.
 - **GitHub Pages:** Settings → Pages → Deploy from a branch → `main` / `(root)`. Open the `https://` link in Safari.
 - **Add to Home Screen (iPhone):** Share → Add to Home Screen.
-- **Tests:** `node tests/rules.test.js`, `node tests/data.test.js`, `node tests/places.test.js`, and `node tests/features.test.js` (Node 18+, `node:assert` only).
+- **Tests:** `node tests/rules.test.js`, `node tests/data.test.js`, `node tests/places.test.js`, `node tests/features.test.js`, and `node tests/chat.test.js` (Node 18+, `node:assert` only).
 
 ### Links
 
@@ -178,7 +180,7 @@ plus `&q=` and the product name. That is a Grok Bot app link. This site cannot c
 
 **Add a product** stores a food or household item in this browser (`localStorage`, key `tortuga.mine.v1`) with `listing: "unverified"`. A display name lives on this phone (`tortuga.profile.v1`). There is no cloud login. **Upload to catalog** does not publish the item. It builds the same JSON a report uses (`tortuga-catalog`, version 1, `item.listing` always `unverified`) so you can copy it, share it, or open a pre-filled GitHub issue on `lizethbran13-cmyk/tortuga-scan`. The phone cannot mark a shared catalog item verified. A package photo, if you take one, goes to IndexedDB instead of the product record. The saved entry uses the same fields as the catalog JSON, including `labels` and `labelsTags` from the certification switches. A scan still opens the shared catalog when that barcode is already published there.
 
-Product reports stay on the phone (`tortuga.productReports.v1`), separate from place reports. Torty’s chat is on-device and rule-based (`torty.js`). She can walk through a report and pack it for Scout. She cannot deliver it. See `scout.js` and `data/scout-payload.example.json`.
+Product reports stay on the phone (`tortuga.productReports.v1`), separate from place reports. Torty’s chat is on-device (`torty.js`). She matches a question to the catalog, Ingredient Book, news, food map, and lab tests already on the phone. She does not call a model. She can still walk through a report and pack it for Scout. She cannot deliver it. See `scout.js` and `data/scout-payload.example.json`.
 
 **Better for You** adds 10, 12, or 15 points (modest, default, strong). A requested badge does not change the score. A seed oil cannot be bumped into Eat as you like (60+). **Super Clean Brand** is a brand badge, not a score change. Both are Tortuga’s. The fine print at the bottom of the site says so. Torty does not recite that disclaimer.
 

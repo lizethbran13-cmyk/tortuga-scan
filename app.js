@@ -934,51 +934,115 @@
   function saveChat(session) {
     try { localStorage.setItem(CHAT_KEY, JSON.stringify(session)); } catch (e) {}
   }
-  function tortyContext(text) {
-    var hits = [];
-    var q = String(text || '').trim().toLowerCase();
-    if (q.length > 2) {
-      combined().forEach(function (row) {
-        if (hits.length >= 3) return;
-        var blob = (row.raw.name + ' ' + (row.raw.brand || '')).toLowerCase();
-        if (blob.indexOf(q) >= 0) {
-          hits.push({ name: row.raw.name, brand: row.raw.brand || '', score: row.raw.grade && row.raw.grade.score, band: row.raw.grade && row.raw.grade.bandLabel });
-        }
-      });
-    }
+  function slimCatalogProduct(raw, kind) {
     return {
+      name: raw.name || '',
+      brand: raw.brand || '',
+      barcode: raw.barcode || raw.code || '',
+      kind: kind || raw.kind || 'food',
+      category: raw.category || '',
+      grade: raw.grade || null,
+      sourceUrl: raw.sourceUrl || raw.offUrl || '',
+      sourceName: raw.sourceName || (raw.offUrl ? 'Open Food Facts' : '')
+    };
+  }
+  function tortyContext(extra) {
+    var products = [];
+    var seen = {};
+    function addProduct(raw, kind) {
+      var code = String(raw.barcode || raw.code || '');
+      var key = code || (kind + '|' + (raw.brand || '') + '|' + (raw.name || ''));
+      if (seen[key]) return;
+      seen[key] = 1;
+      products.push(slimCatalogProduct(raw, kind));
+    }
+    catalog.forEach(function (p) { addProduct(p, 'food'); });
+    household.forEach(function (p) { addProduct(p, 'household'); });
+    loadMine().forEach(function (p) { addProduct(p, p.kind === 'household' ? 'household' : 'food'); });
+    var ctx = {
       product: lastProduct ? { name: lastProduct.name, brand: lastProduct.brand, code: lastProduct.code, kind: lastProduct.kind, ingredients: lastProduct.ingredients } : null,
       grade: lastGrade,
       certifications: lastProduct ? claimNames(lastProduct) : [],
-      hits: hits,
+      products: products,
+      news: newsReports,
+      places: allPlaces(),
+      placeReports: sharedReports.concat(loadReports()),
+      labs: labTests,
       profile: ensureProfile()
     };
+    if (extra && extra.location) ctx.location = extra.location;
+    if (extra && extra.locationDenied) ctx.locationDenied = true;
+    return ctx;
+  }
+  function chatLinkHtml(link) {
+    if (!link || !link.label) return '';
+    if (link.external) {
+      if (!/^https:\/\//i.test(link.href || '')) return '';
+      return '<a class="chat-link" href="' + esc(link.href) + '" target="_blank" rel="noopener">' + esc(link.label) + '</a>';
+    }
+    var attrs = 'type="button" class="chat-link"';
+    if (link.tab) attrs += ' data-tab="' + esc(link.tab) + '"';
+    if (link.act) attrs += ' data-act="' + esc(link.act) + '"';
+    if (link.code) attrs += ' data-code="' + esc(link.code) + '"';
+    if (link.place) attrs += ' data-place="' + esc(link.place) + '"';
+    if (link.name) attrs += ' data-name="' + esc(link.name) + '"';
+    if (link.kind) attrs += ' data-kind="' + esc(link.kind) + '"';
+    return '<button ' + attrs + '>' + esc(link.label) + '</button>';
   }
   function renderTorty() {
     if (!Chat || !$('tortyLog')) return;
     var session = loadChat();
     $('tortyLog').innerHTML = (session.messages || []).map(function (m) {
-      return '<p class="bubble ' + (m.role === 'user' ? 'me' : 'torty') + '">' + esc(m.text) + '</p>';
+      var links = (m.links || []).map(chatLinkHtml).join('');
+      return '<div class="bubble ' + (m.role === 'user' ? 'me' : 'torty') + '"><p>' + esc(m.text) + '</p>' +
+        (links ? '<div class="chat-links">' + links + '</div>' : '') + '</div>';
     }).join('');
     $('tortyLog').scrollTop = $('tortyLog').scrollHeight;
-    if ($('tortyChips') && !$('tortyChips').childElementCount) {
-      ['How does a score work?', 'What do you think of this?', 'report'].forEach(function (label) {
+    var last = null;
+    (session.messages || []).forEach(function (m) { if (m.role === 'torty') last = m; });
+    var chips = (last && last.suggestions && last.suggestions.length) ? last.suggestions : ['Any clean cereal?', 'What news is there today?', 'What is carrageenan?', 'How does a score work?'];
+    if ($('tortyChips')) {
+      $('tortyChips').innerHTML = '';
+      chips.forEach(function (label) {
         var btn = document.createElement('button');
         btn.type = 'button';
         btn.className = 'chip';
         btn.textContent = label;
         btn.addEventListener('click', function () {
-          if ($('tortyInput')) $('tortyInput').value = label === 'report' ? 'report' : label;
-          sendTorty(label === 'report' ? 'report' : label);
+          if ($('tortyInput')) $('tortyInput').value = '';
+          sendTorty(label);
         });
         $('tortyChips').appendChild(btn);
       });
     }
   }
-  function sendTorty(text) {
+  function sendTorty(text, extra) {
     if (!Chat) return;
+    extra = extra || null;
+    if (!(extra && extra.dataReady) && window.__tortugaData && window.__tortugaData.then) {
+      window.__tortugaData.then(function () {
+        sendTorty(text, Object.assign({}, extra || {}, { dataReady: true }));
+      });
+      return;
+    }
     var session = loadChat();
-    var result = Chat.respond(session, text, tortyContext(text));
+    var askingNear = Chat.wantsLocation && Chat.wantsLocation(text) && !(session.flow && session.flow.kind === 'report');
+    var located = extra && (extra.location || extra.locationDenied);
+    if (askingNear && !located && navigator.geolocation) {
+      if ($('tortyLog')) {
+        var note = document.createElement('p');
+        note.className = 'help';
+        note.textContent = 'Checking where you are on this phone…';
+        $('tortyLog').appendChild(note);
+      }
+      navigator.geolocation.getCurrentPosition(function (pos) {
+        sendTorty(text, { location: { lat: pos.coords.latitude, lng: pos.coords.longitude } });
+      }, function () {
+        sendTorty(text, { locationDenied: true });
+      }, { enableHighAccuracy: false, timeout: 5000, maximumAge: 600000 });
+      return;
+    }
+    var result = Chat.respond(session, text, tortyContext(extra));
     saveChat(result.session);
     if (result.action && result.action.type === 'save-report') {
       var draft = result.action.report || {};

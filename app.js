@@ -16,11 +16,17 @@
   var PROFILE_KEY = 'tortuga.profile.v1';
   var CHAT_KEY = 'tortuga.chat.v1';
   var LIST_KEY = 'tortuga.list.v1';
+  var SCAN_KEY = 'tortuga.scans.v1';
+  var PROGRESS_KEY = 'tortuga.progress.v1';
+  var PANTRY_KEY = 'tortuga.pantry.v1';
   var MENU_KEY = 'tortuga.menu.v1';
   var Places = window.TortugaPlaces;
   var Chat = window.TortugaChat;
   var Tips = window.TortugaTips;
   var Grocery = window.TortugaList;
+  var Progress = window.TortugaProgress;
+  var Pantry = window.TortugaPantry;
+  var Swaps = window.TortugaSwaps;
   var Scout = window.TortugaScout;
   var GROK_BOT = 'grokbot://app/v1/agent?id=a4483b75-73bb-47ac-8893-938cbf85736a';
   var PHOTO_DB = 'tortuga-photos';
@@ -1026,10 +1032,88 @@
   function listButtons(p, g) {
     var score = g && g.score != null ? String(g.score) : '';
     var band = g && g.band && g.band.label ? g.band.label : '';
+    var seed = g && seedOilGrade(g) ? '1' : '';
     return '<button type="button" class="btn btn-outline" data-act="add-list" data-code="' + esc(p.code || '') +
       '" data-name="' + esc(p.name || '') + '" data-brand="' + esc(p.brand || '') +
       '" data-score="' + esc(score) + '" data-band="' + esc(band) + '" data-kind="' + esc(p.kind || 'food') + '">Add to grocery list</button>' +
+      '<button type="button" class="btn btn-outline" data-act="add-pantry" data-code="' + esc(p.code || '') +
+      '" data-name="' + esc(p.name || '') + '" data-brand="' + esc(p.brand || '') +
+      '" data-score="' + esc(score) + '" data-band="' + esc(band) + '" data-seed="' + seed + '" data-kind="' + esc(p.kind || 'food') + '">Add to pantry</button>' +
       '<button type="button" class="btn btn-outline" data-act="show-list">Grocery list</button>';
+  }
+  function renderProgress() {
+    if (!Progress || !$('progressStage')) return;
+    var log = loadScans();
+    var grown = Progress.stage(log.length);
+    var week = Progress.weekly(log, Progress.laDate(new Date()));
+    var pantry = loadPantry();
+    var marks = Progress.badges(log, { today: Progress.laDate(new Date()), swaps: loadProgress().swaps || 0, pantry: (pantry.items || []).length });
+    var box = $('progressGrow');
+    if (box) box.className = 'torty-grow stage-' + grown.id;
+    $('progressStage').textContent = grown.label;
+    $('progressLine').textContent = grown.line + (log.length ? ' ' + log.length + ' scan' + (log.length === 1 ? '' : 's') + ' saved on this phone.' : '');
+    $('progressWeek').textContent = week.score == null
+      ? 'No scans yet this week (' + week.weekStart + ' to ' + week.weekEnd + ').'
+      : 'This week (' + week.weekStart + ' to ' + week.weekEnd + '): ' + week.score + ' from ' + week.count + ' scan' + (week.count === 1 ? '' : 's') + '.';
+    $('progressBadges').innerHTML = marks.length
+      ? marks.map(function (b) { return '<span class="pill">' + esc(b.label) + '</span>'; }).join('')
+      : '<span class="help">Badges show up after you scan.</span>';
+  }
+  function addToPantry(input) {
+    if (!Pantry) return;
+    input = input || {};
+    var item = {
+      name: input.name || '',
+      brand: input.brand || '',
+      code: input.code || '',
+      score: input.score == null || input.score === '' ? null : Number(input.score),
+      bandLabel: input.bandLabel || input.band || '',
+      seedOil: input.seedOil === true || input.seed === '1' || input.seedOil === '1',
+      kind: input.kind || ''
+    };
+    if (item.score !== item.score) item.score = null;
+    var box = loadPantry();
+    var result = Pantry.add(box.items, item);
+    box.items = result.items;
+    savePantry(box);
+    renderPantry();
+    renderProgress();
+    if (result.status === 'duplicate') setListStatus(item.name + ' is already in the pantry.');
+    else if (result.status === 'added') setListStatus('Added ' + item.name + ' to the pantry.');
+  }
+  function renderPantry() {
+    if (!Pantry || !$('pantryItems')) return;
+    var box = loadPantry();
+    var collect = $('pantryCollect');
+    if (collect) collect.checked = !!box.collecting;
+    var sum = Pantry.summary(box.items);
+    $('pantryScore').textContent = sum.scored
+      ? 'Kitchen score ' + sum.score + ' from ' + sum.scored + ' scored item' + (sum.scored === 1 ? '' : 's') + '.'
+      : 'No scored items in the pantry yet.';
+    $('pantryItems').innerHTML = box.items.length ? box.items.map(function (item) {
+      var grade = item.score == null ? '' : '<span class="list-grade">' + esc(String(item.score)) + (item.bandLabel ? ' ' + esc(item.bandLabel) : '') + (item.seedOil ? ' · seed oil' : '') + '</span>';
+      return '<li class="list-row"><span class="list-name">' + esc(item.name) + '</span>' + grade +
+        '<button type="button" class="btn btn-outline" data-act="remove-pantry" data-id="' + esc(item.id) + '">Remove</button></li>';
+    }).join('') : '<li class="help">Nothing in the pantry yet.</li>';
+    $('pantrySwaps').innerHTML = sum.swapFirst.length ? sum.swapFirst.slice(0, 5).map(function (item) {
+      return '<li><span class="r-name">' + esc(item.name) + '</span> <span class="r-meta">' + esc(String(item.score)) + (item.seedOil ? ' · seed oil' : '') + '</span></li>';
+    }).join('') : '<li class="help">Nothing here needs a swap yet.</li>';
+  }
+  function swapsHtml(p, g) {
+    if (!Swaps || !g || g.score == null || g.score >= 60) return '';
+    var found = Swaps.find({ name: p.name, brand: p.brand, code: p.code, kind: p.kind }, catalog, household);
+    var body = found.items.length
+      ? found.items.map(function (item) {
+          return '<div class="link-row"><button type="button" class="btn btn-outline" data-act="lookup" data-code="' + esc(item.code) + '">' +
+            esc(item.name) + ' · ' + esc(String(item.score)) + (item.bandLabel ? ' ' + esc(item.bandLabel) : '') + '</button>' +
+            '<button type="button" class="btn btn-secondary" data-act="add-list" data-swap="1" data-code="' + esc(item.code) +
+            '" data-name="' + esc(item.name) + '" data-brand="' + esc(item.brand) + '" data-score="' + esc(String(item.score)) +
+            '" data-band="' + esc(item.bandLabel || '') + '">Add swap to list</button></div>';
+        }).join('')
+      : '<p>' + esc(found.note) + '</p>';
+    return '<section class="card swap-card"><h2>Cleaner swaps</h2>' +
+      (found.kind ? '<p class="help">Same kind: ' + esc(found.kind.label) + '. Scores are the catalog’s Tortuga scores.</p>' : '') +
+      body + '</section>';
   }
   function renderDailyTip() {
     var card = $('dailyTip');
@@ -1240,7 +1324,7 @@
     var labs = labsForProduct(p);
     var labHtml = labs.length ? labs.map(labCard).join('') : '';
     views.result.innerHTML = headerBlock(p) + meterHtml(g.score) + tortyHtml(p, g) + flagsHtml + more + buyHtml(p, g.score) + labHtml + productReportSection(p) + publishBlock(p, g) + scoutAfterHtml() +
-      '<div class="link-row"><button type="button" class="btn btn-secondary" data-act="start-scan">Scan another</button><button type="button" class="btn btn-outline" data-act="ask-torty">Ask Torty</button>' + listButtons(p, g) + '</div>';
+      swapsHtml(p, g) + '<div class="link-row"><button type="button" class="btn btn-secondary" data-act="start-scan">Scan another</button><button type="button" class="btn btn-outline" data-act="ask-torty">Ask Torty</button>' + listButtons(p, g) + '</div>';
     animateNeedles(views.result);
     attachPhoto(p, $('packFrame'));
     bindPaste();
@@ -1249,6 +1333,7 @@
   function renderHousehold(p) {
     var g = R.gradeHousehold(p.ingredients);
     lastGrade = g;
+    saveRecent(p, g);
     var light = R.classifyHousehold(p.ingredients);
     var flags = (g.deductions || []).filter(function (d) { return d.level !== 'stack'; });
     var flagsHtml = '<section class="card flags"><h2>Flags</h2>' + (flags.length
@@ -1265,18 +1350,51 @@
       mathHtml(g, 'Tortuga household score') +
       '</section>';
     views.result.innerHTML = headerBlock(p) + meterHtml(g.score) + tortyHtml(p, g) + flagsHtml + more + buyHtml(p, g.score) + productReportSection(p) + publishBlock(p, g) + scoutAfterHtml() +
-      '<div class="link-row"><button type="button" class="btn btn-secondary" data-act="start-scan">Scan another</button><button type="button" class="btn btn-outline" data-act="ask-torty">Ask Torty</button>' + listButtons(p, g) + '</div>';
+      swapsHtml(p, g) + '<div class="link-row"><button type="button" class="btn btn-secondary" data-act="start-scan">Scan another</button><button type="button" class="btn btn-outline" data-act="ask-torty">Ask Torty</button>' + listButtons(p, g) + '</div>';
     animateNeedles(views.result);
     attachPhoto(p, $('packFrame'));
     bindProductReport(p);
   }
 
   function loadRecent() { try { return JSON.parse(localStorage.getItem(RECENT_KEY)) || []; } catch (e) { return []; } }
+  function loadScans() { try { return JSON.parse(localStorage.getItem(SCAN_KEY)) || []; } catch (e) { return []; } }
+  function loadProgress() { try { return JSON.parse(localStorage.getItem(PROGRESS_KEY)) || { swaps: 0 }; } catch (e) { return { swaps: 0 }; } }
+  function saveProgress(data) { try { localStorage.setItem(PROGRESS_KEY, JSON.stringify(data || { swaps: 0 })); } catch (e) {} }
+  function loadPantry() {
+    try {
+      var saved = JSON.parse(localStorage.getItem(PANTRY_KEY));
+      if (saved && Array.isArray(saved.items)) return saved;
+    } catch (e) {}
+    return { collecting: false, items: [] };
+  }
+  function savePantry(data) { try { localStorage.setItem(PANTRY_KEY, JSON.stringify(data)); } catch (e) {} }
+  function seedOilGrade(g) {
+    return !!((g && g.deductions) || []).some(function (d) { return /seed oil/i.test(d.label || ''); });
+  }
+  function scanEntry(p, g) {
+    return {
+      code: p.code,
+      name: p.name,
+      brand: p.brand || '',
+      score: g && g.score != null ? g.score : null,
+      band: g && g.band ? g.band.id : '',
+      bandLabel: g && g.band && g.band.label ? g.band.label : '',
+      pass: !!(g && g.pass),
+      seedOil: seedOilGrade(g),
+      kind: p.kind || 'food',
+      day: Progress ? Progress.laDate(new Date()) : '',
+      at: new Date().toISOString()
+    };
+  }
   function saveRecent(p, g) {
-    if (!p.code || (p.source !== 'off' && p.source !== 'catalog' && p.source !== 'device')) return;
-    var list = loadRecent().filter(function (r) { return r.code !== p.code; });
-    list.unshift({ code: p.code, name: p.name, brand: p.brand, score: g.score, band: g.band.id, pass: g.pass });
-    try { localStorage.setItem(RECENT_KEY, JSON.stringify(list.slice(0, 8))); } catch (e) {}
+    if (!p || !p.code) return;
+    if (p.source !== 'off' && p.source !== 'catalog' && p.source !== 'device' && p.source !== 'household') return;
+    var entry = scanEntry(p, g);
+    if (!Progress) return;
+    try { localStorage.setItem(RECENT_KEY, JSON.stringify(Progress.pushRecent(loadRecent(), entry))); } catch (e) {}
+    try { localStorage.setItem(SCAN_KEY, JSON.stringify(Progress.pushLog(loadScans(), entry))); } catch (e) {}
+    if (loadPantry().collecting) addToPantry(entry);
+    renderProgress();
   }
   function mineGrade(entry) {
     if (entry.kind === 'household') return R.gradeHousehold(entry.ingredients);
@@ -1305,7 +1423,7 @@
     var list = loadRecent();
     if (!$('recent')) return;
     $('recent').hidden = !list.length;
-    $('recentList').innerHTML = list.map(function (r) {
+    $('recentList').innerHTML = list.slice(0, 20).map(function (r) {
       return '<li><button type="button" data-act="lookup" data-code="' + esc(r.code) + '"><span class="r-name">' + esc(r.name) + '</span>' +
         '<span class="r-meta">' + (r.pass ? 'Pass' : 'Fail') + ' · ' + r.score + '</span></button></li>';
     }).join('');
@@ -1607,6 +1725,8 @@
     renderRecent();
     renderList();
     renderDailyTip();
+    renderProgress();
+    renderPantry();
   }
   function showTab(name, replace) {
     if (scanning) stopScan();
@@ -2384,6 +2504,12 @@
       if ($('groceryList') && $('groceryList').scrollIntoView) $('groceryList').scrollIntoView({ block: 'start' });
     } else if (act === 'add-list') {
       e.preventDefault();
+      if (b.dataset.swap === '1') {
+        var prog = loadProgress();
+        prog.swaps = (prog.swaps || 0) + 1;
+        saveProgress(prog);
+        renderProgress();
+      }
       addToGrocery({
         code: b.dataset.code || '',
         name: b.dataset.name || '',
@@ -2392,6 +2518,33 @@
         band: b.dataset.band || '',
         kind: b.dataset.kind || ''
       });
+    } else if (act === 'add-pantry') {
+      e.preventDefault();
+      addToPantry({
+        code: b.dataset.code || '',
+        name: b.dataset.name || '',
+        brand: b.dataset.brand || '',
+        score: b.dataset.score,
+        band: b.dataset.band || '',
+        seed: b.dataset.seed || '',
+        kind: b.dataset.kind || ''
+      });
+    } else if (act === 'remove-pantry') {
+      if (b.dataset.id && Pantry) {
+        var pantry = loadPantry();
+        pantry.items = Pantry.remove(pantry.items, b.dataset.id);
+        savePantry(pantry);
+        renderPantry();
+        renderProgress();
+      }
+    } else if (act === 'clear-pantry') {
+      if (Pantry && window.confirm('Clear the pantry on this phone?')) {
+        var cleared = loadPantry();
+        cleared.items = [];
+        savePantry(cleared);
+        renderPantry();
+        renderProgress();
+      }
     } else if (act === 'toggle-list') {
       e.preventDefault();
       if (b.dataset.id && Grocery) {
@@ -2830,7 +2983,12 @@
     indexHousehold((all[3] && all[3].products) || []);
     indexPlaces(all[5] || {});
   });
-  window.__tortugaData.then(function () { applyLocation(true); renderDailyTip(); renderList(); });
+  window.__tortugaData.then(function () { applyLocation(true); renderDailyTip(); renderList(); renderProgress(); renderPantry(); });
+  if ($('pantryCollect')) $('pantryCollect').addEventListener('change', function () {
+    var box = loadPantry();
+    box.collecting = !!$('pantryCollect').checked;
+    savePantry(box);
+  });
   if ($('listForm')) $('listForm').addEventListener('submit', function (e) {
     e.preventDefault();
     var input = $('listItem');

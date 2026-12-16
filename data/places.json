@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated": "2026-12-11",
+  "updated": "2026-12-16",
   "area": {
     "name": "Las Vegas and Henderson, Nevada",
     "center": [-115.14, 36.08],
@@ -9322,6 +9322,455 @@
           "url": "https://www.openstreetmap.org/copyright",
           "accessed": "2026-12-11",
           "note": "Node named SW Steakhouse. Nominatim places it on Wynn South Gate in Paradise, postcode 89109. The website on that node is https://www.wynnlasvegas.com/. The node does not have a house number or a phone."
+        }
+      ]
+    },
+    {
+      "id": "greens-proteins-eastern",
+      "name": "Greens & Proteins, Eastern Avenue",
+      "kind": "restaurant",
+      "city": "Las Vegas",
+      "address": "8975 S Eastern Ave STE C, Las Vegas, NV 89123",
+      "lat": 36.0267601,
+      "lng": -115.1185347,
+      "phone": "702-541-7800",
+      "website": "https://greensandproteins.com/locations/eastern-las-vegas",
+      "orderUrl": "https://order.greensandproteins.com/order/greens-proteins-3-south-eastern-8975-south-eastern-avenue",
+      "hoursNote": "Copied from the Eastern Avenue page on December 16, 2026: daily 9:00 AM–9:00 PM. The seed-oil page prints the same daily hours for Eastern Avenue. The page says breakfast is served all day. Hours change.",
+      "coordinateNote": "The pin is the U.S. Census Bureau public address point for 8975 S Eastern Ave, Las Vegas, NV 89123. Nominatim returned HTTP 629 for this address on December 16, 2026, and the Overpass servers tried did not return a feature named Greens & Proteins. The pin is that address point, not a surveyed door.",
+      "summary": "Greens & Proteins on South Eastern Avenue, at the Las Vegas address on the location page, on the Henderson line. The seed-oil page says the kitchen fries in beef tallow and grills and sautés in olive oil at all three locations, and that some packaged items come from outside suppliers. That is a partial public note, so the place is not Tortuga approved.",
+      "offerings": [
+        {
+          "name": "Wellness Drink",
+          "basis": "official-menu",
+          "note": "Listed on the menu page: green grape, green apple, kale, spinach, collard greens, ginger, flax, pineapple, orange, lime, wheat-grass. The line does not name a cooking fat.",
+          "sourceUrl": "https://greensandproteins.com/menu"
+        },
+        {
+          "name": "Acai Berry Smoothie",
+          "basis": "official-menu",
+          "note": "Listed on the menu page: acai, green grapes, blueberries, blackberries, pineapple, coconut, spinach, kale, banana, peaches and honey. The line names coconut. It does not name coconut oil.",
+          "sourceUrl": "https://greensandproteins.com/menu"
+        },
+        {
+          "name": "Buffalo Chicken Wrap",
+          "basis": "official-menu",
+          "note": "Listed on the menu page: grilled chicken, buffalo sauce, blue cheese, ranch dressing, celery, lettuce and tomato. The line does not name a cooking fat.",
+          "sourceUrl": "https://greensandproteins.com/menu"
+        },
+        {
+          "name": "Grilled Vegetable Wrap",
+          "basis": "official-menu",
+          "note": "Listed on the menu page: mushroom, asparagus, squash, broccoli, zucchini, peppers, spinach, tomato, bean puree, walnut cilantro pesto. The line does not name a cooking fat.",
+          "sourceUrl": "https://greensandproteins.com/menu"
+        },
+        {
+          "name": "Bison Burger",
+          "basis": "official-menu",
+          "note": "Listed on the menu page: grilled bison burger with lettuce, tomato, onion and choice of cheddar or Swiss. The line does not name a cooking fat.",
+          "sourceUrl": "https://greensandproteins.com/menu"
+        },
+        {
+          "name": "G&P Veggie Burger",
+          "basis": "official-menu",
+          "note": "Listed on the menu page: lentil, brown rice, mushroom, celery, carrot, onion, cilantro, basil, garlic and cashew patty with L, T, O and sprouts. The line does not name a cooking fat.",
+          "sourceUrl": "https://greensandproteins.com/menu"
+        },
+        {
+          "name": "Chicken Teriyaki Bowl",
+          "basis": "official-menu",
+          "note": "Listed on the menu page: chicken, basmati rice, squash, zucchini, asparagus, mushroom, sesame, teriyaki sauce. The line does not name a cooking fat.",
+          "sourceUrl": "https://greensandproteins.com/menu"
+        },
+        {
+          "name": "Salmon Teriyaki Bowl",
+          "basis": "official-menu",
+          "note": "Listed on the menu page: salmon, basmati rice, cucumber, tomato, asian slaw, carrot, broccoli, sesame, teriyaki sauce. The line does not name a cooking fat.",
+          "sourceUrl": "https://greensandproteins.com/menu"
+        },
+        {
+          "name": "Greek Turkey Bowl",
+          "basis": "official-menu",
+          "note": "Listed on the menu page: turkey, brown rice, cucumber, tomato, kalamata olives, feta, greek dressing. The line does not name a cooking fat.",
+          "sourceUrl": "https://greensandproteins.com/menu"
+        },
+        {
+          "name": "Impossible Burger",
+          "basis": "official-menu",
+          "note": "Listed on the menu page: Impossible patty with lettuce, tomato, onion, sprouts, and a choice of Swiss, cheddar, or vegan cheese. The line does not name a cooking fat. The seed-oil page says plant-based Impossible patties are third-party packaged items.",
+          "sourceUrl": "https://greensandproteins.com/menu"
+        }
+      ],
+      "sourcedNotes": [
+        {
+          "id": "gp-eastern-tallow-olive-partial",
+          "kind": "cooking-fat",
+          "completeness": "partial",
+          "text": "The seed-oil page says the kitchen fries in 100% beef tallow and grills and sautés in 100% olive oil at any of the three Las Vegas locations, and that the kitchen has cooked 100% seed oil free since 2025. The same page says a few third-party packaged items, such as plant-based Impossible patties and some prepared sauces, are made by outside suppliers, and that a guest should ask about a specific item. The Eastern Avenue page says everything is cooked in the seed oil free kitchen. The menu page says every item is prepared with zero seed oils.",
+          "fats": [
+            "tallow",
+            "olive oil"
+          ],
+          "sourceUrl": "https://greensandproteins.com/seed-oil-free-las-vegas",
+          "accessed": "2026-12-16"
+        },
+        {
+          "id": "gp-eastern-named-oils-not-used",
+          "kind": "quality",
+          "text": "The seed-oil page says canola, soybean, corn, sunflower, and safflower oil are not used in kitchen cooking. That sentence is the page's exclusion list. It is not a finding that those oils are in the food.",
+          "fats": [],
+          "sourceUrl": "https://greensandproteins.com/seed-oil-free-las-vegas",
+          "accessed": "2026-12-16"
+        }
+      ],
+      "sources": [
+        {
+          "title": "Greens & Proteins Eastern Avenue",
+          "url": "https://greensandproteins.com/locations/eastern-las-vegas",
+          "accessed": "2026-12-16",
+          "note": "Prints 8975 S Eastern Ave STE C, Las Vegas, NV 89123, phone (702) 541-7800, and daily 9:00 AM–9:00 PM. Says the kitchen is on the Henderson line and that everything is cooked in the seed oil free kitchen. The page links the Eastern Avenue order menu."
+        },
+        {
+          "title": "Greens & Proteins seed-oil page",
+          "url": "https://greensandproteins.com/seed-oil-free-las-vegas",
+          "accessed": "2026-12-16",
+          "note": "Says the kitchen fries in 100% beef tallow and grills and sautés in 100% olive oil at any of the three locations, names the oils not used in kitchen cooking, and says some packaged items come from outside suppliers. Repeats the Eastern Avenue address, phone, and daily hours."
+        },
+        {
+          "title": "Greens & Proteins menu",
+          "url": "https://greensandproteins.com/menu",
+          "accessed": "2026-12-16",
+          "note": "The dishes copied here are on this page. The page says every item is prepared with zero seed oils."
+        },
+        {
+          "title": "U.S. Census Bureau address point",
+          "url": "https://geocoding.geo.census.gov/geocoder/locations/onelineaddress?address=8975%20S%20Eastern%20Ave,%20Las%20Vegas,%20NV%2089123&benchmark=Public_AR_Current&format=json",
+          "accessed": "2026-12-16",
+          "note": "Public address point for 8975 S Eastern Ave, Las Vegas, NV 89123. Nominatim returned HTTP 629 for this lookup, and Overpass did not return a feature."
+        }
+      ]
+    },
+    {
+      "id": "pressed-for-juice-fort-apache",
+      "name": "Pressed For Juice, Fort Apache",
+      "kind": "cafe",
+      "city": "Las Vegas",
+      "address": "6145 S Fort Apache Road #506, Las Vegas, NV 89148",
+      "lat": 36.0770488,
+      "lng": -115.2977186,
+      "phone": "702-550-8035",
+      "website": "https://pressedforjuice.com/find-us",
+      "hoursNote": "Copied from the find-us location block on December 16, 2026, listed once after both stores: Monday–Friday 7am–8pm, Saturday 8am–7pm, Sunday 9am–6pm. The page does not split those hours by store. Hours change.",
+      "coordinateNote": "The pin is the U.S. Census Bureau public address point for 6145 S Fort Apache Rd, Las Vegas, NV 89148. Nominatim returned HTTP 629, and Overpass did not return a feature named Pressed For Juice. The find-us page's own map marker is a nearby point, about 36.075958, -115.298054. The pin is the Census point for the 89148 address, not that marker and not a surveyed door.",
+      "summary": "Pressed For Juice on South Fort Apache Road. The find-us page prints this suite, a phone beside it, and hours that are not split by store. The company menu names coconut oil in the raw energy bar and olive oil in the edamame hummus and the flax crax. Those lines are not one cooking fat for the cafe, so it stays unrated.",
+      "offerings": [
+        {
+          "name": "#1 Green Valley",
+          "basis": "official-menu",
+          "note": "Listed on the company menu: kale, spinach, romaine, cucumber, celery, lemon, parsley, microgreens. The line does not name a cooking fat.",
+          "sourceUrl": "https://pressedforjuice.com/the-menu"
+        },
+        {
+          "name": "#4 Local Hottie",
+          "basis": "official-menu",
+          "note": "Listed on the company menu: pineapple, coconut water, lemon, local honey, cayenne. The line does not name a cooking fat.",
+          "sourceUrl": "https://pressedforjuice.com/the-menu"
+        },
+        {
+          "name": "Cookies and Cream",
+          "basis": "official-menu",
+          "note": "Listed on the smoothie menu: almond, hazelnut, date, vanilla bean, maple syrup, lava salt, vegan coconut ice cream, cacao nibs, ice. The line names almond and coconut ice cream. It does not name almond oil or coconut oil.",
+          "sourceUrl": "https://pressedforjuice.com/the-menu"
+        },
+        {
+          "name": "Green Bowl",
+          "basis": "official-menu",
+          "note": "Listed on the menu: acai, avocado, banana, kale, spinach, spirulina, hemp granola, blueberry, hemp seed. The line does not name a cooking fat.",
+          "sourceUrl": "https://pressedforjuice.com/the-menu"
+        },
+        {
+          "name": "Vegan Caesar Salad",
+          "basis": "official-menu",
+          "note": "Listed on the menu: romaine, avocado, and a homemade Caesar dressing of cashew, lemon, black pepper, sea salt, garlic, and pumpkin seed, with a vegan parmesan of brazil nut, garlic, and sea salt. The line does not name a cooking oil.",
+          "sourceUrl": "https://pressedforjuice.com/the-menu"
+        },
+        {
+          "name": "Raw Energy Bar",
+          "basis": "official-menu",
+          "fats": [
+            "coconut oil"
+          ],
+          "suggest": "get",
+          "note": "Listed on the snack menu: pistachio, walnut, almond, pecan, sunflower seed, chia seed, flax seed, pumpkin seed, goji berry, cranberry, cinnamon, vanilla, sea salt, local honey, coconut oil. The line names coconut oil. It names sunflower seed and does not name sunflower oil. That is one bar, not a claim about the cafe.",
+          "sourceUrl": "https://pressedforjuice.com/the-menu"
+        },
+        {
+          "name": "Edamame Hummus",
+          "basis": "official-menu",
+          "fats": [
+            "olive oil"
+          ],
+          "suggest": "get",
+          "note": "Listed on the snack menu: soy beans, olive oil, tahini, lemon juice, garlic, sea salt, cumin, coriander. The line names olive oil. That is one snack, not a claim about the cafe.",
+          "sourceUrl": "https://pressedforjuice.com/the-menu"
+        },
+        {
+          "name": "Flax Crax",
+          "basis": "official-menu",
+          "fats": [
+            "olive oil"
+          ],
+          "suggest": "get",
+          "note": "Listed on the snack menu: flax seed, sunflower seed, pumpkin seed, red bell pepper, sun dried tomato, olive oil, sea salt, cayenne. The line names olive oil. It names sunflower seed and does not name sunflower oil. That is one snack, not a claim about the cafe.",
+          "sourceUrl": "https://pressedforjuice.com/the-menu"
+        }
+      ],
+      "sourcedNotes": [
+        {
+          "id": "pressed-fort-apache-item-oils-not-a-cafe",
+          "kind": "menu-item",
+          "text": "The company menu names coconut oil in the raw energy bar and olive oil in the edamame hummus and the flax crax. The cookies and cream smoothie names almond and vegan coconut ice cream and does not name almond oil or coconut oil. The page does not name one cooking fat for the cafe.",
+          "fats": [],
+          "sourceUrl": "https://pressedforjuice.com/the-menu",
+          "accessed": "2026-12-16"
+        }
+      ],
+      "sources": [
+        {
+          "title": "Pressed For Juice find us",
+          "url": "https://pressedforjuice.com/find-us",
+          "accessed": "2026-12-16",
+          "note": "The location block prints 6145 S Fort Apache Rd #506, Las Vegas, NV 89148, and phone (702) 550-8035, and lists the same hours after both stores. A call line higher on the page prints (702) 895-9672 before both addresses. The page's site-location data prints 6145 South Fort Apache Road, #506, Las Vegas, NV 89104. The address copied here is the 89148 line in the location block. The phone copied here is the number printed beside that line. The same number is also printed beside the District store."
+        },
+        {
+          "title": "Pressed For Juice menu",
+          "url": "https://pressedforjuice.com/the-menu",
+          "accessed": "2026-12-16",
+          "note": "The juices, smoothie, bowl, salad, and snacks copied here are on this page."
+        },
+        {
+          "title": "U.S. Census Bureau address point",
+          "url": "https://geocoding.geo.census.gov/geocoder/locations/onelineaddress?address=6145%20S%20Fort%20Apache%20Rd,%20Las%20Vegas,%20NV%2089148&benchmark=Public_AR_Current&format=json",
+          "accessed": "2026-12-16",
+          "note": "Public address point for 6145 S Fort Apache Rd, Las Vegas, NV 89148. Nominatim returned HTTP 629, and Overpass did not return a feature."
+        }
+      ]
+    },
+    {
+      "id": "hells-kitchen-caesars",
+      "name": "Gordon Ramsay Hell's Kitchen",
+      "kind": "restaurant",
+      "city": "Las Vegas",
+      "address": "3570 Las Vegas Blvd South, Las Vegas, NV 89109",
+      "lat": 36.1182852,
+      "lng": -115.1728802,
+      "phone": "702-731-7373",
+      "website": "https://www.caesars.com/caesars-palace/restaurants/gordon-ramsay-hells-kitchen",
+      "hoursNote": "The restaurant page on December 16, 2026 showed a live status of opening at 11:00 AM. It did not print a weekly hours list. Hours change.",
+      "coordinateNote": "The pin is the U.S. Census Bureau public address point for 3570 Las Vegas Blvd S, Las Vegas, NV 89109, the address the restaurant page and the menu page print. Nominatim returned HTTP 629, and Overpass did not return a feature named Hell's Kitchen. The pin is that boulevard address point, not a separate door inside Caesars Palace. It is not the OpenStreetMap indoor room used for Nobu.",
+      "summary": "Gordon Ramsay Hell's Kitchen at Caesars Palace. The restaurant page and the main menu give this address. The menu names lemon butter, butter-poached lobster, citrus beurre blanc, and brown butter gelato on specific dishes. Those lines are not one cooking fat for the kitchen, so the restaurant stays unrated.",
+      "offerings": [
+        {
+          "name": "Oysters on the half shell",
+          "basis": "official-menu",
+          "note": "Listed on the main menu: chef's daily selection, HK mignonette, gin cocktail sauce. The line does not name a cooking fat.",
+          "sourceUrl": "https://www.caesars.com/caesars-palace/restaurants/gordon-ramsay-hells-kitchen/main-menu"
+        },
+        {
+          "name": "Shrimp cocktail",
+          "basis": "official-menu",
+          "note": "Listed on the main menu with gin cocktail sauce. The line does not name a cooking fat.",
+          "sourceUrl": "https://www.caesars.com/caesars-palace/restaurants/gordon-ramsay-hells-kitchen/main-menu"
+        },
+        {
+          "name": "Steak tartare",
+          "basis": "official-menu",
+          "note": "Listed on the main menu: Piedmontese beef, Dijon mustard aioli, black truffle caviar, sous vide egg yolk. The line does not name a cooking fat.",
+          "sourceUrl": "https://www.caesars.com/caesars-palace/restaurants/gordon-ramsay-hells-kitchen/main-menu"
+        },
+        {
+          "name": "Beet salad",
+          "basis": "official-menu",
+          "note": "Listed on the main menu: feta cheese, yogurt, dates, pickled shallots, orange poppy-seed dressing. The line does not name a cooking fat.",
+          "sourceUrl": "https://www.caesars.com/caesars-palace/restaurants/gordon-ramsay-hells-kitchen/main-menu"
+        },
+        {
+          "name": "Roasted shrimp",
+          "basis": "official-menu",
+          "note": "Listed on the main menu: polenta, capers, roasted garlic, lemon butter. The line names lemon butter. That is one dish, not a claim about the kitchen.",
+          "sourceUrl": "https://www.caesars.com/caesars-palace/restaurants/gordon-ramsay-hells-kitchen/main-menu"
+        },
+        {
+          "name": "Lobster risotto",
+          "basis": "official-menu",
+          "note": "Listed on the main menu: butter poached lobster tail, truffle risotto, crispy onions. The line says butter poached. That is one dish, not a claim about the kitchen.",
+          "sourceUrl": "https://www.caesars.com/caesars-palace/restaurants/gordon-ramsay-hells-kitchen/main-menu"
+        },
+        {
+          "name": "Beef Wellington",
+          "basis": "official-menu",
+          "note": "Listed on the main menu: potato puree, glazed root vegetables, red wine demi-glace. The line does not name a cooking fat.",
+          "sourceUrl": "https://www.caesars.com/caesars-palace/restaurants/gordon-ramsay-hells-kitchen/main-menu"
+        },
+        {
+          "name": "Seared salmon",
+          "basis": "official-menu",
+          "note": "Listed on the main menu: potato gnocchi, celery root, seasonal mushrooms, brussels sprouts, citrus beurre blanc. The line names citrus beurre blanc. That is one dish, not a claim about the kitchen.",
+          "sourceUrl": "https://www.caesars.com/caesars-palace/restaurants/gordon-ramsay-hells-kitchen/main-menu"
+        },
+        {
+          "name": "Jidori chicken",
+          "basis": "official-menu",
+          "note": "Listed on the main menu: artichokes, olives, pee wee potatoes, lemon butter sauce. The line names lemon butter sauce. That is one dish, not a claim about the kitchen.",
+          "sourceUrl": "https://www.caesars.com/caesars-palace/restaurants/gordon-ramsay-hells-kitchen/main-menu"
+        },
+        {
+          "name": "Sticky toffee pudding",
+          "basis": "official-menu",
+          "note": "Listed on the main menu with brown butter gelato. The line names brown butter in the gelato. That is one dessert, not a claim about the kitchen.",
+          "sourceUrl": "https://www.caesars.com/caesars-palace/restaurants/gordon-ramsay-hells-kitchen/main-menu"
+        }
+      ],
+      "sourcedNotes": [
+        {
+          "id": "hells-kitchen-named-butters-not-a-kitchen",
+          "kind": "menu-item",
+          "text": "The main menu names lemon butter on the roasted shrimp, butter in the butter-poached lobster risotto, citrus beurre blanc on the seared salmon, lemon butter sauce on the jidori chicken, and brown butter gelato with the sticky toffee pudding. An enhancement is named truffle butter. The menu does not name a fryer oil or one cooking fat for the kitchen.",
+          "fats": [],
+          "sourceUrl": "https://www.caesars.com/caesars-palace/restaurants/gordon-ramsay-hells-kitchen/main-menu",
+          "accessed": "2026-12-16"
+        }
+      ],
+      "sources": [
+        {
+          "title": "Gordon Ramsay Hell's Kitchen",
+          "url": "https://www.caesars.com/caesars-palace/restaurants/gordon-ramsay-hells-kitchen",
+          "accessed": "2026-12-16",
+          "note": "Says the restaurant is at Caesars Palace and prints Call us (866) 733-5827 and Call us (702) 731-7373. The footer prints 3570 Las Vegas Blvd South, Las Vegas, NV 89109, and phone 866-227-5938. On December 16, 2026 the page showed a live status of opening at 11:00 AM and did not print a weekly hours list. The phone copied on this place is the local Call us number."
+        },
+        {
+          "title": "Hell's Kitchen main menu",
+          "url": "https://www.caesars.com/caesars-palace/restaurants/gordon-ramsay-hells-kitchen/main-menu",
+          "accessed": "2026-12-16",
+          "note": "The dishes copied here are on this menu. The footer prints 3570 Las Vegas Blvd South, Las Vegas, NV 89109, and phone 866-227-5938."
+        },
+        {
+          "title": "U.S. Census Bureau address point",
+          "url": "https://geocoding.geo.census.gov/geocoder/locations/onelineaddress?address=3570%20Las%20Vegas%20Blvd%20S,%20Las%20Vegas,%20NV%2089109&benchmark=Public_AR_Current&format=json",
+          "accessed": "2026-12-16",
+          "note": "Public address point for 3570 Las Vegas Blvd S, Las Vegas, NV 89109. Nominatim returned HTTP 629, and Overpass did not return a feature named Hell's Kitchen."
+        }
+      ]
+    },
+    {
+      "id": "bavettes-park-mgm",
+      "name": "Bavette's Steakhouse & Bar",
+      "kind": "restaurant",
+      "city": "Las Vegas",
+      "address": "3770 S Las Vegas Blvd, Las Vegas, NV 89109",
+      "lat": 36.1052366,
+      "lng": -115.1730428,
+      "phone": "702-730-6700",
+      "website": "https://www.bavettessteakhouse.com/vegas/about",
+      "hoursNote": "Copied from the Las Vegas about page and the Park MGM restaurant page on December 16, 2026: Sunday–Thursday 4:30 PM–10:00 PM, Friday–Saturday 4:30 PM–11:00 PM. The Park MGM page prints Monday–Thursday and Sunday 4:30 PM–10:00 PM and Friday–Saturday 4:30 PM–11:00 PM. Hours change.",
+      "coordinateNote": "The pin is the U.S. Census Bureau public address point for 3770 S Las Vegas Blvd, Las Vegas, NV 89109. Nominatim returned HTTP 629, and Overpass did not return a feature named Bavette's. The pin is the resort address both pages print, not a separate door for the dining room.",
+      "summary": "Bavette's Steakhouse & Bar at Park MGM. The about page and the Park MGM page give this address, the reservation phone, and the hours. The menu names olive oil on the bacon roasted tomato, brown butter on the honey glazed salmon, cultured butter with the sourdough, and butter on the mashed potatoes and the sweet potato. Fried chicken does not name a frying oil. Those lines are not one cooking fat for the kitchen, so the restaurant stays unrated.",
+      "offerings": [
+        {
+          "name": "Sizzling Shrimp Scampi",
+          "basis": "official-menu",
+          "note": "Listed on the menu: garlic bread, chilies, parsley. The line does not name a cooking fat. The Park MGM page lists the same dish as garlic bread, chilis, parsley.",
+          "sourceUrl": "https://assets.contentstack.io/v3/assets/bltc6ce635bc4868eb2/bltaa99a36a72fc5834/parkmgm_bavettes_menu.pdf"
+        },
+        {
+          "name": "Baked Goat Cheese",
+          "basis": "official-menu",
+          "note": "Listed on the menu as Baked Goat Cheese (Circa 1992): red sauce, fines herbes, garlic bread. The line does not name a cooking fat.",
+          "sourceUrl": "https://assets.contentstack.io/v3/assets/bltc6ce635bc4868eb2/bltaa99a36a72fc5834/parkmgm_bavettes_menu.pdf"
+        },
+        {
+          "name": "Bacon Roasted Tomato",
+          "basis": "official-menu",
+          "note": "Listed on the menu: watercress, olive oil, herb salt. The line names olive oil. That is one salad, not a claim about the kitchen.",
+          "sourceUrl": "https://assets.contentstack.io/v3/assets/bltc6ce635bc4868eb2/bltaa99a36a72fc5834/parkmgm_bavettes_menu.pdf"
+        },
+        {
+          "name": "Filet Mignon, Petite Duchess Cut",
+          "basis": "official-menu",
+          "note": "Listed on the menu: 6 oz, roasted tomato, béarnaise, watercress, steak salt. The line does not name a cooking fat. The Park MGM page lists the same cut.",
+          "sourceUrl": "https://assets.contentstack.io/v3/assets/bltc6ce635bc4868eb2/bltaa99a36a72fc5834/parkmgm_bavettes_menu.pdf"
+        },
+        {
+          "name": "Honey Glazed Salmon",
+          "basis": "official-menu",
+          "note": "Listed on the menu: black pepper, brown butter, lemon. The line names brown butter. That is one dish, not a claim about the kitchen.",
+          "sourceUrl": "https://assets.contentstack.io/v3/assets/bltc6ce635bc4868eb2/bltaa99a36a72fc5834/parkmgm_bavettes_menu.pdf"
+        },
+        {
+          "name": "Bavette's Spiced Fried Chicken",
+          "basis": "official-menu",
+          "note": "Listed on the menu: mashed potatoes, sweet pea, cipollini gravy. The line says fried. It does not name a frying oil.",
+          "sourceUrl": "https://assets.contentstack.io/v3/assets/bltc6ce635bc4868eb2/bltaa99a36a72fc5834/parkmgm_bavettes_menu.pdf"
+        },
+        {
+          "name": "Hand-made sourdough",
+          "basis": "official-menu",
+          "note": "Listed on the menu as hand-made sourdough with cultured butter and sea salt. The line names cultured butter. That is the bread service, not a claim about the kitchen.",
+          "sourceUrl": "https://assets.contentstack.io/v3/assets/bltc6ce635bc4868eb2/bltaa99a36a72fc5834/parkmgm_bavettes_menu.pdf"
+        },
+        {
+          "name": "Buttery Mashed Potatoes",
+          "basis": "official-menu",
+          "note": "Listed on the menu: garlic confit and chicken jus. The name says buttery. That is one side, not a claim about the kitchen.",
+          "sourceUrl": "https://assets.contentstack.io/v3/assets/bltc6ce635bc4868eb2/bltaa99a36a72fc5834/parkmgm_bavettes_menu.pdf"
+        },
+        {
+          "name": "Broiled Asparagus",
+          "basis": "official-menu",
+          "note": "Listed on the menu: lemon, parmesan, chives. The line does not name a cooking fat.",
+          "sourceUrl": "https://assets.contentstack.io/v3/assets/bltc6ce635bc4868eb2/bltaa99a36a72fc5834/parkmgm_bavettes_menu.pdf"
+        },
+        {
+          "name": "Hot Fudge Sundae Royale",
+          "basis": "official-menu",
+          "note": "Listed on the Park MGM restaurant page: assorted candies and toppings. The line does not name a cooking fat.",
+          "sourceUrl": "https://parkmgm.mgmresorts.com/en/restaurants/bavettes.html"
+        }
+      ],
+      "sourcedNotes": [
+        {
+          "id": "bavettes-named-fats-not-a-kitchen",
+          "kind": "menu-item",
+          "text": "The menu names olive oil on the bacon roasted tomato, brown butter on the honey glazed salmon, cultured butter with the hand-made sourdough, butter in the name of the buttery mashed potatoes, and butter with brown sugar on the baked sweet potato. An enhancement is named maître d'butter. The spiced fried chicken is listed as fried and does not name a frying oil. The menu does not name one cooking fat for the kitchen.",
+          "fats": [],
+          "sourceUrl": "https://assets.contentstack.io/v3/assets/bltc6ce635bc4868eb2/bltaa99a36a72fc5834/parkmgm_bavettes_menu.pdf",
+          "accessed": "2026-12-16"
+        }
+      ],
+      "sources": [
+        {
+          "title": "Bavette's Steakhouse & Bar, Las Vegas",
+          "url": "https://www.bavettessteakhouse.com/vegas/about",
+          "accessed": "2026-12-16",
+          "note": "Prints 3770 S Las Vegas Blvd, Sunday–Thursday 4:30 PM to 10:00 PM, Friday–Saturday 4:30 PM to 11:00 PM, and phone 702.730.6700. Also prints 702.531.2186 for groups of 16 or fewer."
+        },
+        {
+          "title": "Bavette's at Park MGM",
+          "url": "https://parkmgm.mgmresorts.com/en/restaurants/bavettes.html",
+          "accessed": "2026-12-16",
+          "note": "Prints 3770 S Las Vegas Blvd, Las Vegas, NV 89109, reservations 702.730.6700, and the same hours. Lists sizzling shrimp scampi, the petite duchess filet, and the hot fudge sundae royale."
+        },
+        {
+          "title": "Bavette's Park MGM menu",
+          "url": "https://assets.contentstack.io/v3/assets/bltc6ce635bc4868eb2/bltaa99a36a72fc5834/parkmgm_bavettes_menu.pdf",
+          "accessed": "2026-12-16",
+          "note": "The dishes copied here, other than the hot fudge sundae, are on this PDF. The file name is parkmgm_bavettes_menu.pdf. The scampi and the petite duchess filet match the dishes named on the Park MGM page."
+        },
+        {
+          "title": "U.S. Census Bureau address point",
+          "url": "https://geocoding.geo.census.gov/geocoder/locations/onelineaddress?address=3770%20S%20Las%20Vegas%20Blvd,%20Las%20Vegas,%20NV%2089109&benchmark=Public_AR_Current&format=json",
+          "accessed": "2026-12-16",
+          "note": "Public address point for 3770 S Las Vegas Blvd, Las Vegas, NV 89109. Nominatim returned HTTP 629, and Overpass did not return a feature named Bavette's."
         }
       ]
     }

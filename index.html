@@ -57,6 +57,11 @@
 
   <main id="main" tabindex="-1">
     <section id="view-home" class="view" aria-labelledby="homeTitle">
+      <article class="card torty-tip" id="dailyTip" hidden>
+        <h2 class="small-title">Torty’s tip</h2>
+        <p id="dailyTipText"></p>
+        <p id="dailyTipSource" class="help"></p>
+      </article>
       <div class="card intro">
         <h2 id="homeTitle">Scan a package</h2>
         <p>Point the camera at the barcode. Torty reads the ingredient list and moves the arrow to <strong>Avoid</strong>, <strong>Limit</strong>, or <strong>Eat as you like</strong>. A score under 45 is a Fail.</p>
@@ -74,6 +79,25 @@
         </div>
         <p id="manualHelp" class="help">The numbers under the bars. UPC and EAN both work.</p>
       </form>
+
+      <section class="card" id="groceryList">
+        <h2 class="small-title">Grocery list</h2>
+        <p class="help">Saved on this phone. A score is Tortuga’s, from the catalog or the scan. A typed item has no score until you scan it.</p>
+        <form id="listForm" class="paste" autocomplete="off">
+          <label for="listItem" class="label">Add an item</label>
+          <div class="row">
+            <input id="listItem" name="item" type="text" maxlength="80" placeholder="Oat milk, eggs…" enterkeyhint="done">
+            <button type="submit" class="btn btn-secondary">Add</button>
+          </div>
+        </form>
+        <p id="listStatus" class="help" role="status"></p>
+        <ul id="listItems" class="list-items"></ul>
+        <div class="link-row">
+          <button type="button" class="btn btn-outline" data-act="copy-list">Copy</button>
+          <button type="button" class="btn btn-outline" data-act="share-list">Share</button>
+          <button type="button" class="btn btn-outline" data-act="clear-list">Clear</button>
+        </div>
+      </section>
 
       <div id="catalogWelcome" class="card" hidden>
         <h2 class="small-title">In the catalog</h2>
@@ -531,6 +555,8 @@
   <script src="rules.js" defer></script>
   <script src="places.js" defer></script>
   <script src="torty.js" defer></script>
+  <script src="tips.js" defer></script>
+  <script src="list.js" defer></script>
   <script src="scout.js" defer></script>
   <script src="app.js" defer></script>
 </body>

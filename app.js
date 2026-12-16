@@ -15,9 +15,12 @@
   var PRODUCT_REPORTS_KEY = 'tortuga.productReports.v1';
   var PROFILE_KEY = 'tortuga.profile.v1';
   var CHAT_KEY = 'tortuga.chat.v1';
+  var LIST_KEY = 'tortuga.list.v1';
   var MENU_KEY = 'tortuga.menu.v1';
   var Places = window.TortugaPlaces;
   var Chat = window.TortugaChat;
+  var Tips = window.TortugaTips;
+  var Grocery = window.TortugaList;
   var Scout = window.TortugaScout;
   var GROK_BOT = 'grokbot://app/v1/agent?id=a4483b75-73bb-47ac-8893-938cbf85736a';
   var PHOTO_DB = 'tortuga-photos';
@@ -934,6 +937,117 @@
   function saveChat(session) {
     try { localStorage.setItem(CHAT_KEY, JSON.stringify(session)); } catch (e) {}
   }
+  function loadList() {
+    try {
+      var saved = JSON.parse(localStorage.getItem(LIST_KEY));
+      return Array.isArray(saved) ? saved : [];
+    } catch (e) { return []; }
+  }
+  function saveList(items) {
+    try { localStorage.setItem(LIST_KEY, JSON.stringify(items || [])); } catch (e) {}
+  }
+  function setListStatus(message) {
+    var el = $('listStatus');
+    if (el) el.textContent = message || '';
+  }
+  function listItemFromCode(code) {
+    if (lastProduct && lastGrade && String(lastProduct.code || '') === String(code || '') && code) {
+      return {
+        name: lastProduct.name,
+        brand: lastProduct.brand || '',
+        code: String(code),
+        score: lastGrade.score,
+        bandLabel: lastGrade.band && lastGrade.band.label ? lastGrade.band.label : '',
+        kind: lastProduct.kind || 'food'
+      };
+    }
+    var raw = (code && (findCatalog(code) || findHousehold(code))) || null;
+    if (!raw) {
+      var mine = code ? findMine(code) : null;
+      if (mine) raw = mine;
+    }
+    if (!raw) return null;
+    var grade = raw.grade || {};
+    return {
+      name: raw.name,
+      brand: raw.brand || '',
+      code: String(raw.barcode || raw.code || code || ''),
+      score: grade.score == null ? null : grade.score,
+      bandLabel: grade.bandLabel || '',
+      kind: raw.kind === 'household' ? 'household' : 'food'
+    };
+  }
+  function addToGrocery(input) {
+    if (!Grocery) return;
+    input = input || {};
+    var item = null;
+    if (input.code) item = listItemFromCode(input.code);
+    if (!item && input.name) {
+      var score = input.score == null || input.score === '' ? null : Number(input.score);
+      item = {
+        name: input.name,
+        brand: input.brand || '',
+        code: input.code || '',
+        score: score !== score ? null : score,
+        bandLabel: input.band || '',
+        kind: input.kind || ''
+      };
+    }
+    if (!item) {
+      setListStatus('That item needs a name.');
+      return;
+    }
+    var result = Grocery.add(loadList(), item);
+    saveList(result.items);
+    renderList();
+    if (result.status === 'duplicate') setListStatus(item.name + ' is already on the list.');
+    else if (result.status === 'added') setListStatus('Added ' + item.name + ' on this phone.');
+    else setListStatus('That item needs a name.');
+  }
+  function renderList() {
+    var box = $('listItems');
+    if (!box || !Grocery) return;
+    var items = loadList();
+    if (!items.length) {
+      box.innerHTML = '<li class="help">Nothing on the list yet. Scan a package, ask Torty, or type an item.</li>';
+      return;
+    }
+    box.innerHTML = items.map(function (item) {
+      var grade = item.score == null ? '' : '<span class="list-grade">' + esc(String(item.score)) + (item.bandLabel ? ' ' + esc(item.bandLabel) : '') + '</span>';
+      return '<li class="list-row' + (item.checked ? ' checked' : '') + '">' +
+        '<label class="list-check" data-act="toggle-list" data-id="' + esc(item.id) + '">' +
+          '<input type="checkbox"' + (item.checked ? ' checked' : '') + ' tabindex="-1" aria-hidden="true">' +
+          '<span><span class="list-name">' + esc(item.name) + '</span>' +
+          (item.brand ? ' <span class="list-brand">' + esc(item.brand) + '</span>' : '') + '</span></label>' +
+        grade +
+        '<button type="button" class="btn btn-outline" data-act="remove-list" data-id="' + esc(item.id) + '">Remove</button></li>';
+    }).join('');
+  }
+  function listButtons(p, g) {
+    var score = g && g.score != null ? String(g.score) : '';
+    var band = g && g.band && g.band.label ? g.band.label : '';
+    return '<button type="button" class="btn btn-outline" data-act="add-list" data-code="' + esc(p.code || '') +
+      '" data-name="' + esc(p.name || '') + '" data-brand="' + esc(p.brand || '') +
+      '" data-score="' + esc(score) + '" data-band="' + esc(band) + '" data-kind="' + esc(p.kind || 'food') + '">Add to grocery list</button>' +
+      '<button type="button" class="btn btn-outline" data-act="show-list">Grocery list</button>';
+  }
+  function renderDailyTip() {
+    var card = $('dailyTip');
+    if (!card || !Tips) return;
+    var tip = Tips.pick({ reports: newsReports, summary: R.rulesSummary(), date: Tips.today() });
+    if (!tip) { card.hidden = true; return; }
+    card.hidden = false;
+    $('dailyTipText').textContent = tip.text;
+    var source = '';
+    if (tip.href) {
+      source = '<a href="' + esc(tip.href) + '" target="_blank" rel="noopener">' + esc(tip.sourceName) + '</a>';
+    } else if (tip.act) {
+      source = '<button type="button" class="btn btn-outline" data-act="' + esc(tip.act) + '">' + esc(tip.sourceName) + '</button>';
+    } else {
+      source = esc(tip.sourceName);
+    }
+    $('dailyTipSource').innerHTML = 'Source: ' + source;
+  }
   function slimCatalogProduct(raw, kind) {
     return {
       name: raw.name || '',
@@ -987,7 +1101,11 @@
     if (link.place) attrs += ' data-place="' + esc(link.place) + '"';
     if (link.name) attrs += ' data-name="' + esc(link.name) + '"';
     if (link.kind) attrs += ' data-kind="' + esc(link.kind) + '"';
-    return '<button ' + attrs + '>' + esc(link.label) + '</button>';
+    var html = '<button ' + attrs + '>' + esc(link.label) + '</button>';
+    if (link.act === 'lookup' && link.code) {
+      html += '<button type="button" class="chat-link" data-act="add-list" data-code="' + esc(link.code) + '">Add to list</button>';
+    }
+    return html;
   }
   function renderTorty() {
     if (!Chat || !$('tortyLog')) return;
@@ -1078,7 +1196,8 @@
     if (!p.ingredients) {
       views.result.innerHTML = headerBlock(p) +
         '<div class="notice" role="status"><strong>No ingredient list yet</strong>Paste the list from the package and mark any certifications.</div>' +
-        pasteBox(p) + productReportSection(p);
+        pasteBox(p) + productReportSection(p) +
+        '<div class="link-row">' + listButtons(p, null) + '</div>';
       attachPhoto(p, $('packFrame'));
       bindPaste();
       bindProductReport(p);
@@ -1121,7 +1240,7 @@
     var labs = labsForProduct(p);
     var labHtml = labs.length ? labs.map(labCard).join('') : '';
     views.result.innerHTML = headerBlock(p) + meterHtml(g.score) + tortyHtml(p, g) + flagsHtml + more + buyHtml(p, g.score) + labHtml + productReportSection(p) + publishBlock(p, g) + scoutAfterHtml() +
-      '<div class="link-row"><button type="button" class="btn btn-secondary" data-act="start-scan">Scan another</button><button type="button" class="btn btn-outline" data-act="ask-torty">Ask Torty</button></div>';
+      '<div class="link-row"><button type="button" class="btn btn-secondary" data-act="start-scan">Scan another</button><button type="button" class="btn btn-outline" data-act="ask-torty">Ask Torty</button>' + listButtons(p, g) + '</div>';
     animateNeedles(views.result);
     attachPhoto(p, $('packFrame'));
     bindPaste();
@@ -1146,7 +1265,7 @@
       mathHtml(g, 'Tortuga household score') +
       '</section>';
     views.result.innerHTML = headerBlock(p) + meterHtml(g.score) + tortyHtml(p, g) + flagsHtml + more + buyHtml(p, g.score) + productReportSection(p) + publishBlock(p, g) + scoutAfterHtml() +
-      '<div class="link-row"><button type="button" class="btn btn-secondary" data-act="start-scan">Scan another</button><button type="button" class="btn btn-outline" data-act="ask-torty">Ask Torty</button></div>';
+      '<div class="link-row"><button type="button" class="btn btn-secondary" data-act="start-scan">Scan another</button><button type="button" class="btn btn-outline" data-act="ask-torty">Ask Torty</button>' + listButtons(p, g) + '</div>';
     animateNeedles(views.result);
     attachPhoto(p, $('packFrame'));
     bindProductReport(p);
@@ -1486,6 +1605,8 @@
     setTabCurrent('scan');
     writeUrl(tabPath('scan'), true);
     renderRecent();
+    renderList();
+    renderDailyTip();
   }
   function showTab(name, replace) {
     if (scanning) stopScan();
@@ -2258,6 +2379,49 @@
     var act = b.dataset.act;
     if (act === 'retry-scan' || act === 'start-scan') startScan();
     else if (act === 'home') showHome();
+    else if (act === 'show-list') {
+      showHome();
+      if ($('groceryList') && $('groceryList').scrollIntoView) $('groceryList').scrollIntoView({ block: 'start' });
+    } else if (act === 'add-list') {
+      e.preventDefault();
+      addToGrocery({
+        code: b.dataset.code || '',
+        name: b.dataset.name || '',
+        brand: b.dataset.brand || '',
+        score: b.dataset.score,
+        band: b.dataset.band || '',
+        kind: b.dataset.kind || ''
+      });
+    } else if (act === 'toggle-list') {
+      e.preventDefault();
+      if (b.dataset.id && Grocery) {
+        saveList(Grocery.toggle(loadList(), b.dataset.id));
+        renderList();
+      }
+    } else if (act === 'remove-list') {
+      if (b.dataset.id && Grocery) {
+        saveList(Grocery.remove(loadList(), b.dataset.id));
+        renderList();
+        setListStatus('Removed from the list.');
+      }
+    } else if (act === 'clear-list') {
+      if (Grocery && window.confirm('Clear the grocery list on this phone?')) {
+        saveList(Grocery.clear());
+        renderList();
+        setListStatus('List cleared.');
+      }
+    } else if (act === 'copy-list') {
+      var copyText = Grocery ? Grocery.asText(loadList()) : '';
+      if (navigator.clipboard && navigator.clipboard.writeText) navigator.clipboard.writeText(copyText).catch(function () {});
+      setListStatus('Copied the list.');
+    } else if (act === 'share-list') {
+      var shareText = Grocery ? Grocery.asText(loadList()) : '';
+      if (navigator.share) navigator.share({ title: 'Grocery list', text: shareText }).catch(function () {});
+      else if (navigator.clipboard && navigator.clipboard.writeText) {
+        navigator.clipboard.writeText(shareText).catch(function () {});
+        setListStatus('Sharing isn’t available, so the list was copied.');
+      }
+    }
     else if (act === 'back') { if (history.length > 1) history.back(); else showHome(); }
     else if (act === 'lookup') openCode(b.dataset.code, true);
     else if (act === 'standards') openStandards();
@@ -2666,7 +2830,13 @@
     indexHousehold((all[3] && all[3].products) || []);
     indexPlaces(all[5] || {});
   });
-  window.__tortugaData.then(function () { applyLocation(true); });
+  window.__tortugaData.then(function () { applyLocation(true); renderDailyTip(); renderList(); });
+  if ($('listForm')) $('listForm').addEventListener('submit', function (e) {
+    e.preventDefault();
+    var input = $('listItem');
+    addToGrocery({ name: input ? input.value : '' });
+    if (input) input.value = '';
+  });
 
   if ('serviceWorker' in navigator && location.protocol === 'https:') {
     window.addEventListener('load', function () { navigator.serviceWorker.register('sw.js').catch(function () {}); });

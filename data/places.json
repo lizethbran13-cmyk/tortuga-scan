@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated": "2026-12-16",
+  "updated": "2026-12-20",
   "area": {
     "name": "Las Vegas and Henderson, Nevada",
     "center": [-115.14, 36.08],
@@ -9771,6 +9771,460 @@
           "url": "https://geocoding.geo.census.gov/geocoder/locations/onelineaddress?address=3770%20S%20Las%20Vegas%20Blvd,%20Las%20Vegas,%20NV%2089109&benchmark=Public_AR_Current&format=json",
           "accessed": "2026-12-16",
           "note": "Public address point for 3770 S Las Vegas Blvd, Las Vegas, NV 89109. Nominatim returned HTTP 629, and Overpass did not return a feature named Bavette's."
+        }
+      ]
+    },
+    {
+      "id": "hummus-bowls-wraps-henderson",
+      "name": "HUMMUS Bowls & Wraps, Henderson",
+      "kind": "restaurant",
+      "city": "Henderson",
+      "address": "10895 S Eastern Ave #100, Henderson, NV 89052",
+      "lat": 35.9952694,
+      "lng": -115.1010426,
+      "phone": "702-778-6300",
+      "website": "https://hummusbowls.com/locations",
+      "hoursNote": "Copied from the official locations page on December 20, 2026: 10AM - 8PM daily. Hours change.",
+      "coordinateNote": "The pin is the U.S. Census Bureau public address point for 10895 S Eastern Ave, Henderson, NV 89052. The pin is that address point, not a surveyed door.",
+      "summary": "Fast-casual Mediterranean bowls, wraps, and kabobs in Henderson. The official About page states food is prepared fresh daily in small batches with natural ingredients and that they are in the process of transforming the menu to be completely seed oil free, without publishing a full cooking-fat list yet.",
+      "offerings": [
+        {
+          "name": "BOWL Chicken",
+          "basis": "official-menu",
+          "note": "Listed on the official menu: all natural, marinated in house with special herbs and spices, finished on a char-grill. The line does not name a cooking fat.",
+          "sourceUrl": "https://www.hummusbowls.com/menu"
+        },
+        {
+          "name": "BOWL Grilled Chicken Kabob",
+          "basis": "official-menu",
+          "note": "Listed on the official menu: skewered flame-grilled chicken breast marinated in-house spices and yogurt. The line does not name a cooking fat.",
+          "sourceUrl": "https://www.hummusbowls.com/menu"
+        },
+        {
+          "name": "BOWL Honey Harissa Chicken",
+          "basis": "official-menu",
+          "note": "Listed on the official menu: all natural chicken marinated in a tomato stew with harissa spice. The line does not name a cooking fat.",
+          "sourceUrl": "https://www.hummusbowls.com/menu"
+        },
+        {
+          "name": "Apollo Wrap",
+          "basis": "official-menu",
+          "note": "Listed on the official menu: lamb and beef gyro, pickled onion, diced tomato, and mint tzatziki. The line does not name a cooking fat.",
+          "sourceUrl": "https://www.hummusbowls.com/menu"
+        },
+        {
+          "name": "BOWL Beef & Lamb Kefta",
+          "basis": "official-menu",
+          "note": "Listed on the official menu: skewered flame-grilled beef and lamb seasoned with house spices. The line does not name a cooking fat.",
+          "sourceUrl": "https://www.hummusbowls.com/menu"
+        },
+        {
+          "name": "BOWL Braised Lamb",
+          "basis": "official-menu",
+          "note": "Listed on the official menu: slow braised in a tomato-based broth with Mediterranean herbs and spices. The line does not name a cooking fat.",
+          "sourceUrl": "https://www.hummusbowls.com/menu"
+        },
+        {
+          "name": "BOWL Filet Mignon Kabob",
+          "basis": "official-menu",
+          "note": "Listed on the official menu: beef marinated with coriander, cumin, and cardamom. The line does not name a cooking fat.",
+          "sourceUrl": "https://www.hummusbowls.com/menu"
+        },
+        {
+          "name": "Falafel Bowl",
+          "basis": "official-menu",
+          "note": "Featured on the official menu as Falafel Bowl. The bowl listing is BOWL Vegan Falafel: chickpeas, fava beans, fresh herbs and spices, flash fried. The line says flash fried and does not name a frying oil.",
+          "sourceUrl": "https://www.hummusbowls.com/menu"
+        },
+        {
+          "name": "Halloumi Bowl",
+          "basis": "official-menu",
+          "note": "Featured on the official menu as Halloumi Bowl. The bowl listing is BOWL Halloumi Cheese, imported from Cyprus. The line does not name a cooking fat.",
+          "sourceUrl": "https://www.hummusbowls.com/menu"
+        },
+        {
+          "name": "Shrimp Kabob",
+          "basis": "official-menu",
+          "note": "Featured on the official menu as Shrimp Kabob. The bowl listing is BOWL Grilled Shrimp Kabob: skewered flame-grilled jumbo shrimp seasoned with house spices. The line does not name a cooking fat.",
+          "sourceUrl": "https://www.hummusbowls.com/menu"
+        }
+      ],
+      "sourcedNotes": [
+        {
+          "id": "hummus-henderson-fresh-seed-oil-transition",
+          "kind": "quality",
+          "text": "The official About page says everything is prepared fresh daily, in small batches, with real, natural ingredients, and that they are in the process of transforming the entire menu to be completely seed oil free. No full kitchen cooking-fat breakdown is published yet.",
+          "fats": [],
+          "sourceUrl": "https://hummusbowls.com/about",
+          "accessed": "2026-12-20"
+        }
+      ],
+      "sources": [
+        {
+          "title": "HUMMUS Bowls & Wraps locations",
+          "url": "https://hummusbowls.com/locations",
+          "accessed": "2026-12-20",
+          "note": "Prints the Henderson address 10895 S Eastern Ave #100, Henderson, NV 89052, phone 702-778-6300, and hours 10AM - 8PM daily."
+        },
+        {
+          "title": "HUMMUS Bowls & Wraps menu",
+          "url": "https://www.hummusbowls.com/menu",
+          "accessed": "2026-12-20",
+          "note": "The dishes copied here are on this page, including the featured Falafel Bowl, Halloumi Bowl, and Shrimp Kabob."
+        },
+        {
+          "title": "HUMMUS Bowls & Wraps about",
+          "url": "https://hummusbowls.com/about",
+          "accessed": "2026-12-20",
+          "note": "Says food is prepared fresh daily in small batches with natural ingredients, and that the menu is in the process of becoming completely seed oil free."
+        },
+        {
+          "title": "U.S. Census Bureau address point",
+          "url": "https://geocoding.geo.census.gov/geocoder/locations/onelineaddress?address=10895%20S%20Eastern%20Ave,%20Henderson,%20NV%2089052&benchmark=Public_AR_Current&format=json",
+          "accessed": "2026-12-20",
+          "note": "Public address point for 10895 S Eastern Ave, Henderson, NV 89052."
+        }
+      ]
+    },
+    {
+      "id": "proteinhouse-eastern",
+      "name": "PROTEINHOUSE, Eastern Avenue",
+      "kind": "restaurant",
+      "city": "Las Vegas",
+      "address": "9555 S Eastern Ave Ste 125, Las Vegas, NV 89123",
+      "lat": 36.0161484,
+      "lng": -115.1187846,
+      "phone": "702-816-3647",
+      "website": "https://www.proteinhouse.com/location/las-vegas-nv-s-eastern-ave/",
+      "hoursNote": "Copied from the official location page on December 20, 2026: Monday - Sunday 7 AM to 9 PM. Hours change.",
+      "coordinateNote": "The pin is the U.S. Census Bureau public address point for 9555 S Eastern Ave, Las Vegas, NV 89123. The pin is that address point, not a surveyed door.",
+      "summary": "High-protein fast-casual restaurant at Sansone Richmar Plaza in Silverado Ranch near Henderson serving breakfast, bowls, burgers, and shakes with published calories and macros. The official menu lists grass-fed bison, 100% grass-fed and grass-finished beef, ABF poultry, and organic Ezekiel muffins and granola, without publishing a full cooking-oil breakdown.",
+      "offerings": [
+        {
+          "name": "Breakfast Sandwich",
+          "basis": "official-menu",
+          "note": "Listed on the official menu: 4 egg whites, turkey bacon, cheddar, served on organic Ezekiel English muffin with side of fruit. The line does not name a cooking fat.",
+          "sourceUrl": "https://www.proteinhouse.com/menu/"
+        },
+        {
+          "name": "Muscle Boy",
+          "basis": "official-menu",
+          "note": "Listed on the official menu: 100% Angus beef steak, 6 egg whites, sweet potato rounds, served with organic Ezekiel English muffin. The line does not name a cooking fat.",
+          "sourceUrl": "https://www.proteinhouse.com/menu/"
+        },
+        {
+          "name": "PH Greek Yogurt",
+          "basis": "official-menu",
+          "note": "Listed on the official menu: Greek yogurt topped with Purely Elizabeth organic gluten-free granola, banana, blueberries, strawberries, and organic honey. The line does not name a cooking fat.",
+          "sourceUrl": "https://www.proteinhouse.com/menu/"
+        },
+        {
+          "name": "Super Bird Omelette",
+          "basis": "official-menu",
+          "note": "Listed on the official menu: 6 egg whites, turkey patty (ABF), cottage cheese, tomatoes, cilantro, served with side of fruit. The line does not name a cooking fat.",
+          "sourceUrl": "https://www.proteinhouse.com/menu/"
+        },
+        {
+          "name": "PH Breakfast Burrito",
+          "basis": "official-menu",
+          "note": "Listed on the official menu: grilled chicken (ABF), turkey bacon bits, 4 egg whites, cheddar, avocado, black bean salsa, served with side of fruit. The line does not name a cooking fat.",
+          "sourceUrl": "https://www.proteinhouse.com/menu/"
+        },
+        {
+          "name": "PH Loaded Pancakes",
+          "basis": "official-menu",
+          "note": "Listed on the official menu: scratch-made protein pancakes topped with unsweetened coconut flakes and a choice of fruit. The line names coconut flakes. It does not name coconut oil.",
+          "sourceUrl": "https://www.proteinhouse.com/menu/"
+        },
+        {
+          "name": "PH Burger",
+          "basis": "official-menu",
+          "note": "Listed on the official menu: grass-fed bison patty, 3 egg whites, cheddar, tomato, lettuce, served with side of fruit. The line does not name a cooking fat.",
+          "sourceUrl": "https://www.proteinhouse.com/menu/"
+        },
+        {
+          "name": "Muscle Builder",
+          "basis": "official-menu",
+          "note": "Listed on the official menu: 2 grass-fed bison patties, turkey bacon, cheddar, caramelized onions, served with side of fruit. The line does not name a cooking fat.",
+          "sourceUrl": "https://www.proteinhouse.com/menu/"
+        },
+        {
+          "name": "GFB",
+          "basis": "official-menu",
+          "note": "Listed on the official menu: 100% grass-fed and grass-finished beef patty, cheddar, pickles, caramelized onions, housemade thousand island sauce, served with side of fruit. The line does not name a cooking fat.",
+          "sourceUrl": "https://www.proteinhouse.com/menu/"
+        },
+        {
+          "name": "BBQ Turkey",
+          "basis": "official-menu",
+          "note": "Listed on the official menu: turkey patty (ABF), turkey bacon, cheddar, mushrooms, red peppers, red onions, housemade BBQ sauce, served with side of fruit. The line does not name a cooking fat.",
+          "sourceUrl": "https://www.proteinhouse.com/menu/"
+        }
+      ],
+      "sourcedNotes": [
+        {
+          "id": "proteinhouse-eastern-menu-sourcing",
+          "kind": "quality",
+          "text": "The official menu lists grass-fed bison, 100% grass-fed and grass-finished beef, ABF chicken and turkey, organic Ezekiel English muffins, Purely Elizabeth organic gluten-free granola, and organic honey. The meal-prep page lists Antibiotic-Free Chicken. No kitchen cooking-oil breakdown is published on the menu page.",
+          "fats": [],
+          "sourceUrl": "https://www.proteinhouse.com/menu/",
+          "accessed": "2026-12-20"
+        }
+      ],
+      "sources": [
+        {
+          "title": "PROTEINHOUSE Eastern Ave",
+          "url": "https://www.proteinhouse.com/location/las-vegas-nv-s-eastern-ave/",
+          "accessed": "2026-12-20",
+          "note": "Prints 9555 S Eastern Ave Ste 125, Las Vegas, Nevada 89123, phone (702) 816-3647, and Monday - Sunday 7 AM to 9 PM. Says the restaurant is at Sansone Richmar Plaza in Silverado Ranch, near Henderson."
+        },
+        {
+          "title": "PROTEINHOUSE menu",
+          "url": "https://www.proteinhouse.com/menu/",
+          "accessed": "2026-12-20",
+          "note": "The dishes copied here are on this page, with published calories and macros, grass-fed bison, grass-fed and grass-finished beef, ABF poultry, and organic Ezekiel muffins and granola."
+        },
+        {
+          "title": "PROTEINHOUSE homepage",
+          "url": "https://www.proteinhouse.com/",
+          "accessed": "2026-12-20",
+          "note": "Prints Olive Oil Only and says they cook exclusively with olive oil and use no seed oils."
+        },
+        {
+          "title": "PROTEINHOUSE meal prep",
+          "url": "https://www.proteinhouse.com/mealprep/",
+          "accessed": "2026-12-20",
+          "note": "Lists Antibiotic-Free Chicken and Grass-Fed Bison among meal-prep choices."
+        },
+        {
+          "title": "U.S. Census Bureau address point",
+          "url": "https://geocoding.geo.census.gov/geocoder/locations/onelineaddress?address=9555%20S%20Eastern%20Ave,%20Las%20Vegas,%20NV%2089123&benchmark=Public_AR_Current&format=json",
+          "accessed": "2026-12-20",
+          "note": "Public address point for 9555 S Eastern Ave, Las Vegas, NV 89123."
+        }
+      ]
+    },
+    {
+      "id": "noras-italian-cuisine",
+      "name": "Nora's Italian Cuisine",
+      "kind": "restaurant",
+      "city": "Las Vegas",
+      "address": "5780 W Flamingo Rd, Las Vegas, NV 89103",
+      "lat": 36.1148779,
+      "lng": -115.2204356,
+      "phone": "702-873-8990",
+      "website": "https://norascuisine.com/",
+      "hoursNote": "Copied from the official contact page on December 20, 2026: Monday–Thursday 11:00am - 10:00pm, Friday 11:00am - 11:00pm, Saturday 4:00pm - 11:00pm, Sunday 4:00pm - 10:00pm. The homepage prints the same hours. Hours change.",
+      "coordinateNote": "The pin is the U.S. Census Bureau public address point for 5780 W Flamingo Rd, Las Vegas, NV 89103. The pin is that address point, not a surveyed door.",
+      "summary": "Long-running family-owned Las Vegas Italian restaurant on West Flamingo Road (serving since 1992) known for handmade pasta, seafood, and classic Italian dishes. The official site does not publish a full kitchen cooking-fat list.",
+      "offerings": [
+        {
+          "name": "Shrimp Scampi",
+          "basis": "official-menu",
+          "note": "Listed on the favorites menu: shallots, garlic, white wine butter sauce. The line names butter. That is one dish, not a claim about the kitchen.",
+          "sourceUrl": "https://norascuisine.com/menu-favorites-in-color/"
+        },
+        {
+          "name": "Sweet & Sour Meatballs",
+          "basis": "official-menu",
+          "note": "Listed on the favorites menu: beef/pork, red wine reduction. The line does not name a cooking fat.",
+          "sourceUrl": "https://norascuisine.com/menu-favorites-in-color/"
+        },
+        {
+          "name": "Truffle Fries",
+          "basis": "official-menu",
+          "note": "Listed on the favorites menu: Idaho homecut potatoes, truffle infused salt, parmesan cheese, Sottocenere cheese. The line does not name a frying oil.",
+          "sourceUrl": "https://norascuisine.com/menu-favorites-in-color/"
+        },
+        {
+          "name": "Salmon Piccata",
+          "basis": "official-menu",
+          "note": "Listed on the favorites menu: organic Scottish salmon, lemon caper sauce, sautéed spinach. The line does not name a cooking fat.",
+          "sourceUrl": "https://norascuisine.com/menu-favorites-in-color/"
+        },
+        {
+          "name": "Linguini & Clams",
+          "basis": "official-menu",
+          "note": "Listed on the favorites menu: garlic and oil, white wine, Manila clams. The line names oil and does not name the oil type.",
+          "sourceUrl": "https://norascuisine.com/menu-favorites-in-color/"
+        },
+        {
+          "name": "Grilled Certified Angus Beef Rib-Eye",
+          "basis": "official-menu",
+          "note": "Listed on the favorites menu: 16 oz. boneless, herb butter, truffle fries. The line names herb butter. That is one dish, not a claim about the kitchen.",
+          "sourceUrl": "https://norascuisine.com/menu-favorites-in-color/"
+        },
+        {
+          "name": "Branzino",
+          "basis": "official-menu",
+          "note": "The homepage lists Branzino as whole Mediterranean sea bass, arugula, artisan sea salt. The favorites page currently prints the rib-eye line under Branzino. The homepage line does not name a cooking fat.",
+          "sourceUrl": "https://norascuisine.com/"
+        },
+        {
+          "name": "Grilled Filet",
+          "basis": "official-menu",
+          "note": "Listed on the favorites menu: 8oz beef tenderloin, browned butter, grilled vegetables. The line names browned butter. That is one dish, not a claim about the kitchen.",
+          "sourceUrl": "https://norascuisine.com/menu-favorites-in-color/"
+        },
+        {
+          "name": "Tiramisù",
+          "basis": "official-menu",
+          "note": "Listed on the favorites menu: mascarpone cheese, Kahlua, brandy, espresso. The line does not name a cooking fat.",
+          "sourceUrl": "https://norascuisine.com/menu-favorites-in-color/"
+        },
+        {
+          "name": "Cannoli",
+          "basis": "official-menu",
+          "note": "Listed on the favorites menu: vanilla ricotta cream, chocolate chips, pistachios. The line does not name a cooking fat.",
+          "sourceUrl": "https://norascuisine.com/menu-favorites-in-color/"
+        }
+      ],
+      "sourcedNotes": [
+        {
+          "id": "noras-favorites-salmon-not-a-kitchen-fat",
+          "kind": "menu-item",
+          "text": "The official menu favorites page lists organic Scottish salmon on the Salmon Piccata, but does not publish a full kitchen cooking-fat or fryer-oil list.",
+          "fats": [],
+          "sourceUrl": "https://norascuisine.com/menu-favorites-in-color/",
+          "accessed": "2026-12-20"
+        }
+      ],
+      "sources": [
+        {
+          "title": "Nora's Italian Cuisine",
+          "url": "https://norascuisine.com/",
+          "accessed": "2026-12-20",
+          "note": "Prints 5780 West Flamingo Road, phone 702-873-8990, serving since 1992, and the Branzino description of whole Mediterranean sea bass, arugula, artisan sea salt. Also prints the weekly hours."
+        },
+        {
+          "title": "Nora's Italian Cuisine contact",
+          "url": "https://norascuisine.com/contact/",
+          "accessed": "2026-12-20",
+          "note": "Prints 5780 West Flamingo Road, phone 702-873-8990, and hours Monday–Thursday 11:00am - 10:00pm, Friday 11:00am - 11:00pm, Saturday 4:00pm - 11:00pm, Sunday 4:00pm - 10:00pm."
+        },
+        {
+          "title": "Nora's menu favorites",
+          "url": "https://norascuisine.com/menu-favorites-in-color/",
+          "accessed": "2026-12-20",
+          "note": "The favorites copied here, other than the homepage Branzino description, are on this page. The Branzino block on this page currently repeats the rib-eye line."
+        },
+        {
+          "title": "U.S. Census Bureau address point",
+          "url": "https://geocoding.geo.census.gov/geocoder/locations/onelineaddress?address=5780%20W%20Flamingo%20Rd,%20Las%20Vegas,%20NV%2089103&benchmark=Public_AR_Current&format=json",
+          "accessed": "2026-12-20",
+          "note": "Public address point for 5780 W Flamingo Rd, Las Vegas, NV 89103."
+        }
+      ]
+    },
+    {
+      "id": "north-italia-henderson",
+      "name": "North Italia, Henderson",
+      "kind": "restaurant",
+      "city": "Henderson",
+      "address": "2235 Village View Dr, Henderson, NV 89052",
+      "lat": 36.0230459,
+      "lng": -115.0859587,
+      "phone": "702-725-1128",
+      "website": "https://www.northitalia.com/locations/henderson-nv/",
+      "hoursNote": "Copied from the official Henderson page on December 20, 2026: Lunch Mon–Fri 11am - 4pm, Dinner Sun–Thu 4pm - 10pm and Fri–Sat 4pm - 11pm, Brunch Sat–Sun 10am - 4pm, Happy Hour Mon–Fri 3pm - 6pm. Hours change.",
+      "coordinateNote": "The pin is the U.S. Census Bureau public address point for 2235 Village View Dr, Henderson, NV 89052. The pin is that address point, not a surveyed door.",
+      "summary": "Modern Italian restaurant in Henderson serving scratch-made pasta, pizza, starters, and salads. The official Henderson page publishes the menu with dish descriptions, but does not publish a full kitchen cooking-fat list.",
+      "offerings": [
+        {
+          "name": "Grilled Bread & Good Olive Oil",
+          "basis": "official-menu",
+          "note": "Listed on the Henderson menu: grana padano and herbs. The dish name says Good Olive Oil. That is the bread service, not a claim about the kitchen.",
+          "sourceUrl": "https://www.northitalia.com/locations/henderson-nv/"
+        },
+        {
+          "name": "Grilled Artichoke",
+          "basis": "official-menu",
+          "note": "Listed on the Henderson menu: sea salt, agrumato, lemon aioli. The line does not name a cooking fat.",
+          "sourceUrl": "https://www.northitalia.com/locations/henderson-nv/"
+        },
+        {
+          "name": "Italian Meatballs",
+          "basis": "official-menu",
+          "note": "Listed on the Henderson menu: creamy polenta, rustic marinara, grana padano. The line does not name a cooking fat.",
+          "sourceUrl": "https://www.northitalia.com/locations/henderson-nv/"
+        },
+        {
+          "name": "Yellowtail Crudo",
+          "basis": "official-menu",
+          "note": "Listed on the Henderson menu: castelvetrano olive, caper, orange, Sicilian pistachio, mint, avocado, aleppo pepper. The line does not name a cooking fat.",
+          "sourceUrl": "https://www.northitalia.com/locations/henderson-nv/"
+        },
+        {
+          "name": "Arugula & Avocado",
+          "basis": "official-menu",
+          "note": "Listed on the Henderson salad menu: shaved fennel, lemon, grana padano, evoo. The line names evoo. That is one salad, not a claim about the kitchen.",
+          "sourceUrl": "https://www.northitalia.com/locations/henderson-nv/"
+        },
+        {
+          "name": "Kale & Goat Cheese",
+          "basis": "official-menu",
+          "note": "Listed on the Henderson salad menu: roasted butternut squash, dates, candied nuts, zucca honey vinaigrette. The line does not name a cooking fat.",
+          "sourceUrl": "https://www.northitalia.com/locations/henderson-nv/"
+        },
+        {
+          "name": "Margherita",
+          "basis": "official-menu",
+          "note": "Listed on the Henderson pizza menu: mozzarella, fresh basil, red sauce, evoo. The line names evoo. That is one pizza, not a claim about the kitchen.",
+          "sourceUrl": "https://www.northitalia.com/locations/henderson-nv/"
+        },
+        {
+          "name": "Roasted Salmon",
+          "basis": "official-menu",
+          "note": "Listed on the Henderson menu: caramelized romanesco, broccolini, fregola, basil pesto, lemon gremolata, affinato. The line does not name a cooking fat.",
+          "sourceUrl": "https://www.northitalia.com/locations/henderson-nv/"
+        },
+        {
+          "name": "Bolognese",
+          "basis": "official-menu",
+          "note": "Listed on the Henderson menu as Bolognese (House Specialty): traditional meat sauce, pappardelle, grana padano, wild oregano. The line does not name a cooking fat.",
+          "sourceUrl": "https://www.northitalia.com/locations/henderson-nv/"
+        },
+        {
+          "name": "Braised Short Rib Lumache",
+          "basis": "official-menu",
+          "note": "Listed on the Henderson menu: grana padano crema, horseradish gremolata, herb breadcrumb, arugula. The line does not name a cooking fat.",
+          "sourceUrl": "https://www.northitalia.com/locations/henderson-nv/"
+        },
+        {
+          "name": "Spicy Rigatoni Vodka",
+          "basis": "official-menu",
+          "note": "Listed on the Henderson menu: Italian sausage, crispy pancetta, shaved garlic, torn basil, grana padano. The line does not name a cooking fat.",
+          "sourceUrl": "https://www.northitalia.com/locations/henderson-nv/"
+        },
+        {
+          "name": "Sunday Night Lasagna",
+          "basis": "official-menu",
+          "note": "Listed on the Henderson menu: braised short rib, Italian sausage, rustic marinara, provolone, garlic bread. The line does not name a cooking fat.",
+          "sourceUrl": "https://www.northitalia.com/locations/henderson-nv/"
+        }
+      ],
+      "sourcedNotes": [
+        {
+          "id": "north-italia-henderson-menu-not-a-kitchen-fat",
+          "kind": "menu-item",
+          "text": "The official Henderson menu lists Fresh Pasta, Made Daily, gluten-free pasta and crust substitutions, and dish descriptions, but does not publish a full kitchen cooking-fat or fryer-oil list.",
+          "fats": [],
+          "sourceUrl": "https://www.northitalia.com/locations/henderson-nv/",
+          "accessed": "2026-12-20"
+        }
+      ],
+      "sources": [
+        {
+          "title": "North Italia Henderson",
+          "url": "https://www.northitalia.com/locations/henderson-nv/",
+          "accessed": "2026-12-20",
+          "note": "Prints 2235 Village View Dr, Henderson, NV 89052, phone (702) 725-1128, the hours copied here, and the published Henderson menu."
+        },
+        {
+          "title": "U.S. Census Bureau address point",
+          "url": "https://geocoding.geo.census.gov/geocoder/locations/onelineaddress?address=2235%20Village%20View%20Dr,%20Henderson,%20NV%2089052&benchmark=Public_AR_Current&format=json",
+          "accessed": "2026-12-20",
+          "note": "Public address point for 2235 Village View Dr, Henderson, NV 89052."
         }
       ]
     }

@@ -5,6 +5,60 @@
   "editorial": "Dial down FDA recall items unless they clearly affect people using this app, for example a product sold in Nevada or a nationally relevant clean-living product. Prefer clean-product launches, studies, and clean-living policy news.",
   "reports": [
     {
+      "id": "2026-12-20",
+      "date": "2026-12-20",
+      "timezone": "America/Los_Angeles",
+      "title": "Sunday, December 20, 2026",
+      "dek": "Gheelish debuts seed-oil-free protein cookies made with ghee, ALOHA launches an organic Cinnamon Macadamia Roll bar heading to Sprouts, Soupergirl brings its Lemony Greek Lentil soup to 500+ Sprouts stores, NJIT and Missouri scientists map how PFAS break down under extreme heat, and a new GAO report says science gaps are slowing federal microplastics rules for food and water.",
+      "items": [
+        {
+          "id": "gheelish-protein-cookies-ghee",
+          "category": "launch",
+          "headline": "Gheelish launches soft-baked Protein Cookies made with ghee instead of seed oils",
+          "summary": "Gheelish is stepping into the cookie aisle with soft-baked Protein Cookies made with ghee instead of seed oils. They come in Chocolate Chip Sea Salt, Peanut Butter Chocolate Chip, and Oatmeal Raisin, with 10g of protein per cookie, sold individually wrapped in 12-count boxes at gheelish.com. Nosh’s launch note didn’t list the full ingredients or sugar count, so check the label for sweeteners and gums. Tortuga hasn’t graded a barcode yet.",
+          "sourceName": "Nosh",
+          "sourceUrl": "https://www.nosh.com/news/2026/new-products-big-mozz-reaches-into-pockets-gheelish-ventures-into-cookies/",
+          "sourceDate": "2026-12-18"
+        },
+        {
+          "id": "aloha-cinnamon-macadamia-roll-bar",
+          "category": "launch",
+          "headline": "ALOHA launches an organic Cinnamon Macadamia Roll protein bar, hitting Sprouts in January",
+          "summary": "Organic plant-protein brand ALOHA rolled out a limited-edition Cinnamon Macadamia Roll bar made with cinnamon, macadamia nuts, toasted coconut, and a white chocolate frosting drizzle. Each bar has 14g of organic protein, 10g of fiber, and 4g of sugar. It’s online now at ALOHA.com and heads to Sprouts in early January for a 60-day retail exclusive. Check the label for oils and sweeteners when it hits shelves—Tortuga hasn’t graded a barcode yet.",
+          "sourceName": "NOSH",
+          "sourceUrl": "https://www.nosh.com/pr/2026/12/17/aloha-introduces-a-cinnamon-macadamia-roll-protein-bar",
+          "sourceDate": "2026-12-17"
+        },
+        {
+          "id": "soupergirl-lemony-greek-lentil-sprouts",
+          "category": "launch",
+          "headline": "Soupergirl brings its small-batch Lemony Greek Lentil soup to 500+ Sprouts stores in January",
+          "summary": "Soupergirl’s best-selling refrigerated Lemony Greek Lentil soup is making its national retail debut in January across more than 500 Sprouts Farmers Market stores at a suggested $6.99 per 16 oz container. It’s simmered with red lentils, greens, butternut squash, and fresh lemon, with 28g of plant protein and 16g of fiber per container. Check the full ingredient list for oils or added sodium once it arrives—Tortuga hasn’t graded a barcode yet.",
+          "sourceName": "Nosh",
+          "sourceUrl": "https://www.nosh.com/news/2026/new-products-big-mozz-reaches-into-pockets-gheelish-ventures-into-cookies/",
+          "sourceDate": "2026-12-18"
+        },
+        {
+          "id": "njit-pfas-thermal-breakdown-study",
+          "category": "study",
+          "headline": "Scientists map hidden steps in how “forever chemicals” (PFAS) break down under extreme heat",
+          "summary": "In a Nature Communications study reported by ScienceDaily, researchers at the New Jersey Institute of Technology and the University of Missouri used flame-based high-resolution mass spectrometry to capture fleeting intermediate chemicals formed as PFAS decompose at high temperatures. Mapping those split-second steps could help engineers design PFAS-destruction methods that use less energy, cost less, and create fewer harmful byproducts. It’s early lab chemistry rather than a household fix, so cutting back on PFAS in cookware and food packaging still matters.",
+          "sourceName": "ScienceDaily",
+          "sourceUrl": "https://www.sciencedaily.com/releases/2026/12/261218015830.htm",
+          "sourceDate": "2026-12-20"
+        },
+        {
+          "id": "gao-microplastics-food-water-gaps",
+          "category": "policy",
+          "headline": "GAO report: science gaps are slowing federal microplastics rules for food and drinking water",
+          "summary": "A new U.S. Government Accountability Office report found that although microplastics turn up in food, drinking water, and human tissue, a lack of standard definitions, uneven lab methods, and limited human-health proof are holding back federal rulemaking. One review cited in the report found only 12 of 60 toxicity studies (20%) met its quality criteria. For now, FDA says current evidence doesn’t show that levels found in food pose a human health risk, while it works on better ways to measure them.",
+          "sourceName": "Food Safety Magazine",
+          "sourceUrl": "https://www.food-safety.com/articles/12115-knowledge-gaps-about-microplastics-hinder-regulation-in-food-drinking-water-reports-us-government-accountability-office",
+          "sourceDate": "2026-12-17"
+        }
+      ]
+    },
+    {
       "id": "2026-12-16",
       "date": "2026-12-16",
       "timezone": "America/Los_Angeles",

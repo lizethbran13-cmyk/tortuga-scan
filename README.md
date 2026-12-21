@@ -26,8 +26,11 @@ places.js              Place scores, 0–10 (browser + Node)
 torty.js               On-device Torty chat
 tips.js                Daily tip from news and the scoring rules
 list.js                Grocery list kept on the phone
+progress.js            Scan history, weekly score, badges, Torty growth
+pantry.js              Pantry check and what to swap first
+swaps.js               Cleaner catalog swaps of the same kind
 scout.js               Report and catalog-upload payloads (no upload)
-sw.js                  Service worker (cache name tortuga-shell-v14)
+sw.js                  Service worker (cache name tortuga-shell-v15)
 404.html               GitHub Pages fallback so /product/… reloads
 manifest.webmanifest   Add to Home Screen
 data/catalog.json      Food catalog
@@ -47,6 +50,7 @@ tests/places.test.js   Place scores and the starter map catalog
 tests/features.test.js Chat report flow, Scout payload, researched shelf
 tests/chat.test.js     Torty answers from catalog, book, news, map, and labs
 tests/phase2.test.js   Daily tip and the grocery list
+tests/phase3.test.js   Progress, pantry check, and swaps
 ```
 
 ## Run / deploy
@@ -56,7 +60,7 @@ No build step.
 - **Local:** `python3 -m http.server 8000` in this folder, then open <http://localhost:8000>. The camera works on `localhost`. A phone needs HTTPS.
 - **GitHub Pages:** Settings → Pages → Deploy from a branch → `main` / `(root)`. Open the `https://` link in Safari.
 - **Add to Home Screen (iPhone):** Share → Add to Home Screen.
-- **Tests:** `node tests/rules.test.js`, `node tests/data.test.js`, `node tests/places.test.js`, `node tests/features.test.js`, `node tests/chat.test.js`, and `node tests/phase2.test.js` (Node 18+, `node:assert` only).
+- **Tests:** `node tests/rules.test.js`, `node tests/data.test.js`, `node tests/places.test.js`, `node tests/features.test.js`, `node tests/chat.test.js`, `node tests/phase2.test.js`, and `node tests/phase3.test.js` (Node 18+, `node:assert` only).
 
 ### Links
 

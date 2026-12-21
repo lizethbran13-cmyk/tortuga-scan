@@ -146,6 +146,14 @@ fieldset.certs legend { padding: 0; }
 .back-btn { gap: 6px; }
 
 .torty-tip p { margin: 8px 0 0; overflow-wrap: anywhere; }
+.torty-grow { display: flex; gap: 12px; align-items: center; }
+.torty-grow img { border-radius: 18px; background: var(--cream); object-fit: cover; }
+.torty-grow.stage-hatchling img { width: 48px; height: 48px; }
+.torty-grow.stage-little img { width: 60px; height: 60px; }
+.torty-grow.stage-growing img { width: 76px; height: 76px; }
+.torty-grow.stage-sturdy img { width: 92px; height: 92px; }
+.torty-grow.stage-desert img { width: 108px; height: 108px; }
+.swap-card { display: grid; gap: 8px; }
 .list-items { list-style: none; margin: 12px 0; padding: 0; display: grid; gap: 8px; }
 .list-row { display: flex; align-items: flex-start; gap: 8px; }
 .list-check { flex: 1; display: flex; gap: 8px; align-items: flex-start; min-width: 0; }

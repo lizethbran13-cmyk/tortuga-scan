@@ -57,6 +57,17 @@
 
   <main id="main" tabindex="-1">
     <section id="view-home" class="view" aria-labelledby="homeTitle">
+      <article class="card torty-progress" id="progressCard">
+        <div class="torty-grow" id="progressGrow">
+          <img id="progressTorty" src="icons/torty-portrait.png" alt="" width="88" height="88">
+          <div>
+            <h2 class="small-title" id="progressStage">Hatchling</h2>
+            <p id="progressLine" class="help"></p>
+            <p id="progressWeek"></p>
+            <p id="progressBadges" class="pills"></p>
+          </div>
+        </div>
+      </article>
       <article class="card torty-tip" id="dailyTip" hidden>
         <h2 class="small-title">Torty’s tip</h2>
         <p id="dailyTipText"></p>
@@ -96,6 +107,19 @@
           <button type="button" class="btn btn-outline" data-act="copy-list">Copy</button>
           <button type="button" class="btn btn-outline" data-act="share-list">Share</button>
           <button type="button" class="btn btn-outline" data-act="clear-list">Clear</button>
+        </div>
+      </section>
+
+      <section class="card" id="pantryCard">
+        <h2 class="small-title">Pantry check</h2>
+        <p class="help">Add what is already in the kitchen. The number is the average of the Tortuga scores on this phone. Nothing here is uploaded.</p>
+        <label class="cert"><input type="checkbox" id="pantryCollect"> Add the next scans to the pantry</label>
+        <p id="pantryScore"></p>
+        <ul id="pantryItems" class="list-items"></ul>
+        <h3 class="small-title">Swap these first</h3>
+        <ul id="pantrySwaps" class="recent"></ul>
+        <div class="link-row">
+          <button type="button" class="btn btn-outline" data-act="clear-pantry">Clear pantry</button>
         </div>
       </section>
 
@@ -557,6 +581,9 @@
   <script src="torty.js" defer></script>
   <script src="tips.js" defer></script>
   <script src="list.js" defer></script>
+  <script src="progress.js" defer></script>
+  <script src="pantry.js" defer></script>
+  <script src="swaps.js" defer></script>
   <script src="scout.js" defer></script>
   <script src="app.js" defer></script>
 </body>

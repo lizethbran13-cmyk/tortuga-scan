@@ -19,8 +19,10 @@
   var SCAN_KEY = 'tortuga.scans.v1';
   var PROGRESS_KEY = 'tortuga.progress.v1';
   var PANTRY_KEY = 'tortuga.pantry.v1';
+  var SPOTS_KEY = 'tortuga.spots.v1';
   var MENU_KEY = 'tortuga.menu.v1';
   var Places = window.TortugaPlaces;
+  var MapKit = window.TortugaMap;
   var Chat = window.TortugaChat;
   var Tips = window.TortugaTips;
   var Grocery = window.TortugaList;
@@ -1825,7 +1827,9 @@
 
   var sharedPlaces = [];
   var sharedReports = [];
-  var mapFilter = { q: '', kind: '', city: '', score: '' };
+  var mapFilter = { q: '', kind: '', city: '', score: '', healthy: false, openNow: false, near: false };
+  var mapHere = null;
+  var mapLoc = 'idle';
   var map = null;
   var mapFitted = false;
   var dropMode = false;
@@ -1891,18 +1895,125 @@
   }
   function filteredPlaces() {
     var q = mapFilter.q.trim().toLowerCase();
-    return allPlaces().filter(function (p) {
+    var list = allPlaces().filter(function (p) {
       if (mapFilter.kind && p.kind !== mapFilter.kind) return false;
       if (mapFilter.city && p.city !== mapFilter.city) return false;
       if (q && (p.name + ' ' + (p.address || '') + ' ' + (p.city || '')).toLowerCase().indexOf(q) < 0) return false;
+      var g = gradedPlace(p);
       if (mapFilter.score) {
-        var g = gradedPlace(p);
         if (mapFilter.score === 'needs' && g.score != null) return false;
         if (mapFilter.score === 'scored' && g.score == null) return false;
         if (mapFilter.score === 'approved' && !g.approved) return false;
       }
+      if (mapFilter.healthy && !(MapKit && MapKit.isHealthy(g))) return false;
+      if (mapFilter.openNow) {
+        var hours = MapKit ? MapKit.openState(p.hoursNote) : { state: 'unclear' };
+        if (hours.state !== 'open') return false;
+      }
       return true;
-    }).sort(function (a, b) { return a.name.localeCompare(b.name); });
+    });
+    if (mapFilter.near && mapHere && MapKit) {
+      return MapKit.sortByDistance(list, mapHere).map(function (row) { return row.place; });
+    }
+    return list.sort(function (a, b) { return a.name.localeCompare(b.name); });
+  }
+  function placeMiles(p) {
+    if (!mapFilter.near || !mapHere || !MapKit) return '';
+    return MapKit.formatMiles(MapKit.milesBetween(mapHere, p));
+  }
+  function hoursLabel(p) {
+    if (!MapKit) return '';
+    return MapKit.openState(p.hoursNote).label;
+  }
+  function refreshMapNotes() {
+    var cover = MapKit ? MapKit.hoursCoverage(allPlaces()) : { total: 0, parsed: 0, unclear: 0 };
+    if ($('mapOpenNote')) {
+      $('mapOpenNote').textContent = 'Open now uses Pacific time and only places whose saved hours can be read as a full week. ' +
+        cover.parsed + ' of ' + cover.total + ' places on this phone can be read. The other ' + cover.unclear +
+        ' are marked hours unclear / check site. The saved hours text is still shown on each place.';
+    }
+    if ($('mapNearNote')) {
+      if (mapLoc === 'on' && mapHere) $('mapNearNote').textContent = 'Near me is on. Distances are straight-line miles from this phone.';
+      else if (mapLoc === 'denied') $('mapNearNote').textContent = 'Location is off or was denied, so distances are not shown.';
+      else if (mapLoc === 'unavailable') $('mapNearNote').textContent = 'This browser has no location, so distances are not shown.';
+      else if (mapLoc === 'asking') $('mapNearNote').textContent = 'Asking for this phone’s location…';
+      else $('mapNearNote').textContent = 'Near me uses this phone’s location. Distances stay hidden until location is allowed.';
+    }
+    if ($('mapNear')) $('mapNear').classList.toggle('on', !!(mapFilter.near && mapHere));
+    document.querySelectorAll('[data-map-healthy]').forEach(function (chip) { chip.classList.toggle('on', mapFilter.healthy); });
+    document.querySelectorAll('[data-map-open]').forEach(function (chip) { chip.classList.toggle('on', mapFilter.openNow); });
+  }
+  function loadSpots() {
+    try {
+      var raw = JSON.parse(localStorage.getItem(SPOTS_KEY) || '[]');
+      return Array.isArray(raw) ? raw : [];
+    } catch (e) { return []; }
+  }
+  function saveSpots(spots) {
+    localStorage.setItem(SPOTS_KEY, JSON.stringify(spots || []));
+  }
+  function renderSpots() {
+    var box = $('spotList');
+    if (!box) return;
+    var spots = loadSpots();
+    box.innerHTML = spots.map(function (spot) {
+      return '<div class="spot-row"><p><strong>' + esc(spot.name) + '</strong><br>' + esc(spot.where) +
+        (spot.website ? '<br>' + esc(spot.website) : '') +
+        (spot.note ? '<br>' + esc(spot.note) : '') +
+        '</p><button type="button" class="btn btn-outline" data-act="remove-spot" data-id="' + esc(spot.id) + '">Remove</button></div>';
+    }).join('') || '<p class="help">No spot suggestions saved yet.</p>';
+  }
+  function setSpotStatus(message) {
+    if ($('spotStatus')) $('spotStatus').textContent = message || '';
+  }
+  function orderItemHtml(item, mark) {
+    return '<div class="order-pick"><strong>' + esc(mark) + esc(item.name) + '</strong>' +
+      (item.note ? '<p>' + esc(item.note) + '</p>' : '<p class="help">The saved menu line has no note. A dish name is not a cooking-fat claim.</p>') +
+      (item.sourceUrl ? '<p><a href="' + esc(item.sourceUrl) + '" target="_blank" rel="noopener">Menu source</a></p>' : '') +
+      '</div>';
+  }
+  function orderHelperHtml(p) {
+    if (!MapKit) return '';
+    var help = MapKit.orderHelper(p);
+    var html = '<div class="card" id="orderHelper"><h2 class="small-title">What to order</h2>' +
+      '<p class="help">Only menu items and sourced notes already saved for this place. A dish name is not graded, and a cooking fat is named only when the saved note names it.</p>';
+    if (help.empty) {
+      html += '<p>No menu items are saved for this place yet.</p>';
+    } else {
+      if (help.picks.length) {
+        html += '<h3 class="small-title">Menu picks on file</h3>' + help.picks.map(function (item) { return orderItemHtml(item, 'Pick: '); }).join('');
+      } else {
+        html += '<p>No menu item is marked as a pick.</p>';
+      }
+      if (help.skips.length) {
+        html += '<h3 class="small-title">Marked to skip</h3>' + help.skips.map(function (item) { return orderItemHtml(item, 'Skip: '); }).join('');
+      }
+      if (help.listed.length) {
+        html += '<h3 class="small-title">Also on the saved menu</h3><p class="help">These lines are on file. They are not marked as a pick or a skip.</p>' +
+          help.listed.map(function (item) { return orderItemHtml(item, ''); }).join('');
+      }
+    }
+    if (help.notes.length) {
+      html += '<h3 class="small-title">Sourced notes</h3>' + help.notes.map(function (note) {
+        var fats = Places.classifyFatText(note.text || '');
+        var tag = '';
+        if (fats.seed.length) tag = 'This source names ' + fats.seed.join(', ') + '. ';
+        else if (fats.favorable.length) tag = 'This source names ' + fats.favorable.join(', ') + '. ';
+        return '<p>' + esc(tag) + esc(note.text) + (note.sourceUrl ? ' <a href="' + esc(note.sourceUrl) + '" target="_blank" rel="noopener">Source</a>' : '') + '</p>';
+      }).join('');
+    }
+    var links = [];
+    if (help.orderUrl) links.push('<a class="btn btn-outline" href="' + esc(help.orderUrl) + '" target="_blank" rel="noopener">Official order page</a>');
+    if (help.website) links.push('<a class="btn btn-outline" href="' + esc(help.website) + '" target="_blank" rel="noopener">Official website</a>');
+    if (!help.website && !help.orderUrl && help.sources.length) {
+      help.sources.forEach(function (s) {
+        if (s && s.url) links.push('<a class="btn btn-outline" href="' + esc(s.url) + '" target="_blank" rel="noopener">' + esc(s.title || 'Source') + '</a>');
+      });
+    }
+    if (help.empty && links.length) html += '<div class="link-row">' + links.join('') + '</div>';
+    else if (help.empty) html += '<p class="help">No official menu or website is saved for this place.</p>';
+    html += '</div>';
+    return html;
   }
   function placesGeo(list) {
     return {
@@ -1963,7 +2074,8 @@
     var g = gradedPlace(p);
     var reports = reportsFor(p.id);
     var lists = Places.whatLists(p, reports);
-    var known = (p.offerings || []).filter(function (o) { return o && !o.suggest; });
+    var reportGets = lists.get.filter(function (row) { return row.from === 'report'; });
+    var reportSkips = lists.skip.filter(function (row) { return row.from === 'report'; });
     var reportCards = reports.map(function (r) {
       var fats = Array.isArray(r.fats) ? r.fats.join(', ') : (r.fats || '');
       var extra = '';
@@ -1995,16 +2107,14 @@
       '<div class="link-row">' + directionLinks(p) + '</div></div>' +
       '<div class="card torty-card torty-place">' + tortyImg('Torty, the tortoise') + '<div class="speech"><span class="who">Torty</span><p>' + esc(Places.tortyPlace(p, g)) + '</p></div></div>' +
       (g.conflicts && g.conflicts.length ? '<div class="notice"><strong>Reports disagree</strong><p>' + esc(g.conflicts.join(' ')) + '</p></div>' : '') +
-      '<div class="card"><h2 class="small-title">What to get</h2>' + (lists.get.length ? listRows(lists.get, '') : '<p>Nothing is marked to get yet.</p>') +
-      '<h2 class="small-title">What to skip</h2>' + (lists.skip.length ? listRows(lists.skip, '') : '<p>Nothing is marked to skip yet.</p>') +
-      (lists.prompt ? '<p class="help">Snap a menu or send a report that names the dish and the fat you saw.</p>' : '') + '</div>' +
-      (known.length ? '<div class="card"><h2 class="small-title">On the record</h2><p class="help">Named in a public source. Not a get or a skip, because the ingredients or the cooking fat are not established.</p>' + listRows(known.map(function (o) { return { name: o.name, why: o.note, source: o.sourceUrl }; }), '') + '</div>' : '') +
+      orderHelperHtml(p) +
+      (reportGets.length || reportSkips.length ? '<div class="card"><h2 class="small-title">From reports on this phone</h2>' +
+        (reportGets.length ? '<h3 class="small-title">What to get</h3>' + listRows(reportGets, '') : '') +
+        (reportSkips.length ? '<h3 class="small-title">What to skip</h3>' + listRows(reportSkips, '') : '') + '</div>' : '') +
       '<div class="card"><p>' + esc(p.summary || '') + '</p>' +
-      (p.hoursNote ? '<p class="help">' + esc(p.hoursNote) + '</p>' : '') +
+      '<p class="help">' + esc(hoursLabel(p)) + '</p>' +
+      (p.hoursNote ? '<p class="help">' + esc(p.hoursNote) + '</p>' : '<p class="help">No hours are saved for this place.</p>') +
       (p.coordinateNote ? '<p class="help">' + esc(p.coordinateNote) + '</p>' : '') +
-      ((p.sourcedNotes || []).length ? '<h2 class="small-title">Sourced notes</h2>' + (p.sourcedNotes || []).map(function (n) {
-        return '<p>' + esc(n.text || '') + (n.sourceUrl ? ' <a href="' + esc(n.sourceUrl) + '" target="_blank" rel="noopener">Source</a>' : '') + '</p>';
-      }).join('') : '') +
       '<div class="link-row"><button type="button" class="btn btn-secondary" data-act="place-menu" data-place="' + esc(p.id) + '">Menu and products</button>' +
       '<button type="button" class="btn btn-outline" data-act="report" data-place="' + esc(p.id) + '">Submit a report</button>' +
       '<button type="button" class="btn btn-outline" data-act="menu" data-place="' + esc(p.id) + '">Snap a menu</button></div>' +
@@ -2147,17 +2257,21 @@
   }
   function renderMapList() {
     var list = filteredPlaces();
+    refreshMapNotes();
     if ($('mapMeta')) $('mapMeta').textContent = list.length + ' places';
     if (!$('mapList')) return;
     $('mapList').innerHTML = list.map(function (p) {
       var g = gradedPlace(p);
       var pill = g.score == null ? (g.approved ? g.label : 'Unrated') : (g.score + ' · ' + g.label);
       var pillClass = g.approved ? 'eat' : (g.band ? g.band.id : '');
+      var miles = placeMiles(p);
+      var hours = hoursLabel(p);
       return '<button type="button" class="cat-card" data-act="place" data-place="' + esc(p.id) + '">' +
         '<span class="thumb"><span class="dot ' + esc(p.kind || 'shop') + (p.origin === 'phone' ? ' origin-phone' : '') + '"></span></span>' +
         '<span><span class="name">' + esc(p.name) + '</span><span class="brand">' + esc(p.city || '') + ' · ' + esc(p.kind || '') +
-        (p.origin === 'phone' ? ' · On this phone' : '') + '</span>' +
-        '<span class="pills"><span class="pill ' + esc(pillClass) + '">' + esc(pill) + '</span></span></span></button>';
+        (p.origin === 'phone' ? ' · On this phone' : '') + (miles ? ' · ' + miles : '') + '</span>' +
+        '<span class="pills"><span class="pill ' + esc(pillClass) + '">' + esc(pill) + '</span>' +
+        (hours ? '<span class="pill">' + esc(hours) + '</span>' : '') + '</span></span></button>';
     }).join('') || '<div class="card"><p>No places match.</p></div>';
   }
   function showPeek(id) {
@@ -2311,6 +2425,7 @@
     currentTab = 'map';
     setTabCurrent('map');
     renderMapList();
+    renderSpots();
     refreshExport();
     ensureMap().then(function () {
       syncMap();
@@ -2567,6 +2682,23 @@
       var copyText = Grocery ? Grocery.asText(loadList()) : '';
       if (navigator.clipboard && navigator.clipboard.writeText) navigator.clipboard.writeText(copyText).catch(function () {});
       setListStatus('Copied the list.');
+    } else if (act === 'copy-spots') {
+      var spotCopy = MapKit ? MapKit.spotsText(loadSpots()) : '';
+      if (navigator.clipboard && navigator.clipboard.writeText) navigator.clipboard.writeText(spotCopy).catch(function () {});
+      setSpotStatus('Copied the spot note for Scout.');
+    } else if (act === 'share-spots') {
+      var spotShare = MapKit ? MapKit.spotsText(loadSpots()) : '';
+      if (navigator.share) navigator.share({ title: 'Spot suggestions for Scout', text: spotShare }).catch(function () {});
+      else if (navigator.clipboard && navigator.clipboard.writeText) {
+        navigator.clipboard.writeText(spotShare).catch(function () {});
+        setSpotStatus('Sharing isn’t available, so the note was copied.');
+      }
+    } else if (act === 'remove-spot') {
+      if (b.dataset.id && MapKit) {
+        saveSpots(MapKit.removeSpot(loadSpots(), b.dataset.id));
+        renderSpots();
+        setSpotStatus('Removed from this phone.');
+      }
     } else if (act === 'share-list') {
       var shareText = Grocery ? Grocery.asText(loadList()) : '';
       if (navigator.share) navigator.share({ title: 'Grocery list', text: shareText }).catch(function () {});
@@ -2651,6 +2783,64 @@
       document.querySelectorAll('#mapForm [data-map-score]').forEach(function (c) { c.classList.toggle('on', c === chip); });
       syncMap();
     });
+  });
+  if ($('mapNear')) $('mapNear').addEventListener('click', function () {
+    if (mapFilter.near && mapHere) {
+      mapFilter.near = false;
+      syncMap();
+      return;
+    }
+    if (!navigator.geolocation) {
+      mapLoc = 'unavailable';
+      mapFilter.near = false;
+      mapHere = null;
+      refreshMapNotes();
+      return;
+    }
+    mapLoc = 'asking';
+    refreshMapNotes();
+    navigator.geolocation.getCurrentPosition(function (pos) {
+      mapHere = { lat: pos.coords.latitude, lng: pos.coords.longitude };
+      mapLoc = 'on';
+      mapFilter.near = true;
+      mapFitted = false;
+      syncMap();
+    }, function () {
+      mapHere = null;
+      mapLoc = 'denied';
+      mapFilter.near = false;
+      syncMap();
+    }, { enableHighAccuracy: true, timeout: 8000 });
+  });
+  document.querySelectorAll('[data-map-healthy]').forEach(function (chip) {
+    chip.addEventListener('click', function () {
+      mapFilter.healthy = !mapFilter.healthy;
+      syncMap();
+    });
+  });
+  document.querySelectorAll('[data-map-open]').forEach(function (chip) {
+    chip.addEventListener('click', function () {
+      mapFilter.openNow = !mapFilter.openNow;
+      syncMap();
+    });
+  });
+  if ($('spotForm')) $('spotForm').addEventListener('submit', function (e) {
+    e.preventDefault();
+    if (!MapKit) return;
+    var result = MapKit.addSpot(loadSpots(), {
+      name: $('spotName').value,
+      where: $('spotWhere').value,
+      website: $('spotWeb').value,
+      note: $('spotNote').value
+    });
+    if (result.status !== 'saved') {
+      setSpotStatus('Add a name and a neighborhood or address.');
+      return;
+    }
+    saveSpots(result.spots);
+    $('spotForm').reset();
+    renderSpots();
+    setSpotStatus('Saved on this phone. Copy or share it for Scout.');
   });
   if ($('reportForm')) $('reportForm').addEventListener('submit', function (e) {
     e.preventDefault();

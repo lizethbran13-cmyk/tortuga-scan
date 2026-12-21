@@ -5,6 +5,60 @@
   "editorial": "Dial down FDA recall items unless they clearly affect people using this app, for example a product sold in Nevada or a nationally relevant clean-living product. Prefer clean-product launches, studies, and clean-living policy news.",
   "reports": [
     {
+      "id": "2026-12-21",
+      "date": "2026-12-21",
+      "timezone": "America/Los_Angeles",
+      "title": "Monday, December 21, 2026",
+      "dek": "SIMPLi refreshes its regenerative organic pantry packaging with independent nutrient testing and enters 120 Costco stores, Vietnamese vegan skincare brand Cocoon debuts in California, a December review links excess free sugar to faster biological aging across six body systems, an IAFNS roundtable argues food ratings should look beyond processing alone, and public commenters urge USDA to add organic standards to federal school meals.",
+      "items": [
+        {
+          "id": "simpli-regenerative-organic-costco-packaging",
+          "category": "launch",
+          "headline": "SIMPLi debuts nutrient-tested packaging and brings regenerative organic green lentils to 120 Costco stores",
+          "summary": "Regenerative organic pantry brand SIMPLi rolled out refreshed kraft-bag packaging highlighting USDA Organic and Regenerative Organic Certified credentials alongside independent nutritional testing by Edacious across more than 20 products—finding its tested beans and lentils average about 50% more dietary fiber than USDA reference values. Alongside the refresh, SIMPLi launched 3-pound bags of Regenerative Organic Certified Green Lentils at 120 Midwest Costco locations ($14.99), with wider retail rollouts continuing in 2027. Tortuga hasn’t graded a barcode yet, though plain organic lentils are a single-ingredient staple.",
+          "sourceName": "PR Newswire",
+          "sourceUrl": "https://www.prnewswire.com/news-releases/simpli-debuts-new-packaging-centered-on-nutritional-transparency-and-regenerative-agriculture-302967275.html",
+          "sourceDate": "2026-12-15"
+        },
+        {
+          "id": "cocoon-vegan-skincare-us-debut",
+          "category": "launch",
+          "headline": "Vietnamese vegan cosmetics brand Cocoon makes its U.S. debut in California",
+          "summary": "Plant-based Vietnamese skincare and haircare brand Cocoon officially entered the U.S. market with a December 18 California launch alongside retailer Hasaki. Initial U.S. products include a pomelo essential oil hair tonic and a Dak Lak coffee body scrub, brought to market under U.S. federal cosmetics and MoCRA labeling rules. Check individual ingredient lists for essential oils, fragrance, or preservatives—Tortuga hasn’t graded a barcode yet.",
+          "sourceName": "Tuoi Tre News",
+          "sourceUrl": "https://news.tuoitre.vn/vietnamese-vegan-cosmetics-brand-cocoon-makes-us-debut-103261221125443826.htm",
+          "sourceDate": "2026-12-21"
+        },
+        {
+          "id": "free-sugar-biological-aging-review",
+          "category": "study",
+          "headline": "Review links excess “free” sugar to accelerated biological aging across six body systems",
+          "summary": "A December 2026 review in Molecular Nutrition & Food Research by researchers at Huazhong University of Science and Technology examined how diets high in free sugars—added sugars plus honey, syrups, and fruit juices, not whole fruit—affect the digestive system, brain, lungs, heart and blood vessels, kidneys, and reproductive system. The authors highlight insulin resistance, chronic inflammation, gut-microbiome shifts, impaired cellular cleanup (autophagy), and advanced glycation end products (AGEs) as pathways that may speed up biological aging, while noting much of the mechanistic evidence comes from lab and animal studies and needs more long-term human research.",
+          "sourceName": "The Healthy",
+          "sourceUrl": "https://www.thehealthy.com/news/sugar-biological-aging-review-december-2026/",
+          "sourceDate": "2026-12-17"
+        },
+        {
+          "id": "iafns-roundtable-food-classification-processing",
+          "category": "study",
+          "headline": "Food-science roundtable urges rating foods on formulation and nutrition, not processing alone",
+          "summary": "A perspective summarizing a 2026 roundtable convened by the Institute for the Advancement of Food and Nutrition Sciences (IAFNS)—bringing together government, academic, nonprofit, and food-industry scientists—argues that processing-only systems like Nova can be inconsistent and blur real nutritional differences. Presenters noted that randomized trials comparing minimally and highly processed diets often differed in energy density, variety, and portion size, and called for better-controlled studies before attributing weight gain to processing alone. Because industry scientists participated alongside academic and government researchers, it’s best read as a roundtable perspective rather than a new clinical trial.",
+          "sourceName": "Scienmag",
+          "sourceUrl": "https://scienmag.com/roundtable-urges-food-classification-beyond-processing-alone/",
+          "sourceDate": "2026-12-21"
+        },
+        {
+          "id": "usda-child-nutrition-organic-comments",
+          "category": "policy",
+          "headline": "Public commenters urge USDA to add organic food standards to federal school meals",
+          "summary": "Advocates and public commenters are pressing USDA’s Food and Nutrition Administration to incorporate organic food requirements into the Child Nutrition Program—which covers school breakfasts, school lunches, and summer meals—as the agency updates rules to align with the 2025–2030 Dietary Guidelines for Americans. The current proposal emphasizes more whole foods, protein, and fewer highly processed foods, but does not address pesticide residues; public comments remain open through January 4, 2027, at 11:59 p.m. ET.",
+          "sourceName": "Beyond Pesticides",
+          "sourceUrl": "https://beyondpesticides.org/dailynewsblog/2026/12/public-comments-urge-usda-to-incorporate-organic-standards-into-its-child-nutrition-program/",
+          "sourceDate": "2026-12-21"
+        }
+      ]
+    },
+    {
       "id": "2026-12-20",
       "date": "2026-12-20",
       "timezone": "America/Los_Angeles",

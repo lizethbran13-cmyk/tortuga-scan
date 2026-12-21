@@ -1020,6 +1020,18 @@
     if (/^send$|send (it|this|to scout)|pack (it|this)/i.test(lower)) {
       return finish(session, 'Okay. I’ll put a copy and a short summary on the screen. You can share it, or open a GitHub issue for Scout. I can’t deliver it myself.', { suggestions: suggestions('greeting') }, { type: 'send' });
     }
+    if (/\b(pi rat|pirat|blog)\b/.test(folded)) {
+      var posts = ctx && ctx.blog && Array.isArray(ctx.blog.posts) ? ctx.blog.posts.slice() : [];
+      posts.sort(function (a, b) { return String(b.date || '').localeCompare(String(a.date || '')); });
+      var latest = posts[0];
+      if (/\bwho\b/.test(folded) && /\b(pi rat|pirat)\b/.test(folded)) {
+        return finish(session, 'Pi-rat is the family’s one-eyed fancy rat. She is playful and likes kitchen adventures. She writes the weekly blog with me. Her picture in the app is a drawing for now.', { links: [{ label: 'Open the blog', tab: 'blog' }], suggestions: ['what’s on the blog?'] }, null);
+      }
+      if (!latest) {
+        return finish(session, 'The blog file isn’t on this phone yet.', { links: [{ label: 'Open the blog', tab: 'blog' }] }, null);
+      }
+      return finish(session, 'The newest blog issue is “' + latest.title + '.” ' + (latest.dek || '') + ' It covers the week of ' + latest.weekOf + ' to ' + latest.weekEnd + '.', { links: [{ label: 'Open the blog', tab: 'blog' }], suggestions: ['who is Pi-rat?'] }, null);
+    }
     if (wantsReport(lower)) {
       var product = plainProduct(ctx);
       session.flow = {

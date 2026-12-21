@@ -73,6 +73,11 @@
         <p id="dailyTipText"></p>
         <p id="dailyTipSource" class="help"></p>
       </article>
+      <article class="card blog-callout" id="blogCallout" hidden>
+        <h2 class="small-title">Pi-rat and Torty’s blog</h2>
+        <p id="blogCalloutText"></p>
+        <button type="button" class="btn btn-outline" data-tab="blog">Read this week’s issue</button>
+      </article>
       <div class="card intro">
         <h2 id="homeTitle">Scan a package</h2>
         <p>Point the camera at the barcode. Torty reads the ingredient list and moves the arrow to <strong>Avoid</strong>, <strong>Limit</strong>, or <strong>Eat as you like</strong>. A score under 45 is a Fail.</p>
@@ -453,6 +458,7 @@
       <nav class="more-jump" aria-label="On this page">
         <a href="#book" data-tab="book">Ingredient book</a>
         <a href="#addAnchor">Add a product</a>
+        <a href="#blogAnchor" data-tab="blog">Blog</a>
         <a href="#newsAnchor">News</a>
         <a href="#labsAnchor">Lab tests</a>
         <a href="#aboutAnchor">About</a>
@@ -532,6 +538,15 @@
         </form>
       </details>
 
+      <div id="blogAnchor">
+        <div class="card intro slim">
+          <h2>Pi-rat and Torty’s blog</h2>
+          <p>A weekly issue from Pi-rat and Torty. Every factual line points at a news source already saved on this phone, or at a place already on the food map. Pi-rat’s picture is a drawing for now. A real photo can replace it later.</p>
+        </div>
+        <div id="blogIssue" class="stack"></div>
+        <div id="blogPast" class="stack"></div>
+      </div>
+
       <div id="newsAnchor">
         <div class="card intro slim">
           <h2>News</h2>
@@ -609,6 +624,7 @@
   <script src="mapkit.js" defer></script>
   <script src="torty.js" defer></script>
   <script src="tips.js" defer></script>
+  <script src="blog.js" defer></script>
   <script src="list.js" defer></script>
   <script src="progress.js" defer></script>
   <script src="pantry.js" defer></script>

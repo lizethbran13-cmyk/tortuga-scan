@@ -126,7 +126,7 @@ test('the home screen has the tip and the list, and the tab bar stays at six', (
   assert.match(html, /id="listForm"/);
   assert.match(html, /tips\.js/);
   assert.match(html, /list\.js/);
-  assert.match(sw, /tortuga-shell-v16/);
+  assert.match(sw, /tortuga-shell-v17/);
   assert.match(sw, /tips\.js/);
   assert.match(sw, /list\.js/);
   assert.match(app, /tortuga\.list\.v1/);

@@ -63,7 +63,7 @@ h1, h2, h3 { font-family: var(--serif); line-height: 1.12; margin: 0; color: var
 
 main { max-width: 720px; margin: 0 auto; padding: 10px 16px 0; outline: none; }
 .view { display: grid; gap: 14px; min-width: 0; max-width: 100%; }
-.card { max-width: 100%; }
+.card { max-width: 100%; min-width: 0; }
 .row > input { min-width: 0; flex: 1; }
 
 .card {
@@ -146,6 +146,11 @@ fieldset.certs legend { padding: 0; }
 .back-btn { gap: 6px; }
 
 .torty-tip p { margin: 8px 0 0; overflow-wrap: anywhere; }
+.blog-who { display: flex; gap: 10px; align-items: center; margin-bottom: 8px; }
+.blog-who img { width: 52px; height: 52px; border-radius: 16px; background: var(--cream); object-fit: cover; }
+.blog-section p { overflow-wrap: anywhere; }
+.blog-sources { margin: 8px 0 0; padding-left: 18px; }
+.blog-sources a { overflow-wrap: anywhere; }
 .torty-grow { display: flex; gap: 12px; align-items: center; }
 .torty-grow img { border-radius: 18px; background: var(--cream); object-fit: cover; }
 .torty-grow.stage-hatchling img { width: 48px; height: 48px; }
@@ -165,11 +170,12 @@ fieldset.certs legend { padding: 0; }
 .list-row .btn { min-height: 36px; padding: 6px 10px; }
 .recent { list-style: none; margin: 12px 0 0; padding: 0; display: grid; gap: 8px; }
 .recent button, .text-link {
-  width: 100%; text-align: left; display: flex; justify-content: space-between; align-items: center; gap: 10px;
+  width: 100%; max-width: 100%; min-width: 0; text-align: left; display: flex; justify-content: space-between; align-items: center; gap: 10px;
   background: #fff; border: 1px solid var(--line); border-radius: 14px; padding: 12px 14px; min-height: 52px;
   font: 16px var(--sans); color: var(--ink); cursor: pointer;
 }
-.recent .r-name { font-weight: 650; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.recent li { min-width: 0; max-width: 100%; }
+.recent .r-name { min-width: 0; flex: 1; font-weight: 650; overflow-wrap: anywhere; }
 .recent .r-meta { flex: none; font-size: 13px; font-weight: 750; padding: 4px 10px; border-radius: 999px; }
 
 .tabbar {

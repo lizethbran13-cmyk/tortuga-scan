@@ -189,6 +189,15 @@
           <button type="button" class="chip" data-map-score="scored">Has a score</button>
           <button type="button" class="chip" data-map-score="approved">Tortuga approved</button>
         </div>
+        <p class="label" id="mapSmartLabel">Find</p>
+        <div class="filter-row" role="group" aria-labelledby="mapSmartLabel">
+          <button type="button" class="chip" id="mapNear" data-map-near>Near me</button>
+          <button type="button" class="chip" data-map-healthy>Healthy only</button>
+          <button type="button" class="chip" data-map-open>Open now</button>
+        </div>
+        <p id="mapNearNote" class="help" role="status">Near me uses this phone’s location. Distances stay hidden until location is allowed.</p>
+        <p id="mapHealthyNote" class="help">Healthy only keeps places with evidence already on the map: Tortuga approved, including an owner pick that still has that mark, or a place score of 6.0 or higher. Unrated places stay out.</p>
+        <p id="mapOpenNote" class="help" role="status">Open now uses Pacific time. A place stays out when its saved hours cannot be read as a full week.</p>
       </form>
       <div class="map-shell">
         <div id="foodMap" role="application" aria-label="Map of Las Vegas and Henderson places"></div>
@@ -209,6 +218,25 @@
         <button type="button" class="btn btn-secondary" data-act="add-place">Add a place</button>
         <button type="button" class="btn btn-outline" data-act="export-places">Copy my places and reports</button>
       </div>
+      <form id="spotForm" class="card paste" autocomplete="off">
+        <h2 class="small-title">Suggest a spot</h2>
+        <p class="help">This stays on this phone. It is a note for Scout, not a new pin and not a score.</p>
+        <label class="label" for="spotName">Name</label>
+        <input id="spotName" type="text" required placeholder="The cafe’s name">
+        <label class="label" for="spotWhere">Neighborhood or address</label>
+        <input id="spotWhere" type="text" required placeholder="Henderson, or the street">
+        <label class="label" for="spotWeb">Website, if you have one</label>
+        <input id="spotWeb" type="text" inputmode="url" placeholder="https://">
+        <label class="label" for="spotNote">Note</label>
+        <input id="spotNote" type="text" placeholder="What you noticed">
+        <div class="link-row">
+          <button type="submit" class="btn btn-secondary">Save on this phone</button>
+          <button type="button" class="btn btn-outline" data-act="copy-spots">Copy for Scout</button>
+          <button type="button" class="btn btn-outline" data-act="share-spots">Share for Scout</button>
+        </div>
+        <p id="spotStatus" class="help" role="status"></p>
+        <div id="spotList"></div>
+      </form>
       <p id="mapMeta" class="help" role="status"></p>
       <div id="mapList" class="catalog-list"></div>
       <details class="card disclosure" id="placeImport">
@@ -578,6 +606,7 @@
   <script src="vendor/html5-qrcode.min.js" defer></script>
   <script src="rules.js" defer></script>
   <script src="places.js" defer></script>
+  <script src="mapkit.js" defer></script>
   <script src="torty.js" defer></script>
   <script src="tips.js" defer></script>
   <script src="list.js" defer></script>

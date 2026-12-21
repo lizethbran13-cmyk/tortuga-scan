@@ -125,7 +125,7 @@ test('butter with oil in the name stays butter, and a clean oil is a real catalo
 });
 
 console.log('Shell');
-test('progress, pantry, and swaps are in the shell, and the cache moved to v15', () => {
+test('progress, pantry, and swaps are in the shell, and the cache moved to v16', () => {
   const html = fs.readFileSync(path.join(root, 'index.html'), 'utf8');
   const sw = fs.readFileSync(path.join(root, 'sw.js'), 'utf8');
   const app = fs.readFileSync(path.join(root, 'app.js'), 'utf8');
@@ -134,7 +134,7 @@ test('progress, pantry, and swaps are in the shell, and the cache moved to v15',
   assert.match(html, /progress\.js/);
   assert.match(html, /pantry\.js/);
   assert.match(html, /swaps\.js/);
-  assert.match(sw, /tortuga-shell-v15/);
+  assert.match(sw, /tortuga-shell-v16/);
   assert.match(app, /tortuga\.scans\.v1/);
   assert.match(app, /tortuga\.pantry\.v1/);
   assert.match(app, /Add to pantry/);

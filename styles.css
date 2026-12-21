@@ -295,6 +295,10 @@ body.scanning .tabbar, body.scanning .foot { display: none; }
 .legend span { display: inline-flex; align-items: center; gap: 6px; }
 
 .filters { display: grid; gap: 8px; }
+.order-pick { border-top: 1px solid var(--line); padding-top: 8px; margin-top: 8px; }
+.order-pick strong { display: block; }
+.spot-row { display: flex; justify-content: space-between; gap: 8px; align-items: flex-start; padding: 8px 0; border-top: 1px solid var(--line); }
+.spot-row p { margin: 0; overflow-wrap: anywhere; }
 .filter-row { display: flex; flex-wrap: wrap; gap: 8px; }
 .chip {
   appearance: none; border: 1.5px solid var(--olive); background: transparent; color: var(--olive);

@@ -146,6 +146,11 @@ fieldset.certs legend { padding: 0; }
 .back-btn { gap: 6px; }
 
 .torty-tip p { margin: 8px 0 0; overflow-wrap: anywhere; }
+.blog-who { display: flex; gap: 10px; align-items: center; margin-bottom: 8px; }
+.blog-who img { width: 52px; height: 52px; border-radius: 16px; background: var(--cream); object-fit: cover; }
+.blog-section p { overflow-wrap: anywhere; }
+.blog-sources { margin: 8px 0 0; padding-left: 18px; }
+.blog-sources a { overflow-wrap: anywhere; }
 .torty-grow { display: flex; gap: 12px; align-items: center; }
 .torty-grow img { border-radius: 18px; background: var(--cream); object-fit: cover; }
 .torty-grow.stage-hatchling img { width: 48px; height: 48px; }

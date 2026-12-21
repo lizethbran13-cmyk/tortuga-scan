@@ -30,8 +30,9 @@ progress.js            Scan history, weekly score, badges, Torty growth
 pantry.js              Pantry check and what to swap first
 swaps.js               Cleaner catalog swaps of the same kind
 mapkit.js              Near me, healthy and open filters, spot notes, order helper
+blog.js                Weekly Pi-rat and Torty blog helpers
 scout.js               Report and catalog-upload payloads (no upload)
-sw.js                  Service worker (cache name tortuga-shell-v16)
+sw.js                  Service worker (cache name tortuga-shell-v17)
 404.html               GitHub Pages fallback so /product/… reloads
 manifest.webmanifest   Add to Home Screen
 data/catalog.json      Food catalog
@@ -41,7 +42,9 @@ data/places.json       Las Vegas and Henderson places
 data/map-style.json    OpenFreeMap Positron, recolored for Tortuga
 data/lab-tests.json    Public lab tests we cite
 data/news.json         Daily news reports
+data/blog.json         Weekly Pi-rat and Torty blog issues
 icons/torty-portrait.png   Torty, the talking mascot (cream background)
+icons/pirat.svg            Drawn portrait of Pi-rat, until a real photo is added
 icons/tortuga-logo.png     Walking tortoise used as the app icon
 scripts/seed-catalog.js    Optional: rebuild the food catalog from Open Food Facts
 vendor/                html5-qrcode 2.3.8 (Apache-2.0), MapLibre GL JS 5.15.0 (BSD-3)
@@ -53,6 +56,7 @@ tests/chat.test.js     Torty answers from catalog, book, news, map, and labs
 tests/phase2.test.js   Daily tip and the grocery list
 tests/phase3.test.js   Progress, pantry check, and swaps
 tests/phase4.test.js   Near me, healthy and open filters, spot notes, order helper
+tests/phase5.test.js   Weekly blog schema, sources, and chat hook
 ```
 
 ## Run / deploy
@@ -62,7 +66,7 @@ No build step.
 - **Local:** `python3 -m http.server 8000` in this folder, then open <http://localhost:8000>. The camera works on `localhost`. A phone needs HTTPS.
 - **GitHub Pages:** Settings → Pages → Deploy from a branch → `main` / `(root)`. Open the `https://` link in Safari.
 - **Add to Home Screen (iPhone):** Share → Add to Home Screen.
-- **Tests:** `node tests/rules.test.js`, `node tests/data.test.js`, `node tests/places.test.js`, `node tests/features.test.js`, `node tests/chat.test.js`, `node tests/phase2.test.js`, `node tests/phase3.test.js`, and `node tests/phase4.test.js` (Node 18+, `node:assert` only).
+- **Tests:** `node tests/rules.test.js`, `node tests/data.test.js`, `node tests/places.test.js`, `node tests/features.test.js`, `node tests/chat.test.js`, `node tests/phase2.test.js`, `node tests/phase3.test.js`, `node tests/phase4.test.js`, and `node tests/phase5.test.js` (Node 18+, `node:assert` only).
 
 ### Links
 
@@ -76,7 +80,7 @@ No build step.
 | A brand | `/brand/cheerios` |
 | Food map | `?tab=map` |
 | A place | `/place/ethel-m-henderson-flagship` |
-| News, lab tests | `?tab=news`, `?tab=labs` (both open More) |
+| News, blog, lab tests | `?tab=news`, `?tab=blog`, `?tab=labs` (all open More) |
 
 On GitHub Pages, a reload of `/product/…`, `/brand/…`, `/ingredient/…`, `/place/…`, or `/store` is served by `404.html`, which sends the browser back to the app and restores the page. Query links work everywhere, including a local static server.
 

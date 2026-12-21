@@ -25,6 +25,7 @@
   var MapKit = window.TortugaMap;
   var Chat = window.TortugaChat;
   var Tips = window.TortugaTips;
+  var Blog = window.TortugaBlog;
   var Grocery = window.TortugaList;
   var Progress = window.TortugaProgress;
   var Pantry = window.TortugaPantry;
@@ -42,7 +43,8 @@
     placemenu: $('view-place-menu'), placeitem: $('view-place-item'), torty: $('view-torty')
   };
   var scanner = null, scanning = false, lastProduct = null, currentTab = 'scan';
-  var catalog = [], catalogByCode = {}, household = [], householdByCode = {}, labTests = [], newsReports = [];
+  var catalog = [], catalogByCode = {}, household = [], householdByCode = {}, labTests = [], newsReports = [], blogData = { posts: [] };
+  var blogOpenId = '';
   var websites = {};
   var catalogFilter = { q: '', kind: '', band: '', brand: '' };
   var storeFilter = { q: '', kind: '' };
@@ -70,7 +72,7 @@
     if (name === 'catalog') tab = 'catalog';
     if (name === 'store') tab = 'store';
     if (name === 'book') tab = 'more';
-    if (name === 'more') tab = 'more';
+    if (name === 'more' || name === 'blog') tab = 'more';
     if (name === 'map' || name === 'place' || name === 'report' || name === 'addplace' || name === 'menu' || name === 'placemenu' || name === 'placeitem') tab = 'map';
     if (name === 'torty') tab = 'torty';
     if (name === 'brand' || name === 'result') {
@@ -1165,6 +1167,7 @@
       certifications: lastProduct ? claimNames(lastProduct) : [],
       products: products,
       news: newsReports,
+      blog: blogData,
       places: allPlaces(),
       placeReports: sharedReports.concat(loadReports()),
       labs: labTests,
@@ -1706,6 +1709,58 @@
   function renderLabs() {
     $('labList').innerHTML = labTests.length ? labTests.map(labCard).join('') : '<div class="card"><p>Lab tests didn’t load.</p></div>';
   }
+  function blogPortrait(speaker) {
+    var src = speaker === 'pirat' ? 'icons/pirat.svg' : 'icons/torty-portrait.png';
+    var name = speaker === 'pirat' ? 'Pi-rat' : 'Torty';
+    return '<div class="blog-who"><img src="' + esc(new URL(src, document.baseURI).href) + '" alt="" width="52" height="52"><strong>' + name + '</strong></div>';
+  }
+  function renderBlog() {
+    var issueBox = $('blogIssue');
+    var pastBox = $('blogPast');
+    if (!issueBox || !Blog) return;
+    var list = Blog.posts(blogData);
+    if (!list.length) {
+      issueBox.innerHTML = '<div class="card"><p>The blog didn’t load.</p></div>';
+      if (pastBox) pastBox.innerHTML = '';
+      return;
+    }
+    var post = Blog.find(blogData, blogOpenId) || list[0];
+    blogOpenId = post.id;
+    var sections = (post.sections || []).map(function (section) {
+      var links = (section.sourceIds || []).map(function (id) {
+        var source = Blog.sourceFor(post, id);
+        if (!source) return '';
+        if (/^https:\/\//i.test(source.url || '')) {
+          return '<a href="' + esc(source.url) + '" target="_blank" rel="noopener">' + esc(source.name || 'Source') + '</a>';
+        }
+        return esc(source.name || 'Source');
+      }).filter(Boolean).join(' · ');
+      return '<article class="card blog-section">' + blogPortrait(section.speaker) +
+        '<h3>' + esc(section.heading || '') + '</h3><p>' + esc(section.text || '') + '</p>' +
+        (links ? '<p class="help">Sources: ' + links + '</p>' : '') + '</article>';
+    }).join('');
+    var sources = (post.sources || []).map(function (source) {
+      if (/^https:\/\//i.test(source.url || '')) {
+        return '<li><a href="' + esc(source.url) + '" target="_blank" rel="noopener">' + esc(source.name || source.url) + '</a></li>';
+      }
+      return '<li>' + esc(source.name || 'Tortuga food map') + '</li>';
+    }).join('');
+    issueBox.innerHTML = '<article class="card"><p class="help">Issue ' + esc(post.issue || '') + ' · Week of ' + esc(post.weekOf || '') + ' to ' + esc(post.weekEnd || '') + '</p>' +
+      '<h2>' + esc(post.title || '') + '</h2><p>' + esc(post.dek || '') + '</p></article>' + sections +
+      '<article class="card"><h3 class="small-title">Sources</h3><ul class="blog-sources">' + sources + '</ul></article>';
+    if (pastBox) {
+      var older = list.filter(function (item) { return item.id !== post.id; });
+      pastBox.innerHTML = older.length ? '<div class="card"><h3 class="small-title">Past issues</h3>' + older.map(function (item) {
+        return '<button type="button" class="btn btn-outline" data-act="blog-issue" data-id="' + esc(item.id) + '">Issue ' + esc(item.issue || '') + ': ' + esc(item.title || '') + '</button>';
+      }).join('') + '</div>' : '';
+    }
+    var callout = $('blogCallout');
+    if (callout) {
+      var newest = list[0];
+      callout.hidden = !newest;
+      if ($('blogCalloutText') && newest) $('blogCalloutText').textContent = 'Issue ' + newest.issue + ': ' + newest.title;
+    }
+  }
   function renderNews() {
     if (!newsReports.length) { $('newsList').innerHTML = '<div class="card"><p>News didn’t load.</p></div>'; return; }
     $('newsList').innerHTML = newsReports.map(function (report) {
@@ -1729,6 +1784,7 @@
     renderDailyTip();
     renderProgress();
     renderPantry();
+    renderBlog();
   }
   function showTab(name, replace) {
     if (scanning) stopScan();
@@ -1737,13 +1793,14 @@
       document.querySelectorAll('#catalogForm [data-kind]').forEach(function (c) { c.classList.toggle('on', c.dataset.kind === 'household'); });
       name = 'catalog';
       writeUrl(tabPath('household'), replace !== false);
-    } else if (name === 'news' || name === 'labs' || name === 'about') {
+    } else if (name === 'news' || name === 'labs' || name === 'about' || name === 'blog') {
       showView('more');
       currentTab = 'more';
       setTabCurrent('more');
       writeUrl(tabPath(name), replace !== false);
       renderNews();
       renderLabs();
+      renderBlog();
       var anchor = document.getElementById(name === 'about' ? 'aboutAnchor' : name + 'Anchor');
       if (anchor) anchor.scrollIntoView({ block: 'start' });
       return;
@@ -1757,7 +1814,7 @@
     if (name === 'catalog') renderCatalog();
     if (name === 'store') renderStore();
     if (name === 'book') { $('bookList').hidden = false; $('bookDetail').hidden = true; renderBook(); }
-    if (name === 'more') { renderNews(); renderLabs(); renderProfile(); }
+    if (name === 'more') { renderNews(); renderLabs(); renderBlog(); renderProfile(); }
     if (name === 'torty') renderTorty();
     if (name === 'map') openMap();
   }
@@ -2699,6 +2756,12 @@
         renderSpots();
         setSpotStatus('Removed from this phone.');
       }
+    } else if (act === 'blog-issue') {
+      if (b.dataset.id) {
+        blogOpenId = b.dataset.id;
+        renderBlog();
+        if ($('blogAnchor')) $('blogAnchor').scrollIntoView({ block: 'start' });
+      }
     } else if (act === 'share-list') {
       var shareText = Grocery ? Grocery.asText(loadList()) : '';
       if (navigator.share) navigator.share({ title: 'Grocery list', text: shareText }).catch(function () {});
@@ -3164,7 +3227,8 @@
     loadJson('data/news.json').catch(function () { return { reports: [] }; }),
     loadJson('data/household.json').catch(function () { return { products: [] }; }),
     loadJson('data/websites.json').catch(function () { return { sites: {} }; }),
-    loadJson('data/places.json').catch(function () { return { places: [], reports: [] }; })
+    loadJson('data/places.json').catch(function () { return { places: [], reports: [] }; }),
+    loadJson('data/blog.json').catch(function () { return { posts: [] }; })
   ]).then(function (all) {
     indexCatalog((all[0] && all[0].products) || []);
     labTests = (all[1] && all[1].tests) || [];
@@ -3172,8 +3236,9 @@
     websites = (all[4] && all[4].sites) || {};
     indexHousehold((all[3] && all[3].products) || []);
     indexPlaces(all[5] || {});
+    blogData = all[6] || { posts: [] };
   });
-  window.__tortugaData.then(function () { applyLocation(true); renderDailyTip(); renderList(); renderProgress(); renderPantry(); });
+  window.__tortugaData.then(function () { applyLocation(true); renderDailyTip(); renderList(); renderProgress(); renderPantry(); renderBlog(); });
   if ($('pantryCollect')) $('pantryCollect').addEventListener('change', function () {
     var box = loadPantry();
     box.collecting = !!$('pantryCollect').checked;

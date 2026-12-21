@@ -1,0 +1,97 @@
+{
+  "version": 1,
+  "updated": "2026-12-21",
+  "about": "Weekly notes from Pi-rat and Torty. Each post covers one week. Every factual line cites a source already saved in data/news.json, or a place already saved on the Tortuga food map. New issues go at the start of posts[].",
+  "schema": {
+    "version": "Schema number for this file.",
+    "updated": "Day this file was last edited, YYYY-MM-DD.",
+    "posts[].id": "Stable id, such as issue-1.",
+    "posts[].issue": "Issue number.",
+    "posts[].weekOf": "First day of the week covered, YYYY-MM-DD.",
+    "posts[].weekEnd": "Last day of the week covered, YYYY-MM-DD.",
+    "posts[].date": "Day the issue was written, YYYY-MM-DD.",
+    "posts[].title": "Issue title.",
+    "posts[].dek": "One or two sentences under the title.",
+    "posts[].authors": "Who wrote it. Pi-rat and Torty.",
+    "posts[].sections[]": "Mini-columns. speaker is pirat or torty. sourceIds point at posts[].sources[].id.",
+    "posts[].sources[]": "Real source name and URL. News URLs must already be in data/news.json."
+  },
+  "posts": [
+    {
+      "id": "issue-1",
+      "issue": 1,
+      "weekOf": "2026-12-14",
+      "weekEnd": "2026-12-20",
+      "date": "2026-12-21",
+      "title": "Ghee cookies, a strawberry shake, and a grill losing its nonstick",
+      "dek": "Pi-rat and Torty read the news notes from December 15, 16, and 20. They only talk about stories already saved on this phone.",
+      "authors": ["Pi-rat", "Torty"],
+      "sections": [
+        {
+          "speaker": "pirat",
+          "heading": "Kitchen sniff",
+          "text": "I peeked in the cookie jar first. Gheelish launched soft-baked Protein Cookies made with ghee instead of seed oils. They come in Chocolate Chip Sea Salt, Peanut Butter Chocolate Chip, and Oatmeal Raisin, with 10g of protein per cookie, sold in 12-count boxes at gheelish.com. Nosh didn’t list the full ingredients or the sugar, so I’m not calling them clean. I’m calling them “bring me the label.”",
+          "sourceIds": ["gheelish"]
+        },
+        {
+          "speaker": "torty",
+          "heading": "Slow label check",
+          "text": "Slow is fine. A cookie can skip seed oils and still need a look at sweeteners and gums. Tortuga hasn’t graded a Gheelish barcode yet, so I won’t invent a score.",
+          "sourceIds": ["gheelish"]
+        },
+        {
+          "speaker": "pirat",
+          "heading": "Sprouts run",
+          "text": "ALOHA launched a limited Cinnamon Macadamia Roll bar with cinnamon, macadamia nuts, toasted coconut, and a white chocolate frosting drizzle. Each bar has 14g of organic protein, 10g of fiber, and 4g of sugar. It’s online at ALOHA.com and heads to Sprouts in early January for 60 days. Soupergirl’s Lemony Greek Lentil soup is also headed to more than 500 Sprouts stores in January, at a suggested $6.99 for 16 oz. Jindilli Farms is putting a single-ingredient macadamia cooking oil in more than 500 Sprouts stores in late December. Our food map already has Sprouts stores in Henderson and Las Vegas. None of these three has a Tortuga barcode grade yet.",
+          "sourceIds": ["aloha", "soupergirl", "jindilli", "map"]
+        },
+        {
+          "speaker": "torty",
+          "heading": "Cereal and a shake",
+          "text": "Post launched SIMPLY Fruity and SIMPLY Cocoa PEBBLES. The company says they have 25% less sugar than the originals and no artificial colors or flavors. That is a step, and it is still a sweetened cereal, so the label still matters. Koia added Strawberry Elite, a plant shake with 32g of protein, 6g of fiber, and 4g of organic cane sugar. The brand says it uses avocado oil and has no seed oils, artificial flavors, sucralose, or carrageenan. For now it is sold only on drinkkoia.com, at $49.99 for a 12-pack. I haven’t graded either one.",
+          "sourceIds": ["pebbles", "koia"]
+        },
+        {
+          "speaker": "pirat",
+          "heading": "Yogurt tubes and freezer cups",
+          "text": "noosa launched Whole Milk Yoghurt Tubes for kids, made with whole milk and real fruit. The brand says there are no artificial dyes, no artificial flavors, and no high-fructose corn syrup. They aren’t labeled organic or grass-fed. SAMBAZON’s Organic Açaí Bowl Minis are in Target freezers: Açaí Strawberry and Açaí Raspberry Passion Fruit, with organic açaí and 3 g of fiber per serving. The brand says they are USDA Organic. I still want the ingredient list before anyone calls a snack finished.",
+          "sourceIds": ["noosa", "sambazon"]
+        },
+        {
+          "speaker": "torty",
+          "heading": "What changed in the kitchen and the rules",
+          "text": "Chipotle says it is removing the nonstick cooking surface from the top plate of its dual-sided grills in about 2,000 restaurants, after customers raised PFAS concerns. Chipotle says its own lab test of chicken and steak found none of 41 PFAS, even below one part per billion. That is the company’s test, not an independent one. Starting January 1, California food makers can’t use Red No. 3, brominated vegetable oil, potassium bromate, or propylparaben. CalMatters reports that candy makers have already changed recipes, and most big brands make one recipe for the whole country.",
+          "sourceIds": ["chipotle", "california"]
+        },
+        {
+          "speaker": "pirat",
+          "heading": "Lab notes, not a kitchen fix",
+          "text": "Scientists at NJIT and the University of Missouri mapped fleeting chemicals formed as PFAS break down under extreme heat. That is early lab chemistry, not a new pan for my kitchen. A GAO report says science gaps are slowing federal microplastics rules for food and drinking water. FDA says current evidence doesn’t show that levels found in food pose a human health risk, while it works on better ways to measure them.",
+          "sourceIds": ["pfas", "gao"]
+        },
+        {
+          "speaker": "torty",
+          "heading": "One study, said carefully",
+          "text": "Tuesday’s news note also carried a Harvard study of 203,275 adults. Healthier plant-based diets went with lower risk of heart disease, type 2 diabetes, and death. Less healthy plant-based diets went with higher risk. That held whether those diets had a lot of ultra-processed food or a little. It is observational, so it shows links, not proof. I’ll keep reading labels either way. Grass can wait.",
+          "sourceIds": ["harvard"]
+        }
+      ],
+      "sources": [
+        { "id": "gheelish", "name": "Nosh", "url": "https://www.nosh.com/news/2026/new-products-big-mozz-reaches-into-pockets-gheelish-ventures-into-cookies/" },
+        { "id": "aloha", "name": "NOSH", "url": "https://www.nosh.com/pr/2026/12/17/aloha-introduces-a-cinnamon-macadamia-roll-protein-bar" },
+        { "id": "soupergirl", "name": "Nosh", "url": "https://www.nosh.com/news/2026/new-products-big-mozz-reaches-into-pockets-gheelish-ventures-into-cookies/" },
+        { "id": "jindilli", "name": "Foodbevy", "url": "https://www.foodbevy.com/this-week-in-cpg-12-14-2026/" },
+        { "id": "pebbles", "name": "Post Consumer Brands", "url": "https://www.postconsumerbrands.com/news/simply-pebbles-cereals/" },
+        { "id": "koia", "name": "Prepared Foods", "url": "https://www.preparedfoods.com/articles/132114-koia-expands-elite-protein-shake-line-with-strawberry-flavor" },
+        { "id": "noosa", "name": "Foodbevy", "url": "https://www.foodbevy.com/this-week-in-cpg-12-14-2026/" },
+        { "id": "sambazon", "name": "Progressive Grocer", "url": "https://progressivegrocer.com/sambazon-organic-acai-bowl-minis" },
+        { "id": "chipotle", "name": "Chipotle Newsroom", "url": "https://newsroom.chipotle.com/Dual-Sided-Plancha-FAQ" },
+        { "id": "california", "name": "CalMatters", "url": "https://calmatters.org/health/2026/12/food-additive-ban/" },
+        { "id": "pfas", "name": "ScienceDaily", "url": "https://www.sciencedaily.com/releases/2026/12/261218015830.htm" },
+        { "id": "gao", "name": "Food Safety Magazine", "url": "https://www.food-safety.com/articles/12115-knowledge-gaps-about-microplastics-hinder-regulation-in-food-drinking-water-reports-us-government-accountability-office" },
+        { "id": "harvard", "name": "European Heart Journal", "url": "https://academic.oup.com/eurheartj/advance-article/doi/10.1093/eurheartj/ehag957/9204523" },
+        { "id": "map", "name": "Tortuga Scan food map", "url": "data/places.json" }
+      ]
+    }
+  ]
+}

@@ -1,10 +1,10 @@
 /* Tortuga Scan service worker: caches the app shell for offline launch. Lookups always need the network. */
-var CACHE = 'tortuga-shell-v16';
-var SHELL = ['./', 'index.html', '404.html', 'styles.css', 'app.js', 'rules.js', 'places.js', 'mapkit.js', 'torty.js', 'tips.js', 'list.js', 'progress.js', 'pantry.js', 'swaps.js', 'scout.js', 'manifest.webmanifest',
-  'data/catalog.json', 'data/household.json', 'data/lab-tests.json', 'data/news.json', 'data/websites.json',
+var CACHE = 'tortuga-shell-v17';
+var SHELL = ['./', 'index.html', '404.html', 'styles.css', 'app.js', 'rules.js', 'places.js', 'mapkit.js', 'torty.js', 'tips.js', 'blog.js', 'list.js', 'progress.js', 'pantry.js', 'swaps.js', 'scout.js', 'manifest.webmanifest',
+  'data/catalog.json', 'data/household.json', 'data/lab-tests.json', 'data/news.json', 'data/blog.json', 'data/websites.json',
   'data/places.json', 'data/map-style.json',
   'vendor/html5-qrcode.min.js', 'vendor/maplibre-gl.js', 'vendor/maplibre-gl.css',
-  'icons/tortuga-logo.png', 'icons/torty-portrait.png', 'icons/icon-192.png', 'icons/icon-512.png',
+  'icons/tortuga-logo.png', 'icons/torty-portrait.png', 'icons/pirat.svg', 'icons/icon-192.png', 'icons/icon-512.png',
   'icons/apple-touch-icon.png', 'icons/tortoise-mark.svg'];
 
 self.addEventListener('install', function (e) {

@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated": "2026-12-20",
+  "updated": "2026-12-21",
   "area": {
     "name": "Las Vegas and Henderson, Nevada",
     "center": [-115.14, 36.08],
@@ -10225,6 +10225,485 @@
           "url": "https://geocoding.geo.census.gov/geocoder/locations/onelineaddress?address=2235%20Village%20View%20Dr,%20Henderson,%20NV%2089052&benchmark=Public_AR_Current&format=json",
           "accessed": "2026-12-20",
           "note": "Public address point for 2235 Village View Dr, Henderson, NV 89052."
+        }
+      ]
+    },
+    {
+      "id": "first-watch-eastern-avenue",
+      "name": "First Watch, Eastern Avenue",
+      "kind": "cafe",
+      "city": "Henderson",
+      "address": "10415 South Eastern Avenue, Henderson, NV 89052",
+      "lat": 36.0012161,
+      "lng": -115.1073414,
+      "phone": "702-603-9814",
+      "website": "https://firstwatch.com/locations/eastern-avenue",
+      "hoursNote": "Copied from the official Eastern Avenue page on December 21, 2026: Open daily 7am to 2:30pm. Hours change.",
+      "coordinateNote": "The pin is the U.S. Census Bureau public address point for 10415 South Eastern Avenue, Henderson, NV 89052. The pin is that address point, not a surveyed door.",
+      "summary": "Breakfast, brunch, and lunch daytime cafe on South Eastern Avenue in Henderson. The official menu notes omelets, frittatas, and benedicts are served with whole grain artisan toast with all-natural house preserves and lightly dressed organic mixed greens, and Juice & Sips states Pineapple, Turmeric, Beet, Kale, Fuji Apple and English Cucumber Juiced In-House. The official pages do not publish a full kitchen cooking-fat or fryer-oil list.",
+      "offerings": [
+        {
+          "name": "Avocado Toast",
+          "basis": "official-menu",
+          "note": "Listed on the official menu under The Healthier Side. The line does not name a cooking fat.",
+          "sourceUrl": "https://firstwatch.com/menu/"
+        },
+        {
+          "name": "Healthy Turkey",
+          "basis": "official-menu",
+          "note": "Listed on the official menu under The Healthier Side. The line does not name a cooking fat.",
+          "sourceUrl": "https://firstwatch.com/menu/"
+        },
+        {
+          "name": "A.M. Superfoods Bowl",
+          "basis": "official-menu",
+          "note": "Listed on the official menu under The Healthier Side. The line does not name a cooking fat.",
+          "sourceUrl": "https://firstwatch.com/menu/"
+        },
+        {
+          "name": "Sunrise Granola Bowl",
+          "basis": "official-menu",
+          "note": "Listed on the official menu under The Healthier Side. The line does not name a cooking fat.",
+          "sourceUrl": "https://firstwatch.com/menu/"
+        },
+        {
+          "name": "Steel-Cut Oatmeal",
+          "basis": "official-menu",
+          "note": "Listed on the official menu under The Healthier Side. The line does not name a cooking fat.",
+          "sourceUrl": "https://firstwatch.com/menu/"
+        },
+        {
+          "name": "Power Breakfast Bowl",
+          "basis": "official-menu",
+          "note": "Listed on the official menu under Bowls. The line does not name a cooking fat.",
+          "sourceUrl": "https://firstwatch.com/menu/"
+        },
+        {
+          "name": "Pesto Chicken Power Bowl",
+          "basis": "official-menu",
+          "note": "Listed on the official menu under Bowls. The line does not name a cooking fat.",
+          "sourceUrl": "https://firstwatch.com/menu/"
+        },
+        {
+          "name": "Kale & Berry Salad",
+          "basis": "official-menu",
+          "note": "Listed on the official menu under Salads, served with artisan ciabatta toast. The line does not name a cooking fat.",
+          "sourceUrl": "https://firstwatch.com/menu/"
+        },
+        {
+          "name": "Chicken Avocado Chop Salad",
+          "basis": "official-menu",
+          "note": "Listed on the official menu under Salads, served with artisan ciabatta toast. The line does not name a cooking fat.",
+          "sourceUrl": "https://firstwatch.com/menu/"
+        },
+        {
+          "name": "Morning Meditation",
+          "basis": "official-menu",
+          "note": "Listed on the official menu under Juice & Sips. The Juice & Sips heading states Pineapple, Turmeric, Beet, Kale, Fuji Apple and English Cucumber Juiced In-House. The line does not name a cooking fat.",
+          "sourceUrl": "https://firstwatch.com/menu/"
+        },
+        {
+          "name": "Kale Tonic",
+          "basis": "official-menu",
+          "note": "Listed on the official menu under Juice & Sips. The Juice & Sips heading states Pineapple, Turmeric, Beet, Kale, Fuji Apple and English Cucumber Juiced In-House. The line does not name a cooking fat.",
+          "sourceUrl": "https://firstwatch.com/menu/"
+        },
+        {
+          "name": "Purple Haze",
+          "basis": "official-menu",
+          "note": "Listed on the official menu under Juice & Sips. The Juice & Sips heading states Pineapple, Turmeric, Beet, Kale, Fuji Apple and English Cucumber Juiced In-House. The line does not name a cooking fat.",
+          "sourceUrl": "https://firstwatch.com/menu/"
+        }
+      ],
+      "sourcedNotes": [
+        {
+          "id": "first-watch-eastern-menu-not-a-kitchen-fat",
+          "kind": "menu-item",
+          "text": "The official menu notes omelets, frittatas, and benedicts are served with whole grain artisan toast with all-natural house preserves and lightly dressed organic mixed greens, and Juice & Sips states Pineapple, Turmeric, Beet, Kale, Fuji Apple and English Cucumber Juiced In-House. The official pages do not publish a full kitchen cooking-fat or fryer-oil list.",
+          "fats": [],
+          "sourceUrl": "https://firstwatch.com/menu/",
+          "accessed": "2026-12-21"
+        }
+      ],
+      "sources": [
+        {
+          "title": "First Watch Eastern Avenue",
+          "url": "https://firstwatch.com/locations/eastern-avenue",
+          "accessed": "2026-12-21",
+          "note": "Prints 10415 South Eastern Avenue, Henderson, NV 89052, phone 702.603.9814, and Open daily 7am to 2:30pm. Describes breakfast, brunch, and lunch."
+        },
+        {
+          "title": "First Watch menu",
+          "url": "https://firstwatch.com/menu/",
+          "accessed": "2026-12-21",
+          "note": "The dishes copied here are on this page, including The Healthier Side, Bowls, Salads served with artisan ciabatta toast, and Juice & Sips. The omelet, frittata, and benedict sections say those plates are served with whole grain artisan toast with all-natural house preserves and lightly dressed organic mixed greens. Juice & Sips states Pineapple, Turmeric, Beet, Kale, Fuji Apple and English Cucumber Juiced In-House."
+        },
+        {
+          "title": "U.S. Census Bureau address point",
+          "url": "https://geocoding.geo.census.gov/geocoder/locations/onelineaddress?address=10415%20South%20Eastern%20Avenue,%20Henderson,%20NV%2089052&benchmark=Public_AR_Current&format=json",
+          "accessed": "2026-12-21",
+          "note": "Public address point for 10415 South Eastern Avenue, Henderson, NV 89052."
+        }
+      ]
+    },
+    {
+      "id": "tarantinos-vegan",
+      "name": "Tarantino's Vegan",
+      "kind": "restaurant",
+      "city": "Las Vegas",
+      "address": "7960 S Rainbow Blvd, Suite 8000G, Las Vegas, NV 89139",
+      "lat": 36.0443368,
+      "lng": -115.2432529,
+      "phone": "725-777-3888",
+      "website": "https://tarantinosvegan.com/",
+      "hoursNote": "Copied from the official website on December 21, 2026: Open daily 8:30 AM - 9:00 PM (7 days a week). Hours change.",
+      "coordinateNote": "The pin is the U.S. Census Bureau public address point for 7960 S Rainbow Blvd, Las Vegas, NV 89139. The pin is that address point, not a surveyed door.",
+      "summary": "100% plant-based Italian-American restaurant in Las Vegas with an extensive gluten-free menu. The official homepage says there is a focus on making almost everything from scratch for Homemade with Love dishes, where the kitchen uses Organic Coconut, Avocado, Virgin Olive oil. That sentence is scoped to those homemade dishes and says almost everything, so Tortuga treats the cooking-fat note as partial and does not approve the restaurant from the company page alone.",
+      "offerings": [
+        {
+          "name": "Lasagna",
+          "basis": "official-menu",
+          "note": "Featured on the official site. The line does not name a cooking fat.",
+          "sourceUrl": "https://tarantinosvegan.com/menu"
+        },
+        {
+          "name": "Build your own Pasta",
+          "basis": "official-menu",
+          "note": "Listed under Most ordered on the official menu. The line does not name a cooking fat.",
+          "sourceUrl": "https://tarantinosvegan.com/menu"
+        },
+        {
+          "name": "Caesar Salad",
+          "basis": "official-menu",
+          "note": "Listed under Most ordered on the official menu. The line does not name a cooking fat.",
+          "sourceUrl": "https://tarantinosvegan.com/menu"
+        },
+        {
+          "name": "Steak Bernaise",
+          "basis": "official-menu",
+          "note": "Listed under Most ordered on the official menu. The line does not name a cooking fat.",
+          "sourceUrl": "https://tarantinosvegan.com/menu"
+        },
+        {
+          "name": "Cajun Chick'n and Shrimp Alfredo",
+          "basis": "official-menu",
+          "note": "Listed under Most ordered on the official menu. The line does not name a cooking fat.",
+          "sourceUrl": "https://tarantinosvegan.com/menu"
+        },
+        {
+          "name": "Build your own Pizza",
+          "basis": "official-menu",
+          "note": "Listed under Most ordered on the official menu. The line does not name a cooking fat.",
+          "sourceUrl": "https://tarantinosvegan.com/menu"
+        },
+        {
+          "name": "Bellissimo Burrito",
+          "basis": "official-menu",
+          "note": "Listed on the official menu: Italian sausage, tofu scramble, crispy potatoes, bell pepper, cherry tomatoes, mozzarella, Toscano crema. The line does not name a cooking fat.",
+          "sourceUrl": "https://tarantinosvegan.com/menu"
+        },
+        {
+          "name": "Pesto Panino Italiano",
+          "basis": "official-menu",
+          "note": "Listed on the official menu: Italian herb focaccia, plant prosciutto, egg, tomatoes, red onion, pesto aioli, organic greens, mozzarella, balsamic drizzle. Contains cashews. The line does not name a cooking fat.",
+          "sourceUrl": "https://tarantinosvegan.com/menu"
+        },
+        {
+          "name": "Bonjourno Bruschetta",
+          "basis": "official-menu",
+          "note": "Listed on the official menu: Toscano ricotta, egg, tomatoes, peppers, organic greens. Contains cashews. The line does not name a cooking fat.",
+          "sourceUrl": "https://tarantinosvegan.com/menu"
+        },
+        {
+          "name": "Holiday Hoagie",
+          "basis": "official-menu",
+          "note": "Listed on the official menu: housemade turkey and sweet ham, apple sage stuffing, sweet cranberry, herb aioli with organic mixed greens on grilled ciabatta. The line does not name a cooking fat.",
+          "sourceUrl": "https://tarantinosvegan.com/menu"
+        },
+        {
+          "name": "Mascarpone Pancakes",
+          "basis": "official-menu",
+          "note": "Listed on the official menu: three pancakes, organic berry compote, fresh fruit, mascarpone, maple syrup, butter. Contains cashews. The line names butter. That is one dish, not a claim about the kitchen.",
+          "sourceUrl": "https://tarantinosvegan.com/menu"
+        },
+        {
+          "name": "Cannoli",
+          "basis": "official-menu",
+          "note": "Listed on the official menu as homemade cannolis. Contains cashews. The line does not name a cooking fat.",
+          "sourceUrl": "https://tarantinosvegan.com/menu"
+        }
+      ],
+      "sourcedNotes": [
+        {
+          "id": "tarantinos-homemade-coconut-avocado-olive",
+          "kind": "cooking-fat",
+          "completeness": "partial",
+          "text": "The official homepage says there is “a focus on making almost everything from scratch for our Homemade with Love dishes; where we use Organic Coconut, Avocado, Virgin Olive oil.” That sentence is about those homemade dishes and says almost everything. It is not a full kitchen cooking-fat list for every item.",
+          "fats": [
+            "coconut oil",
+            "avocado oil",
+            "olive oil"
+          ],
+          "sourceUrl": "https://tarantinosvegan.com/",
+          "accessed": "2026-12-21"
+        },
+        {
+          "id": "tarantinos-plant-based-gluten-free",
+          "kind": "quality",
+          "text": "The official homepage describes Tarantino's Vegan as a 100% plant-based Italian restaurant in Las Vegas and says it has an extensive gluten-free menu.",
+          "fats": [],
+          "sourceUrl": "https://tarantinosvegan.com/",
+          "accessed": "2026-12-21"
+        }
+      ],
+      "sources": [
+        {
+          "title": "Tarantino's Vegan",
+          "url": "https://tarantinosvegan.com/",
+          "accessed": "2026-12-21",
+          "note": "Prints 7960 S Rainbow Blvd suite 8000G, Las Vegas, NV 89139, phone 725-777-3888, and open daily 8:30 AM - 9:00 PM, 7 days a week. Describes a 100% plant-based Italian restaurant with an extensive gluten-free menu, and states the Homemade with Love cooking-oil sentence copied here."
+        },
+        {
+          "title": "Tarantino's Vegan menu",
+          "url": "https://tarantinosvegan.com/menu",
+          "accessed": "2026-12-21",
+          "note": "The dishes copied here are on this page, including Most ordered items, brunch plates, Holiday Hoagie, and Cannoli."
+        },
+        {
+          "title": "U.S. Census Bureau address point",
+          "url": "https://geocoding.geo.census.gov/geocoder/locations/onelineaddress?address=7960%20S%20Rainbow%20Blvd,%20Las%20Vegas,%20NV%2089139&benchmark=Public_AR_Current&format=json",
+          "accessed": "2026-12-21",
+          "note": "Public address point for 7960 S Rainbow Blvd, Las Vegas, NV 89139."
+        }
+      ]
+    },
+    {
+      "id": "momofuku-las-vegas",
+      "name": "Momofuku Las Vegas",
+      "kind": "restaurant",
+      "city": "Las Vegas",
+      "address": "3708 Las Vegas Blvd S, Las Vegas, NV 89109",
+      "lat": 36.1097017,
+      "lng": -115.1730648,
+      "phone": "702-698-2663",
+      "website": "https://www.momofuku.com/restaurants/las-vegas",
+      "hoursNote": "Copied from the official Las Vegas page on December 21, 2026: Lunch Mon–Sat 11am - 3:45pm, Brunch Sun 11am - 3pm, Peach Hour Daily 4pm - 4:45pm, Dinner Daily 5pm - 10pm. Hours change.",
+      "coordinateNote": "The pin is the U.S. Census Bureau public address point for 3708 Las Vegas Blvd S, Las Vegas, NV 89109. The pin is that address point, not a surveyed door.",
+      "summary": "Momofuku restaurant at The Cosmopolitan of Las Vegas. The official page publishes Dinner, Lunch, Noodles, and Brunch menus with dish descriptions. Individual dishes mention specific fats, such as Beef Fat Potatoes and Roasted Jidori Chicken with schmaltz. Those are single-dish notes. The official page does not publish a full kitchen cooking-fat or fryer-oil list.",
+      "offerings": [
+        {
+          "name": "Shrimp Cocktail",
+          "basis": "official-menu",
+          "note": "Listed on the official Las Vegas menu: cocktail sauce, yuzu mayo, citrus. The line does not name a cooking fat.",
+          "sourceUrl": "https://www.momofuku.com/restaurants/las-vegas"
+        },
+        {
+          "name": "Kanpachi Crudo",
+          "basis": "official-menu",
+          "note": "Listed on the official Las Vegas menu: chili jam, caviar lime, fish sauce. The line does not name a cooking fat.",
+          "sourceUrl": "https://www.momofuku.com/restaurants/las-vegas"
+        },
+        {
+          "name": "Crispy Quinoa & Market Green Salad",
+          "basis": "official-menu",
+          "note": "Listed on the official Las Vegas menu: sungold tomato, toasted peanut, makrut lime dressing. The line does not name a cooking fat.",
+          "sourceUrl": "https://www.momofuku.com/restaurants/las-vegas"
+        },
+        {
+          "name": "Pork Belly Buns",
+          "basis": "official-menu",
+          "note": "Listed on the official Las Vegas menu: hoisin, scallion, cucumbers; 2 per order. The line does not name a cooking fat.",
+          "sourceUrl": "https://www.momofuku.com/restaurants/las-vegas"
+        },
+        {
+          "name": "Shrimp Buns",
+          "basis": "official-menu",
+          "note": "Listed on the official Las Vegas menu: spicy mayo, pickled onion, iceberg; 2 per order. The line does not name a cooking fat.",
+          "sourceUrl": "https://www.momofuku.com/restaurants/las-vegas"
+        },
+        {
+          "name": "Korean Wings",
+          "basis": "official-menu",
+          "note": "Listed on the official Las Vegas menu: two whole wings, ssäm sauce. The line does not name a cooking fat.",
+          "sourceUrl": "https://www.momofuku.com/restaurants/las-vegas"
+        },
+        {
+          "name": "Shishito Peppers",
+          "basis": "official-menu",
+          "note": "Listed on the official Las Vegas menu: smoked salt, lime. The line does not name a cooking fat.",
+          "sourceUrl": "https://www.momofuku.com/restaurants/las-vegas"
+        },
+        {
+          "name": "Beef Fat Potatoes",
+          "basis": "official-menu",
+          "note": "Listed on the official Las Vegas menu as Beef Fat Potatoess: garlic confit, chives. The dish name says Beef Fat. That is one side, not a claim about the kitchen.",
+          "sourceUrl": "https://www.momofuku.com/restaurants/las-vegas"
+        },
+        {
+          "name": "Colorado Lamb Ribs",
+          "basis": "official-menu",
+          "note": "Listed on the official Las Vegas menu: chile yogurt, tingly salt, cilantro. The line does not name a cooking fat.",
+          "sourceUrl": "https://www.momofuku.com/restaurants/las-vegas"
+        },
+        {
+          "name": "Seared Ocean Trout",
+          "basis": "official-menu",
+          "note": "Listed on the official Las Vegas menu: hollandaise, ikura, panko. The line does not name a cooking fat.",
+          "sourceUrl": "https://www.momofuku.com/restaurants/las-vegas"
+        },
+        {
+          "name": "Roasted Jidori Chicken",
+          "basis": "official-menu",
+          "note": "Listed on the official Las Vegas menu: chicken chicharrón, schmaltz, collard greens. The line names schmaltz. That is one dish, not a claim about the kitchen.",
+          "sourceUrl": "https://www.momofuku.com/restaurants/las-vegas"
+        },
+        {
+          "name": "Whole Roasted Branzino",
+          "basis": "official-menu",
+          "note": "Listed on the official Las Vegas menu: nuoc cham, turmeric, herbs. The line does not name a cooking fat.",
+          "sourceUrl": "https://www.momofuku.com/restaurants/las-vegas"
+        },
+        {
+          "name": "Wagyu New York Strip",
+          "basis": "official-menu",
+          "note": "Listed on the official Las Vegas menu: oyster mushrooms, green peppercorn. The line does not name a cooking fat.",
+          "sourceUrl": "https://www.momofuku.com/restaurants/las-vegas"
+        }
+      ],
+      "sourcedNotes": [
+        {
+          "id": "momofuku-las-vegas-dish-fats-not-a-kitchen",
+          "kind": "menu-item",
+          "text": "The official Las Vegas page publishes Dinner, Lunch, Noodles, and Brunch menus with dish descriptions. Individual dishes mention specific fats, such as Beef Fat Potatoes and Roasted Jidori Chicken with schmaltz. Those are single-dish notes, not a full kitchen claim. The page does not publish a full kitchen cooking-fat or fryer-oil list.",
+          "fats": [],
+          "sourceUrl": "https://www.momofuku.com/restaurants/las-vegas",
+          "accessed": "2026-12-21"
+        }
+      ],
+      "sources": [
+        {
+          "title": "Momofuku Las Vegas",
+          "url": "https://www.momofuku.com/restaurants/las-vegas",
+          "accessed": "2026-12-21",
+          "note": "Prints 3708 Las Vegas Blvd S, Las Vegas 89109, phone (702) 698-2663, the hours copied here, and the published Dinner menu with dish descriptions. The page identifies the restaurant as Momofuku at the Cosmopolitan."
+        },
+        {
+          "title": "U.S. Census Bureau address point",
+          "url": "https://geocoding.geo.census.gov/geocoder/locations/onelineaddress?address=3708%20Las%20Vegas%20Blvd%20S,%20Las%20Vegas,%20NV%2089109&benchmark=Public_AR_Current&format=json",
+          "accessed": "2026-12-21",
+          "note": "Public address point for 3708 Las Vegas Blvd S, Las Vegas, NV 89109."
+        }
+      ]
+    },
+    {
+      "id": "del-friscos-las-vegas",
+      "name": "Del Frisco's Double Eagle Steakhouse, Las Vegas",
+      "kind": "restaurant",
+      "city": "Las Vegas",
+      "address": "3925 Paradise Road, Las Vegas, NV 89169",
+      "lat": 36.1179306,
+      "lng": -115.155043,
+      "phone": "702-796-0063",
+      "website": "https://www.delfriscos.com/location/del-friscos-double-eagle-steakhouse-las-vegas-nv/",
+      "hoursNote": "Copied from the official Las Vegas page on December 21, 2026: Sun–Sat 5:00 PM - 10:00 PM. Hours change.",
+      "coordinateNote": "The pin is the U.S. Census Bureau public address point for 3925 Paradise Road, Las Vegas, NV 89169. The pin is that address point, not a surveyed door.",
+      "summary": "Classic steakhouse near the Las Vegas Strip serving USDA Prime steaks, Wagyu, chilled shellfish, and seafood. The official Las Vegas page publishes its menu with dish descriptions, but does not publish a full kitchen cooking-fat or fryer-oil list.",
+      "offerings": [
+        {
+          "name": "Shrimp Cocktail",
+          "basis": "official-menu",
+          "note": "Listed on the official Las Vegas menu: Cocktail Sauce, Spicy Miso Mustard Sauce. The line does not name a cooking fat.",
+          "sourceUrl": "https://www.delfriscos.com/location/del-friscos-double-eagle-steakhouse-las-vegas-nv/"
+        },
+        {
+          "name": "Filet Mignon Steak Tartare",
+          "basis": "official-menu",
+          "note": "Listed on the official Las Vegas menu: Roasted Bone Marrow, Porcini Aioli, Mustard Seeds, Pickled Enoki Mushrooms, Arugula, Parmesan. The line does not name a cooking fat.",
+          "sourceUrl": "https://www.delfriscos.com/location/del-friscos-double-eagle-steakhouse-las-vegas-nv/"
+        },
+        {
+          "name": "Yellowtail Crudo",
+          "basis": "official-menu",
+          "note": "Listed on the official Las Vegas menu: Pear Shiro Shoyu Ponzu, Asian Pear, Scallions, Pomegranate, Chive Oil. The line names Chive Oil. That is one dish, not a claim about the kitchen.",
+          "sourceUrl": "https://www.delfriscos.com/location/del-friscos-double-eagle-steakhouse-las-vegas-nv/"
+        },
+        {
+          "name": "Del's Jumbo Lump Crab Cake",
+          "basis": "official-menu",
+          "note": "Listed on the official Las Vegas menu: Cajun-Lobster Cream Sauce. The line does not name a cooking fat.",
+          "sourceUrl": "https://www.delfriscos.com/location/del-friscos-double-eagle-steakhouse-las-vegas-nv/"
+        },
+        {
+          "name": "Seared Sea Scallops",
+          "basis": "official-menu",
+          "note": "Listed on the official Las Vegas menu: Celery Root, Apple & Bacon Mostarda, Saffron-Lemon Butter, Crispy Sage. The line names Saffron-Lemon Butter. That is one dish, not a claim about the kitchen.",
+          "sourceUrl": "https://www.delfriscos.com/location/del-friscos-double-eagle-steakhouse-las-vegas-nv/"
+        },
+        {
+          "name": "Heirloom Tomato & Burrata Salad",
+          "basis": "official-menu",
+          "note": "Listed on the official Las Vegas menu: Pesto, Balsamic Glaze. The line does not name a cooking fat.",
+          "sourceUrl": "https://www.delfriscos.com/location/del-friscos-double-eagle-steakhouse-las-vegas-nv/"
+        },
+        {
+          "name": "Filet Mignon",
+          "basis": "official-menu",
+          "note": "Listed on the official Las Vegas menu: USDA Prime, 8 oz. or 12 oz. The line does not name a cooking fat.",
+          "sourceUrl": "https://www.delfriscos.com/location/del-friscos-double-eagle-steakhouse-las-vegas-nv/"
+        },
+        {
+          "name": "Prime Ribeye",
+          "basis": "official-menu",
+          "note": "Listed on the official Las Vegas menu: USDA Prime, 16 oz. The line does not name a cooking fat.",
+          "sourceUrl": "https://www.delfriscos.com/location/del-friscos-double-eagle-steakhouse-las-vegas-nv/"
+        },
+        {
+          "name": "45 Day Dry-Aged Prime Ribeye",
+          "basis": "official-menu",
+          "note": "Listed on the official Las Vegas menu: USDA Prime, 16 oz. The line does not name a cooking fat.",
+          "sourceUrl": "https://www.delfriscos.com/location/del-friscos-double-eagle-steakhouse-las-vegas-nv/"
+        },
+        {
+          "name": "Prime Porterhouse",
+          "basis": "official-menu",
+          "note": "Listed on the official Las Vegas menu: USDA Prime, 24 oz. The line does not name a cooking fat.",
+          "sourceUrl": "https://www.delfriscos.com/location/del-friscos-double-eagle-steakhouse-las-vegas-nv/"
+        },
+        {
+          "name": "Seared Chilean Sea Bass",
+          "basis": "official-menu",
+          "note": "Listed on the official Las Vegas menu: Crab Fried Rice, Black Bean Garlic Sauce. The line does not name a cooking fat.",
+          "sourceUrl": "https://www.delfriscos.com/location/del-friscos-double-eagle-steakhouse-las-vegas-nv/"
+        },
+        {
+          "name": "Broiled Swordfish",
+          "basis": "official-menu",
+          "note": "Listed on the official Las Vegas menu: 10 oz. Steak Cut, Mediterranean Spiced, Roasted Eggplant & Caper Caponata. The line does not name a cooking fat.",
+          "sourceUrl": "https://www.delfriscos.com/location/del-friscos-double-eagle-steakhouse-las-vegas-nv/"
+        }
+      ],
+      "sourcedNotes": [
+        {
+          "id": "del-friscos-las-vegas-menu-not-a-kitchen-fat",
+          "kind": "menu-item",
+          "text": "The official Las Vegas page publishes its menu with dish descriptions, including USDA Prime steaks, Wagyu, chilled shellfish, and seafood. Individual dishes name fats such as Chive Oil on the Yellowtail Crudo and Saffron-Lemon Butter on the Seared Sea Scallops. Those are single-dish notes. The page does not publish a full kitchen cooking-fat or fryer-oil list.",
+          "fats": [],
+          "sourceUrl": "https://www.delfriscos.com/location/del-friscos-double-eagle-steakhouse-las-vegas-nv/",
+          "accessed": "2026-12-21"
+        }
+      ],
+      "sources": [
+        {
+          "title": "Del Frisco's Double Eagle Steakhouse Las Vegas",
+          "url": "https://www.delfriscos.com/location/del-friscos-double-eagle-steakhouse-las-vegas-nv/",
+          "accessed": "2026-12-21",
+          "note": "Prints 3925 Paradise Road, Las Vegas, NV 89169, phone (702) 796-0063, hours Sun–Sat 5:00 PM - 10:00 PM, and the published menu with dish descriptions."
+        },
+        {
+          "title": "U.S. Census Bureau address point",
+          "url": "https://geocoding.geo.census.gov/geocoder/locations/onelineaddress?address=3925%20Paradise%20Road,%20Las%20Vegas,%20NV%2089169&benchmark=Public_AR_Current&format=json",
+          "accessed": "2026-12-21",
+          "note": "Public address point for 3925 Paradise Road, Las Vegas, NV 89169."
         }
       ]
     }

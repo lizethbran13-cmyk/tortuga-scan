@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated": "2026-12-21",
+  "updated": "2026-12-22",
   "area": {
     "name": "Las Vegas and Henderson, Nevada",
     "center": [-115.14, 36.08],
@@ -10704,6 +10704,465 @@
           "url": "https://geocoding.geo.census.gov/geocoder/locations/onelineaddress?address=3925%20Paradise%20Road,%20Las%20Vegas,%20NV%2089169&benchmark=Public_AR_Current&format=json",
           "accessed": "2026-12-21",
           "note": "Public address point for 3925 Paradise Road, Las Vegas, NV 89169."
+        }
+      ]
+    },
+    {
+      "id": "red-leaf-organic-coffee-henderson",
+      "name": "Red Leaf Organic Coffee, Henderson",
+      "kind": "cafe",
+      "city": "Henderson",
+      "address": "221 N Stephanie St, Henderson, NV 89074",
+      "lat": 36.043256,
+      "lng": -115.0467358,
+      "website": "https://redleafcoffee.com/locations/henderson-nv/",
+      "hoursNote": "Copied from the official Henderson location page on December 22, 2026: Mon–Sun 6:00 AM – 6:00 PM. Hours change.",
+      "coordinateNote": "The pin is the U.S. Census Bureau public address point for 221 N Stephanie St, Henderson, NV 89074. The pin is that address point, not a surveyed door.",
+      "summary": "Organic drive-thru and walk-in coffee cafe in Henderson serving organic espresso drinks, dye-free syrups, dairy-free milk options (almond, oat, coconut, soy, hemp, macadamia), and zero-added-sugar flavors. Does not publish a full kitchen cooking-fat list.",
+      "offerings": [
+        {
+          "name": "Americano",
+          "basis": "official-menu",
+          "note": "Listed on the official menu: Hot or cold water topped with fresh organic espresso. The menu marks it dairy free. The line does not name a cooking fat.",
+          "sourceUrl": "https://redleafcoffee.com/our-menu/"
+        },
+        {
+          "name": "Brewed Coffee",
+          "basis": "official-menu",
+          "note": "Listed on the official menu: Featured organic drip coffee. The menu marks it dairy free. The line does not name a cooking fat.",
+          "sourceUrl": "https://redleafcoffee.com/our-menu/"
+        },
+        {
+          "name": "Brown Sugar Shaken Espresso",
+          "basis": "official-menu",
+          "note": "Listed on the official menu: Espresso, brown sugar syrup and real cinnamon, shaken with ice and topped with oat milk. The menu marks it dairy free. The line does not name a cooking fat.",
+          "sourceUrl": "https://redleafcoffee.com/our-menu/"
+        },
+        {
+          "name": "Cappuccino",
+          "basis": "official-menu",
+          "note": "Listed on the official menu: An extra-foamy latte, available in all sizes. The menu marks a dairy-free milk option. The line does not name a cooking fat.",
+          "sourceUrl": "https://redleafcoffee.com/our-menu/"
+        },
+        {
+          "name": "Classic Latte",
+          "basis": "official-menu",
+          "note": "Listed on the official menu: Espresso shots and steamed or iced milk. The menu marks a dairy-free milk option. The line does not name a cooking fat.",
+          "sourceUrl": "https://redleafcoffee.com/our-menu/"
+        },
+        {
+          "name": "Cold Brew",
+          "basis": "official-menu",
+          "note": "Listed on the official menu: Smooth and extra caffeinated. The menu marks it dairy free. The line does not name a cooking fat.",
+          "sourceUrl": "https://redleafcoffee.com/our-menu/"
+        },
+        {
+          "name": "Dream Weaver",
+          "basis": "official-menu",
+          "note": "Listed on the official menu: Vanilla and cinnamon with creamy oat milk. The menu marks it dairy free. The line does not name a cooking fat.",
+          "sourceUrl": "https://redleafcoffee.com/our-menu/"
+        },
+        {
+          "name": "Mocha",
+          "basis": "official-menu",
+          "note": "Listed on the official menu: Red Love chocolate: cocoa, sugar, vanilla and salt, with espresso and milk. Naturally dairy free chocolate. The menu marks a dairy-free milk option. The line does not name a cooking fat.",
+          "sourceUrl": "https://redleafcoffee.com/our-menu/"
+        },
+        {
+          "name": "Maple Vanilla Latte",
+          "basis": "official-menu",
+          "note": "Listed on the official menu: Espresso and milk with vanilla and maple syrups. The menu marks a dairy-free milk option. The line does not name a cooking fat.",
+          "sourceUrl": "https://redleafcoffee.com/our-menu/"
+        },
+        {
+          "name": "Gold Rush",
+          "basis": "official-menu",
+          "note": "Listed on the official menu: Wisconsin-made creamy caramel and White Gold powder. The menu marks zero-added-sugar and dairy-free milk options. The line does not name a cooking fat.",
+          "sourceUrl": "https://redleafcoffee.com/our-menu/"
+        },
+        {
+          "name": "GF Cranberry Orange Muffin",
+          "basis": "official-menu",
+          "note": "Listed on the official menu: A gluten-free muffin with tart cranberries and orange zest. The line does not name a cooking fat.",
+          "sourceUrl": "https://redleafcoffee.com/our-menu/"
+        }
+      ],
+      "sourcedNotes": [
+        {
+          "id": "red-leaf-henderson-menu-not-a-kitchen-fat",
+          "kind": "menu-item",
+          "text": "The official menu says every espresso drink starts with organic beans, every syrup is dye free, and any drink made with milk can be made with almond, oat, coconut, soy, hemp or macadamia milk. The Henderson location page says every drink can be made dairy free and that zero-added-sugar flavors are available. The pages do not publish a full kitchen cooking-fat list.",
+          "fats": [],
+          "sourceUrl": "https://redleafcoffee.com/our-menu/",
+          "accessed": "2026-12-22"
+        }
+      ],
+      "sources": [
+        {
+          "title": "Red Leaf Coffee Henderson, NV",
+          "url": "https://redleafcoffee.com/locations/henderson-nv/",
+          "accessed": "2026-12-22",
+          "note": "Prints 221 N Stephanie St, Henderson, NV 89074, hours Monday–Sunday 6 am – 6 pm, drive-thru and cafe. The Henderson location page does not print a store phone number."
+        },
+        {
+          "title": "Red Leaf Organic Coffee menu",
+          "url": "https://redleafcoffee.com/our-menu/",
+          "accessed": "2026-12-22",
+          "note": "Published menu noting organic espresso beans, dye-free syrups, and dairy-free milk options, with the drink and muffin lines copied here."
+        },
+        {
+          "title": "U.S. Census Bureau address point",
+          "url": "https://geocoding.geo.census.gov/geocoder/locations/onelineaddress?address=221%20N%20Stephanie%20St,%20Henderson,%20NV%2089074&benchmark=Public_AR_Current&format=json",
+          "accessed": "2026-12-22",
+          "note": "Public address point for 221 N Stephanie St, Henderson, NV 89074."
+        }
+      ]
+    },
+    {
+      "id": "meraki-greek-grill-henderson",
+      "name": "Meráki Greek Grill, Henderson",
+      "kind": "restaurant",
+      "city": "Henderson",
+      "address": "249 N. Stephanie St., Ste. 150, Henderson, NV 89074",
+      "lat": 36.0450337,
+      "lng": -115.0466762,
+      "phone": "702-586-8584",
+      "website": "https://www.merakigreekgrill.com/locations",
+      "hoursNote": "Copied from the official locations page on December 22, 2026: Sun–Thu 11:00 AM – 9:00 PM; Fri–Sat 11:00 AM – 10:00 PM. Hours change.",
+      "coordinateNote": "The pin is the U.S. Census Bureau public address point for 249 N Stephanie St, Henderson, NV 89074. The pin is that address point, not a surveyed door.",
+      "summary": "Mediterranean and Greek grill in Henderson serving fresh salads, ancient quinoa bowls, spreads, and grilled kalamaki skewers (all-natural chicken breast, American Midwest filet, sustainable Norwegian salmon). Official menu does not publish a full kitchen cooking-fat or fryer-oil list.",
+      "offerings": [
+        {
+          "name": "Tzatziki",
+          "basis": "official-menu",
+          "note": "Listed on the official menu: Yogurt, Cucumber, Garlic, served with Grilled Pita. Fresh Market Vegetables substitute available. The line does not name a cooking fat.",
+          "sourceUrl": "https://www.merakigreekgrill.com/menu"
+        },
+        {
+          "name": "Hummus",
+          "basis": "official-menu",
+          "note": "Listed on the official menu: Chickpea, Tahini, Lemon, served with Grilled Pita. The line does not name a cooking fat.",
+          "sourceUrl": "https://www.merakigreekgrill.com/menu"
+        },
+        {
+          "name": "Avgolemono Soup",
+          "basis": "official-menu",
+          "note": "Listed on the official menu: Yia Yia’s Recipe with Lemon & Chicken. The line does not name a cooking fat.",
+          "sourceUrl": "https://www.merakigreekgrill.com/menu"
+        },
+        {
+          "name": "Classic Greek Salad",
+          "basis": "official-menu",
+          "note": "Listed on the official menu: Romaine Lettuce, Tomato, Red Onion, Cucumber, Feta, Kalamata Olive, Pepperoncini, with Grilled Pita, Tzatziki and Greek Vinaigrette. The line does not name a cooking fat.",
+          "sourceUrl": "https://www.merakigreekgrill.com/menu"
+        },
+        {
+          "name": "Village Greek Salad",
+          "basis": "official-menu",
+          "note": "Listed on the official menu: Tomato, Red Onion, Cucumber, Feta, Red Radish, Kalamata Olive, Pepperoncini. The line does not name a cooking fat.",
+          "sourceUrl": "https://www.merakigreekgrill.com/menu"
+        },
+        {
+          "name": "Meráki Signature Bowl",
+          "basis": "official-menu",
+          "note": "Listed on the official menu: Choice of Greek Rice or Ancient Quinoa, Romaine Lettuce, Arugula, Tomato, Red Onion, Cucumber, Kalamata Olive, Chickpea, Feta, Red Radish, Pepperoncini. The line does not name a cooking fat.",
+          "sourceUrl": "https://www.merakigreekgrill.com/menu"
+        },
+        {
+          "name": "Falafel Pita",
+          "basis": "official-menu",
+          "note": "Listed on the official menu: Chickpea Fritters, Hummus, Tomato, Lettuce, Cucumber, Red Onion, Red Radish, Tzatziki. The line does not name a cooking fat.",
+          "sourceUrl": "https://www.merakigreekgrill.com/menu"
+        },
+        {
+          "name": "Chicken Kalamakia",
+          "basis": "official-menu",
+          "note": "Listed on the official menu: Two Skewers of All Natural Chicken Breast, with Greek Salad, Pita, Tzatziki, and choice of Greek Rice, Ancient Quinoa or French Fries. The line does not name a cooking fat.",
+          "sourceUrl": "https://www.merakigreekgrill.com/menu"
+        },
+        {
+          "name": "Steak Kalamakia",
+          "basis": "official-menu",
+          "note": "Listed on the official menu: Two Skewers of American Midwest Filet, with Greek Salad, Pita, Tzatziki, and choice of side. The line does not name a cooking fat.",
+          "sourceUrl": "https://www.merakigreekgrill.com/menu"
+        },
+        {
+          "name": "Shrimp Kalamakia",
+          "basis": "official-menu",
+          "note": "Listed on the official menu: Two Skewers of Jumbo White Shrimp, with Greek Salad, Pita, Tzatziki, and choice of side. The line does not name a cooking fat.",
+          "sourceUrl": "https://www.merakigreekgrill.com/menu"
+        },
+        {
+          "name": "Salmon Fillet",
+          "basis": "official-menu",
+          "note": "Listed on the official menu: Sustainable Norwegian Salmon, with Greek Salad, Pita, Tzatziki, and choice of side. The line does not name a cooking fat.",
+          "sourceUrl": "https://www.merakigreekgrill.com/menu"
+        },
+        {
+          "name": "Meráki Frozen Yogurt",
+          "basis": "official-menu",
+          "note": "Listed on the official menu. Topping options include Baklava & Honey, Olive Oil & Sea Salt, Chocolate Sauce & Flakes, or Biscoff Cookie & Caramel. The line names Olive Oil & Sea Salt. That is one dish, not a claim about the kitchen.",
+          "sourceUrl": "https://www.merakigreekgrill.com/menu"
+        }
+      ],
+      "sourcedNotes": [
+        {
+          "id": "meraki-greek-grill-henderson-menu-not-a-kitchen-fat",
+          "kind": "menu-item",
+          "text": "The official menu publishes spreads, salads, bowls, pita, and grilled kalamaki with dish descriptions. Meráki Frozen Yogurt lists Olive Oil & Sea Salt as a topping. That is a single-dish note. The menu does not publish a full kitchen cooking-fat or fryer-oil list.",
+          "fats": [],
+          "sourceUrl": "https://www.merakigreekgrill.com/menu",
+          "accessed": "2026-12-22"
+        }
+      ],
+      "sources": [
+        {
+          "title": "Meráki Greek Grill locations",
+          "url": "https://www.merakigreekgrill.com/locations",
+          "accessed": "2026-12-22",
+          "note": "Prints 249 N. Stephanie St., Ste. 150, Henderson NV 89074, phone 702-586-8584, and hours Sunday–Thursday 11am–9pm, Friday and Saturday 11am–10pm."
+        },
+        {
+          "title": "Meráki Greek Grill menu",
+          "url": "https://www.merakigreekgrill.com/menu",
+          "accessed": "2026-12-22",
+          "note": "Published menu with dish descriptions for the spreads, salads, bowls, pita, grilled plates, and frozen yogurt copied here."
+        },
+        {
+          "title": "U.S. Census Bureau address point",
+          "url": "https://geocoding.geo.census.gov/geocoder/locations/onelineaddress?address=249%20N%20Stephanie%20St,%20Henderson,%20NV%2089074&benchmark=Public_AR_Current&format=json",
+          "accessed": "2026-12-22",
+          "note": "Public address point for 249 N Stephanie St, Henderson, NV 89074."
+        }
+      ]
+    },
+    {
+      "id": "pieros-italian-cuisine",
+      "name": "Piero's Italian Cuisine",
+      "kind": "restaurant",
+      "city": "Las Vegas",
+      "address": "355 Convention Center Drive, Las Vegas, NV 89109",
+      "lat": 36.1322244,
+      "lng": -115.1563407,
+      "phone": "702-369-2305",
+      "website": "https://pieroscuisine.com/",
+      "hoursNote": "Copied from the official contact page on December 22, 2026: Sun–Thu 5:00 PM – 10:00 PM; Fri–Sat 5:00 PM – 11:00 PM. Hours change.",
+      "coordinateNote": "The pin is the U.S. Census Bureau public address point for 355 Convention Center Drive, Las Vegas, NV 89109. The pin is that address point, not a surveyed door.",
+      "summary": "Long-running Las Vegas Italian and seafood institution (since 1982) across from the Las Vegas Convention Center. Individual menu lines name Olive Oil and Butter on specific dishes, while fried items also appear; the site does not publish a full kitchen cooking-fat or fryer-oil list.",
+      "offerings": [
+        {
+          "name": "Jumbo Shrimp Cocktail",
+          "basis": "official-menu",
+          "note": "Listed on the official menu: Jumbo Shrimp, Piero’s Spicy Cocktail Sauce. The line does not name a cooking fat.",
+          "sourceUrl": "https://pieroscuisine.com/menu/"
+        },
+        {
+          "name": "Carpaccio",
+          "basis": "official-menu",
+          "note": "Listed on the official menu: Thinly Sliced Piemontese Beef, Arugula, Parmesan, Capers. The line does not name a cooking fat.",
+          "sourceUrl": "https://pieroscuisine.com/menu/"
+        },
+        {
+          "name": "Clams Casino",
+          "basis": "official-menu",
+          "note": "Listed on the official menu: Baked Clams, Pancetta, Garlic, Butter, Olive Oil, Breadcrumbs, Lemon. The line names Butter and Olive Oil. That is one dish, not a claim about the kitchen.",
+          "sourceUrl": "https://pieroscuisine.com/menu/"
+        },
+        {
+          "name": "Beet Salad",
+          "basis": "official-menu",
+          "note": "Listed on the official menu: Arugula, Endive, Orange, Pistachio, Ricotta Salata, White Balsamic Vinaigrette. The line does not name a cooking fat.",
+          "sourceUrl": "https://pieroscuisine.com/menu/"
+        },
+        {
+          "name": "Linguine & Clams",
+          "basis": "official-menu",
+          "note": "Listed on the official menu: Linguine, Manila Clams, Garlic, Olive Oil (Red or White). The line names Olive Oil. That is one dish, not a claim about the kitchen.",
+          "sourceUrl": "https://pieroscuisine.com/menu/"
+        },
+        {
+          "name": "Rigatoni Bolognese",
+          "basis": "official-menu",
+          "note": "Listed on the official menu: Rigatoni, Veal & Beef Bolognese, Tomato. The line does not name a cooking fat.",
+          "sourceUrl": "https://pieroscuisine.com/menu/"
+        },
+        {
+          "name": "Osso Buco",
+          "basis": "official-menu",
+          "note": "Listed on the official menu: 24oz Veal Shank, Slow-Braised with Tomato & Porcini Mushrooms, Fettuccine. The line does not name a cooking fat.",
+          "sourceUrl": "https://pieroscuisine.com/menu/"
+        },
+        {
+          "name": "Branzino",
+          "basis": "official-menu",
+          "note": "Listed on the official menu: Caper-Olive Vinaigrette, Lemon. The line does not name a cooking fat.",
+          "sourceUrl": "https://pieroscuisine.com/menu/"
+        },
+        {
+          "name": "Grilled Atlantic Swordfish",
+          "basis": "official-menu",
+          "note": "Listed on the official menu: Olive Oil, Roasted Garlic. The line names Olive Oil. That is one dish, not a claim about the kitchen.",
+          "sourceUrl": "https://pieroscuisine.com/menu/"
+        },
+        {
+          "name": "Glory Bay Salmon Piccata",
+          "basis": "official-menu",
+          "note": "Listed on the official menu: Lemon, Capers, Parsley. The line does not name a cooking fat.",
+          "sourceUrl": "https://pieroscuisine.com/menu/"
+        },
+        {
+          "name": "Prime Filet Mignon",
+          "basis": "official-menu",
+          "note": "Listed on the official menu: 8 oz. Filet. The line does not name a cooking fat.",
+          "sourceUrl": "https://pieroscuisine.com/menu/"
+        },
+        {
+          "name": "Broccolini",
+          "basis": "official-menu",
+          "note": "Listed on the official menu: Olive Oil, Lemon, Garlic. The line names Olive Oil. That is one dish, not a claim about the kitchen.",
+          "sourceUrl": "https://pieroscuisine.com/menu/"
+        }
+      ],
+      "sourcedNotes": [
+        {
+          "id": "pieros-italian-cuisine-menu-not-a-kitchen-fat",
+          "kind": "menu-item",
+          "text": "The official menu publishes Italian and seafood dishes with descriptions. Individual dishes name fats such as Butter and Olive Oil on Clams Casino, Olive Oil on Linguine & Clams, Olive Oil on Grilled Atlantic Swordfish, and Olive Oil on Broccolini. Those are single-dish notes. Fried items such as Fritto Misto and Mozzarella Fritti also appear. The site does not publish a full kitchen cooking-fat or fryer-oil list.",
+          "fats": [],
+          "sourceUrl": "https://pieroscuisine.com/menu/",
+          "accessed": "2026-12-22"
+        }
+      ],
+      "sources": [
+        {
+          "title": "Piero's Italian Cuisine",
+          "url": "https://pieroscuisine.com/",
+          "accessed": "2026-12-22",
+          "note": "Prints 355 Convention Center Drive, Las Vegas, NV 89109, phone 702.369.2305, and says the restaurant has served Las Vegas since 1982."
+        },
+        {
+          "title": "Piero's Italian Cuisine contact",
+          "url": "https://pieroscuisine.com/contact/",
+          "accessed": "2026-12-22",
+          "note": "Prints 355 Convention Center Drive, Las Vegas, NV 89109, phone 702.369.2305, hours 5:00–10:00 PM Sun–Thurs and 5:00–11:00 PM Fri–Sat, and that the restaurant is across the street from the Las Vegas Convention Center."
+        },
+        {
+          "title": "Piero's Italian Cuisine menu",
+          "url": "https://pieroscuisine.com/menu/",
+          "accessed": "2026-12-22",
+          "note": "Published menu with dish descriptions, including lines that name Olive Oil and Butter on specific dishes."
+        },
+        {
+          "title": "U.S. Census Bureau address point",
+          "url": "https://geocoding.geo.census.gov/geocoder/locations/onelineaddress?address=355%20Convention%20Center%20Drive,%20Las%20Vegas,%20NV%2089109&benchmark=Public_AR_Current&format=json",
+          "accessed": "2026-12-22",
+          "note": "Public address point for 355 Convention Center Drive, Las Vegas, NV 89109."
+        }
+      ]
+    },
+    {
+      "id": "nacho-daddy-henderson",
+      "name": "Nacho Daddy, Henderson",
+      "kind": "restaurant",
+      "city": "Henderson",
+      "address": "3561 Saint Rose Parkway, Henderson, NV 89052",
+      "lat": 35.9863007,
+      "lng": -115.1430173,
+      "phone": "725-206-5904",
+      "website": "https://nachodaddy.com/henderson",
+      "hoursNote": "Copied from the official Henderson page on December 22, 2026: Mon–Thu 11:00 AM – 10:00 PM; Fri 11:00 AM – 12:00 AM; Sat 9:00 AM – 12:00 AM; Sun 9:00 AM – 10:00 PM. Hours change.",
+      "coordinateNote": "The pin is the U.S. Census Bureau public address point for 3561 Saint Rose Parkway, Henderson, NV 89052. The pin is that address point, not a surveyed door.",
+      "summary": "Well-known Las Vegas and Henderson modern Mexican and gourmet nachos restaurant with vegetarian, gluten-free, and vegan options and house-made corn chips. Official menu does not publish a kitchen cooking-fat or fryer-oil list.",
+      "offerings": [
+        {
+          "name": "Guac & Chips",
+          "basis": "official-menu",
+          "note": "Listed on the official menu: Made fresh daily, served with house-made chips. The line does not name a cooking fat.",
+          "sourceUrl": "https://nachodaddy.com/menu/"
+        },
+        {
+          "name": "Chips & Salsa",
+          "basis": "official-menu",
+          "note": "Listed on the official menu: Chips & salsa made in-house daily. Choice of mild, medium or hot. The line does not name a cooking fat.",
+          "sourceUrl": "https://nachodaddy.com/menu/"
+        },
+        {
+          "name": "Protein Bowl - Chicken",
+          "basis": "official-menu",
+          "note": "Listed on the official menu: Grilled chicken served over wild rice with black beans, roasted corn, cherry pico, cheese blend, fresh avocado, and coleslaw. Finished with onion thyme dressing and a fresh lime wedge. The line does not name a cooking fat.",
+          "sourceUrl": "https://nachodaddy.com/menu/"
+        },
+        {
+          "name": "Protein Bowl - Filet Mignon",
+          "basis": "official-menu",
+          "note": "Listed on the official menu: Filet Mignon served over wild rice with black beans, roasted corn, cherry pico, cheese blend, fresh avocado, and coleslaw. Finished with onion thyme dressing and a fresh lime wedge. The line does not name a cooking fat.",
+          "sourceUrl": "https://nachodaddy.com/menu/"
+        },
+        {
+          "name": "Filet Mignon Nacho",
+          "basis": "official-menu",
+          "note": "Listed on the official menu: Grilled filet mignon, refried beans, Cheddar & Jack cheese, ranchero sauce, sour cream, pico de gallo, guacamole & cilantro on top of house-made corn chips. The line does not name a cooking fat.",
+          "sourceUrl": "https://nachodaddy.com/menu/"
+        },
+        {
+          "name": "Fiesta Chicken Nacho",
+          "basis": "official-menu",
+          "note": "Listed on the official menu: Tender chicken breast, medium salsa, refried beans, Cheddar & Jack cheese, queso fresco, pico de gallo, guacamole & sour cream on top of our house-made tri-colored corn chips. The line does not name a cooking fat.",
+          "sourceUrl": "https://nachodaddy.com/menu/"
+        },
+        {
+          "name": "Chicken Tinga Nacho",
+          "basis": "official-menu",
+          "note": "Listed on the official menu: Tender chicken breast marinated in smoky chipotle & tomato tinga sauce, yellow queso, melted Cheddar & Jack cheese, refried beans, sour cream, avocado. The line does not name a cooking fat.",
+          "sourceUrl": "https://nachodaddy.com/menu/"
+        },
+        {
+          "name": "Filet Birria Nacho - Mini",
+          "basis": "official-menu",
+          "note": "Listed on the official menu: Shredded birria, crispy white corn chips, melted Monterey Jack & queso, avocado-lime salsita, sour cream, pickled onion, diced white onion, cilantro, and fresh lime. The line does not name a cooking fat.",
+          "sourceUrl": "https://nachodaddy.com/menu/"
+        },
+        {
+          "name": "Chicken Quesadilla",
+          "basis": "official-menu",
+          "note": "Listed on the official menu: Flour tortilla loaded with monterey jack cheese and shredded marinated chicken. Served with pico de gallo, sour cream & house-made guacamole. The line does not name a cooking fat.",
+          "sourceUrl": "https://nachodaddy.com/menu/"
+        },
+        {
+          "name": "Vegan Chick'n Quesadilla",
+          "basis": "official-menu",
+          "note": "Listed on the official menu: Flour tortilla loaded with vegan Cheddar cheese, marinated vegan chick'n, vegan sour cream, pico de gallo & guacamole. The line does not name a cooking fat.",
+          "sourceUrl": "https://nachodaddy.com/menu/"
+        }
+      ],
+      "sourcedNotes": [
+        {
+          "id": "nacho-daddy-henderson-menu-not-a-kitchen-fat",
+          "kind": "menu-item",
+          "text": "The official Henderson page describes gourmet nachos, Mexican fare, vegetarian, gluten-free, and fully vegan options. The published menu lists house-made chips and dish descriptions. The menu does not publish a kitchen cooking-fat or fryer-oil list.",
+          "fats": [],
+          "sourceUrl": "https://nachodaddy.com/menu/",
+          "accessed": "2026-12-22"
+        }
+      ],
+      "sources": [
+        {
+          "title": "Nacho Daddy Henderson",
+          "url": "https://nachodaddy.com/henderson",
+          "accessed": "2026-12-22",
+          "note": "Prints 3561 Saint Rose Parkway, Henderson, NV 89052, phone (725) 206-5904, hours Monday–Thursday 11:00 AM–10:00 PM, Friday 11:00 AM–12:00 AM, Saturday 9:00 AM–12:00 AM, Sunday 9:00 AM–10:00 PM, and vegetarian, gluten-free, and vegan options."
+        },
+        {
+          "title": "Nacho Daddy menu",
+          "url": "https://nachodaddy.com/menu/",
+          "accessed": "2026-12-22",
+          "note": "Published menu with dish descriptions for the chips, protein bowls, nachos, and quesadillas copied here."
+        },
+        {
+          "title": "U.S. Census Bureau address point",
+          "url": "https://geocoding.geo.census.gov/geocoder/locations/onelineaddress?address=3561%20Saint%20Rose%20Parkway,%20Henderson,%20NV%2089052&benchmark=Public_AR_Current&format=json",
+          "accessed": "2026-12-22",
+          "note": "Public address point for 3561 Saint Rose Parkway, Henderson, NV 89052."
         }
       ]
     }

@@ -5,6 +5,60 @@
   "editorial": "Dial down FDA recall items unless they clearly affect people using this app, for example a product sold in Nevada or a nationally relevant clean-living product. Prefer clean-product launches, studies, and clean-living policy news.",
   "reports": [
     {
+      "id": "2026-12-22",
+      "date": "2026-12-22",
+      "timezone": "America/Los_Angeles",
+      "title": "Tuesday, December 22, 2026",
+      "dek": "Avocado-oil tortilla chips hit Texas Costcos, a clean sparkling green-tea drink lands at Whole Foods in New York, a UCSF mouse study links brief high-fat eating to lasting inflammation, New York mandates heavy-metal testing for baby food and infant formula, and Clean Label Project releases a 2,955-product glyphosate lab benchmark.",
+      "items": [
+        {
+          "id": "good-eatn-avocado-oil-chips-costco-texas",
+          "category": "launch",
+          "headline": "Good Eat’n brings its avocado-oil Nacho Cheeze Tortilla Chips to Costco stores across Texas",
+          "summary": "Plant-based snack brand Good Eat’n, founded by Chris Paul, launched its Nacho Cheeze Tortilla Chips in 15 oz bags ($6.99) at Costco locations across Texas. The chips are made with 100% avocado oil—skipping seed oils—and use no artificial flavors or colors. It’s a Texas rollout for now rather than Nevada, but another sign of seed-oil-free snacks expanding into warehouse clubs.",
+          "sourceName": "NOSH",
+          "sourceUrl": "https://www.nosh.com/pr/2026/12/21/good-eatn-expands-texas-retail-presence-with-costco-launch",
+          "sourceDate": "2026-12-21"
+        },
+        {
+          "id": "disco-fizz-whole-foods-ny",
+          "category": "launch",
+          "headline": "Disco Fizz rolls its clean-label sparkling green-tea drink into 31 New York Whole Foods stores",
+          "summary": "Non-alcoholic sparkling beverage brand Disco Fizz announced its first retail partnership with Whole Foods Market, placing cans in 31 New York State stores. Each 8.4 oz can has 20 calories, 4 g of cane sugar, green tea caffeine, and sea salt electrolytes, with nothing artificial. It’s regional to New York for now, showing continued Whole Foods demand for lower-sugar, additive-free social drinks.",
+          "sourceName": "Startup CPG",
+          "sourceUrl": "https://startupcpg.com/startup-cpg-newswire-disco-fizz-launches-at-select-whole-foods-market-stores-across-new-york-state/",
+          "sourceDate": "2026-12-18"
+        },
+        {
+          "id": "ucsf-short-term-high-fat-inflammation-study",
+          "category": "study",
+          "headline": "UCSF study in Nature: four days on a high-fat diet primed mice for weeks of stronger inflammation",
+          "summary": "Researchers at UC San Francisco reported in Nature that feeding normal-weight mice a high-fat diet for just four days markedly worsened skin inflammation from an irritating cream—and left their immune systems primed to overreact weeks later even after returning to a low-fat diet. It is a mouse experiment rather than a human trial, so it doesn’t prove the same timeline in people, but it suggests short stretches of heavy, high-fat eating can shift inflammatory responses independent of body weight.",
+          "sourceName": "ScienceDaily",
+          "sourceUrl": "https://www.sciencedaily.com/releases/2026/12/261215075919.htm",
+          "sourceDate": "2026-12-17"
+        },
+        {
+          "id": "ny-baby-food-infant-formula-heavy-metals-law",
+          "category": "policy",
+          "headline": "New York signs law requiring heavy-metal testing and public disclosure for baby food and infant formula",
+          "summary": "New York Governor Kathy Hochul signed the Baby Food and Infant Formula Safety and Transparency Act (A9026A/S8701A) on December 19, Consumer Reports announced. The law requires regular testing for toxic heavy metals, public disclosure of results, and a ban on baby food exceeding state limits. Following California’s baby food law, it makes New York the first state to extend those testing and transparency rules to infant formula—a shift that typically pushes national brands to tighten sourcing everywhere.",
+          "sourceName": "Consumer Reports",
+          "sourceUrl": "https://advocacy.consumerreports.org/press_release/consumer-reports-commends-gov-hochul-for-signing-baby-food-and-infant-formula-safety-and-transparency-act/",
+          "sourceDate": "2026-12-21"
+        },
+        {
+          "id": "clp-glyphosate-2955-products-pasta-lab-test",
+          "category": "lab",
+          "headline": "Clean Label Project lab benchmark: U.S. pasta was about 7× more likely to test positive for glyphosate than Italian pasta",
+          "summary": "Clean Label Project published results from ISO 17025-accredited lab testing of 2,955 products across 23 categories, detecting glyphosate in 158 products (5.3%), most frequently in pet food (40.8%, 73 of 179) and pasta (21.8%, 43 of 197). In its 2026 pasta comparison, 18 of 38 U.S.-made pastas (47%) tested positive versus 2 of 30 Italian-made pastas (6.7%). The group notes its guide is a screening benchmark rather than a safety rating, and suggests choosing organic or pasta labeled “100% Italian Wheat” to lower odds of residue.",
+          "sourceName": "Clean Label Project",
+          "sourceUrl": "https://cleanlabelproject.org/glyphosate-guide/",
+          "sourceDate": "2026-12-16"
+        }
+      ]
+    },
+    {
       "id": "2026-12-21",
       "date": "2026-12-21",
       "timezone": "America/Los_Angeles",

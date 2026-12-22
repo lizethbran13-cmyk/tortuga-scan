@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 160 160" role="img" aria-labelledby="lunaTitle lunaDesc">
+  <title id="lunaTitle">Luna</title>
+  <desc id="lunaDesc">An original drawing of Luna, a fancy rat, used as the Luna app mark. Not a photo.</desc>
+  <rect width="160" height="160" rx="36" fill="#121826"/>
+  <circle cx="118" cy="38" r="16" fill="#E8EEF8"/>
+  <circle cx="124" cy="34" r="13" fill="#121826"/>
+  <ellipse cx="80" cy="132" rx="42" ry="8" fill="#1C2740"/>
+  <path d="M112 112c22 6 30 22 18 32" fill="none" stroke="#C9B7A4" stroke-width="6" stroke-linecap="round"/>
+  <ellipse cx="46" cy="54" rx="20" ry="24" fill="#F3D2C8" stroke="#8EA0C4" stroke-width="3"/>
+  <ellipse cx="114" cy="54" rx="20" ry="24" fill="#F3D2C8" stroke="#8EA0C4" stroke-width="3"/>
+  <ellipse cx="46" cy="56" rx="10" ry="13" fill="#E7A8A0"/>
+  <ellipse cx="114" cy="56" rx="10" ry="13" fill="#E7A8A0"/>
+  <ellipse cx="80" cy="88" rx="44" ry="40" fill="#D9E2F2" stroke="#8EA0C4" stroke-width="3"/>
+  <ellipse cx="80" cy="100" rx="24" ry="17" fill="#F4E4DC"/>
+  <circle cx="64" cy="82" r="7.2" fill="#1A2233"/>
+  <circle cx="96" cy="82" r="7.2" fill="#1A2233"/>
+  <circle cx="66.2" cy="79.6" r="2.2" fill="#F7FBFF"/>
+  <circle cx="98.2" cy="79.6" r="2.2" fill="#F7FBFF"/>
+  <ellipse cx="80" cy="98" rx="5.2" ry="3.6" fill="#D4847A"/>
+  <path d="M74 106c4 4 8 4 12 0" fill="none" stroke="#5C6B86" stroke-width="2.4" stroke-linecap="round"/>
+  <path d="M44 94H26M46 102H24M116 94h18M114 102h20" stroke="#9AABC8" stroke-width="2" stroke-linecap="round"/>
+  <circle cx="58" cy="110" r="3.2" fill="#E7A8A0"/>
+  <circle cx="102" cy="110" r="3.2" fill="#E7A8A0"/>
+</svg>

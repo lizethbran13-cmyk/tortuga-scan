@@ -1,0 +1,16 @@
+{
+  "name": "Luna",
+  "short_name": "Luna",
+  "description": "Luna is a dark-mode scanner in the Tortuga Scan network. Scores use Tortuga’s own rules. Not affiliated with FlavCity, Bobby Approved, Olive, or Seed Oil Scout.",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#0E1420",
+  "theme_color": "#0E1420",
+  "icons": [
+    { "src": "icons/icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any" },
+    { "src": "icons/icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any" },
+    { "src": "icons/luna-mark.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any" }
+  ]
+}

@@ -18,6 +18,7 @@ self.addEventListener('activate', function (e) {
 self.addEventListener('fetch', function (e) {
   var url = new URL(e.request.url);
   if (e.request.method !== 'GET' || url.origin !== self.location.origin) return; // OFF API + images: network only
+  if (url.pathname.indexOf('/luna/') !== -1 || /\/luna$/.test(url.pathname)) return; // Luna has its own service worker
   // Network first so updates show up; fall back to cache when offline.
   e.respondWith(fetch(e.request).then(function (res) {
     var copy = res.clone();

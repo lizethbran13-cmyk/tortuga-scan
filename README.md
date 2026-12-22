@@ -19,7 +19,7 @@ The published standard we follow for the idea of the rules is the [10 Commandmen
 
 ```
 index.html             App shell, tabs, forms
-styles.css             Cream and olive, mobile-first
+styles.css             Cream and olive, mobile-first, with a dark look
 app.js                 Camera, routing, meter, Torty, store, book, map
 rules.js               Package rules engine (browser + Node)
 places.js              Place scores, 0–10 (browser + Node)
@@ -32,7 +32,7 @@ swaps.js               Cleaner catalog swaps of the same kind
 mapkit.js              Near me, healthy and open filters, spot notes, order helper
 blog.js                Weekly Pi-rat and Torty blog helpers
 scout.js               Report and catalog-upload payloads (no upload)
-sw.js                  Service worker (cache name tortuga-shell-v17)
+sw.js                  Service worker (cache name tortuga-shell-v18)
 404.html               GitHub Pages fallback so /product/… reloads
 manifest.webmanifest   Add to Home Screen
 data/catalog.json      Food catalog
@@ -57,6 +57,7 @@ tests/phase2.test.js   Daily tip and the grocery list
 tests/phase3.test.js   Progress, pantry check, and swaps
 tests/phase4.test.js   Near me, healthy and open filters, spot notes, order helper
 tests/phase5.test.js   Weekly blog schema, sources, and chat hook
+tests/nav.test.js      Streamlined navigation and dark mode
 ```
 
 ## Run / deploy
@@ -66,7 +67,7 @@ No build step.
 - **Local:** `python3 -m http.server 8000` in this folder, then open <http://localhost:8000>. The camera works on `localhost`. A phone needs HTTPS.
 - **GitHub Pages:** Settings → Pages → Deploy from a branch → `main` / `(root)`. Open the `https://` link in Safari.
 - **Add to Home Screen (iPhone):** Share → Add to Home Screen.
-- **Tests:** `node tests/rules.test.js`, `node tests/data.test.js`, `node tests/places.test.js`, `node tests/features.test.js`, `node tests/chat.test.js`, `node tests/phase2.test.js`, `node tests/phase3.test.js`, `node tests/phase4.test.js`, and `node tests/phase5.test.js` (Node 18+, `node:assert` only).
+- **Tests:** `node tests/rules.test.js`, `node tests/data.test.js`, `node tests/places.test.js`, `node tests/features.test.js`, `node tests/chat.test.js`, `node tests/phase2.test.js`, `node tests/phase3.test.js`, `node tests/phase4.test.js`, `node tests/phase5.test.js`, and `node tests/nav.test.js` (Node 18+, `node:assert` only).
 
 ### Links
 
@@ -80,7 +81,9 @@ No build step.
 | A brand | `/brand/cheerios` |
 | Food map | `?tab=map` |
 | A place | `/place/ethel-m-henderson-flagship` |
-| News, blog, lab tests | `?tab=news`, `?tab=blog`, `?tab=labs` (all open More) |
+| Shop (list and pantry) | `?tab=shop` |
+| News, blog, lab tests | `?tab=news`, `?tab=blog`, `?tab=labs` (each opens its own screen; More still lists them) |
+| Add, grade, settings | `?tab=add`, `?tab=grade`, `?tab=settings` (`?tab=about` still opens About) |
 
 On GitHub Pages, a reload of `/product/…`, `/brand/…`, `/ingredient/…`, `/place/…`, or `/store` is served by `404.html`, which sends the browser back to the app and restores the page. Query links work everywhere, including a local static server.
 
@@ -195,7 +198,9 @@ plus `&q=` and the product name. That is a Grok Bot app link. This site cannot c
 
 The home screen shows one Torty tip for the Los Angeles day. The tip is a news headline or a line built from the scoring rules already in the app, with a link to that source. The same date always picks the same tip.
 
-The grocery list lives on the Scan screen, because the bottom bar already has six tabs. Scan a product or tap Add to list in Torty’s answer, or type an item. The list stays on this phone (`tortuga.list.v1`). A typed item has no score. Copy or share turns the list into text.
+The grocery list and pantry check live on the **Shop** tab. Scan a product or tap Add to list in Torty’s answer, or type an item. The list stays on this phone (`tortuga.list.v1`). A typed item has no score. Copy or share turns the list into text.
+
+**More** is a short menu. Ingredient book, lab tests, news, the blog, adding a product, grading a label, and settings each open on their own screen. Appearance (Light, Dark, or Match phone) is saved on this phone as `tortuga.theme.v1`.
 
 Product reports stay on the phone (`tortuga.productReports.v1`), separate from place reports. Torty’s chat is on-device (`torty.js`). She matches a question to the catalog, Ingredient Book, news, food map, and lab tests already on the phone. She does not call a model. She can still walk through a report and pack it for Scout. She cannot deliver it. See `scout.js` and `data/scout-payload.example.json`.
 

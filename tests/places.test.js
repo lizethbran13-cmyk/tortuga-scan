@@ -309,7 +309,7 @@ test('shell points at the map, place routes, and the shell cache', () => {
   const sw = fs.readFileSync(path.join(root, 'sw.js'), 'utf8');
   const missing = fs.readFileSync(path.join(root, '404.html'), 'utf8');
   const rules = fs.readFileSync(path.join(root, 'rules.js'), 'utf8');
-  assert.match(sw, /tortuga-shell-v17/);
+  assert.match(sw, /tortuga-shell-v18/);
   assert.match(html, /id="addPlaceForm"[^>]*novalidate/);
   assert.match(html, /id="addPlaceStatus"[^>]*aria-live="assertive"/);
   assert.doesNotMatch(html, /id="addPlaceWeb"[^>]*type="url"/);

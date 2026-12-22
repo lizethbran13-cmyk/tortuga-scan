@@ -77,7 +77,7 @@ test('Torty answers who Pi-rat is and what is on the blog', () => {
 });
 
 console.log('Shell');
-test('the blog is reachable without a seventh tab, and the cache is v17', () => {
+test('the blog is reachable without a seventh tab, and the cache is v18', () => {
   const html = fs.readFileSync(path.join(root, 'index.html'), 'utf8');
   const sw = fs.readFileSync(path.join(root, 'sw.js'), 'utf8');
   const app = fs.readFileSync(path.join(root, 'app.js'), 'utf8');
@@ -87,7 +87,7 @@ test('the blog is reachable without a seventh tab, and the cache is v17', () => 
   assert.match(html, /data-tab="blog"/);
   assert.match(html, /blog\.js/);
   assert.match(html, /real photo can replace it later/);
-  assert.match(sw, /tortuga-shell-v17/);
+  assert.match(sw, /tortuga-shell-v18/);
   assert.match(sw, /data\/blog\.json/);
   assert.match(sw, /icons\/pirat\.svg/);
   assert.match(sw, /blog\.js/);

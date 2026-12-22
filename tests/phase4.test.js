@@ -149,7 +149,7 @@ test('a place with no menu items says so and keeps its official link', () => {
 });
 
 console.log('Shell');
-test('the map has the new controls, spots stay on the phone, and the cache is v17', () => {
+test('the map has the new controls, spots stay on the phone, and the cache is v18', () => {
   const html = fs.readFileSync(path.join(root, 'index.html'), 'utf8');
   const sw = fs.readFileSync(path.join(root, 'sw.js'), 'utf8');
   const app = fs.readFileSync(path.join(root, 'app.js'), 'utf8');
@@ -159,7 +159,7 @@ test('the map has the new controls, spots stay on the phone, and the cache is v1
   assert.match(html, /id="spotForm"/);
   assert.match(html, /mapkit\.js/);
   assert.match(html, /Healthy only keeps places with evidence/);
-  assert.match(sw, /tortuga-shell-v17/);
+  assert.match(sw, /tortuga-shell-v18/);
   assert.match(sw, /mapkit\.js/);
   assert.match(app, /tortuga\.spots\.v1/);
   assert.match(app, /What to order/);

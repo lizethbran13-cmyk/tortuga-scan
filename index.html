@@ -6,7 +6,7 @@
   <title>Tortuga Scan</title>
   <meta name="description" content="Tortuga Scan grades packaged food and household products on an Olive-style meter. Inspired by published Bobby Approved standards. Not affiliated with FlavCity, Bobby Approved, Olive, or Seed Oil Scout.">
   <meta name="theme-color" content="#3B5323">
-  <meta name="color-scheme" content="light">
+  <meta name="color-scheme" content="light dark">
   <meta name="apple-mobile-web-app-capable" content="yes">
   <meta name="mobile-web-app-capable" content="yes">
   <meta name="apple-mobile-web-app-status-bar-style" content="default">
@@ -26,6 +26,15 @@
       el.href = base;
       document.head.appendChild(el);
       document.documentElement.dataset.base = base;
+    })();
+    (function () {
+      var pref = 'system';
+      try { pref = localStorage.getItem('tortuga.theme.v1') || 'system'; } catch (e) {}
+      if (pref !== 'light' && pref !== 'dark' && pref !== 'system') pref = 'system';
+      var dark = pref === 'dark' || (pref === 'system' && window.matchMedia && window.matchMedia('(prefers-color-scheme: dark)').matches);
+      document.documentElement.dataset.appearance = pref;
+      document.documentElement.dataset.theme = dark ? 'dark' : 'light';
+      document.documentElement.style.colorScheme = dark ? 'dark' : 'light';
     })();
   </script>
   <link rel="manifest" href="manifest.webmanifest">
@@ -57,9 +66,27 @@
 
   <main id="main" tabindex="-1">
     <section id="view-home" class="view" aria-labelledby="homeTitle">
-      <article class="card torty-progress" id="progressCard">
+      <div class="card intro scan-hero">
+        <h2 id="homeTitle">Scan a package</h2>
+        <p>Point the camera at the barcode. Torty reads the list and moves the arrow to <strong>Avoid</strong>, <strong>Limit</strong>, or <strong>Eat as you like</strong>.</p>
+        <button type="button" class="btn btn-scan" id="scanBtn">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 7V4.5A1.5 1.5 0 0 1 4.5 3H7M17 3h2.5A1.5 1.5 0 0 1 21 4.5V7M21 17v2.5a1.5 1.5 0 0 1-1.5 1.5H17M7 21H4.5A1.5 1.5 0 0 1 3 19.5V17M7 8v8M10 8v8M13 8v8M16.5 8v8" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
+          <span id="scanBtnLabel">Scan barcode</span>
+        </button>
+      </div>
+
+      <form id="manualForm" class="card" autocomplete="off" novalidate>
+        <label for="manualCode" class="label">Type the barcode instead</label>
+        <div class="row">
+          <input id="manualCode" name="code" type="text" inputmode="numeric" pattern="[0-9 ]*" maxlength="16" placeholder="12 or 13 digits" aria-describedby="manualHelp">
+          <button type="submit" class="btn btn-secondary">Look up</button>
+        </div>
+        <p id="manualHelp" class="help">The numbers under the bars. UPC and EAN both work.</p>
+      </form>
+
+      <article class="card torty-progress compact-progress" id="progressCard">
         <div class="torty-grow" id="progressGrow">
-          <img id="progressTorty" src="icons/torty-portrait.png" alt="" width="88" height="88">
+          <img id="progressTorty" src="icons/torty-portrait.png" alt="" width="72" height="72">
           <div>
             <h2 class="small-title" id="progressStage">Hatchling</h2>
             <p id="progressLine" class="help"></p>
@@ -78,24 +105,36 @@
         <p id="blogCalloutText"></p>
         <button type="button" class="btn btn-outline" data-tab="blog">Read this week’s issue</button>
       </article>
-      <div class="card intro">
-        <h2 id="homeTitle">Scan a package</h2>
-        <p>Point the camera at the barcode. Torty reads the ingredient list and moves the arrow to <strong>Avoid</strong>, <strong>Limit</strong>, or <strong>Eat as you like</strong>. A score under 45 is a Fail.</p>
-        <button type="button" class="btn btn-scan" id="scanBtn">
-          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 7V4.5A1.5 1.5 0 0 1 4.5 3H7M17 3h2.5A1.5 1.5 0 0 1 21 4.5V7M21 17v2.5a1.5 1.5 0 0 1-1.5 1.5H17M7 21H4.5A1.5 1.5 0 0 1 3 19.5V17M7 8v8M10 8v8M13 8v8M16.5 8v8" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
-          <span id="scanBtnLabel">Scan barcode</span>
-        </button>
+
+      <nav class="quick-links card" aria-label="Handy shortcuts">
+        <h2 class="small-title">Find it fast</h2>
+        <div class="shortcut-grid">
+          <button type="button" class="shortcut" data-tab="shop">Grocery list</button>
+          <button type="button" class="shortcut" data-tab="shop">Pantry check</button>
+          <button type="button" class="shortcut" data-tab="store">Approved store</button>
+          <button type="button" class="shortcut" data-tab="book">Ingredient book</button>
+          <button type="button" class="shortcut" data-tab="news">News</button>
+          <button type="button" class="shortcut" data-tab="more">More features</button>
+        </div>
+      </nav>
+
+      <div id="mineCard" class="card" hidden>
+        <h2 class="small-title">My products</h2>
+        <p class="help">Saved on this phone only. A scan opens the shared catalog first.</p>
+        <ul id="mineList" class="recent"></ul>
       </div>
 
-      <form id="manualForm" class="card" autocomplete="off" novalidate>
-        <label for="manualCode" class="label">Type the barcode instead</label>
-        <div class="row">
-          <input id="manualCode" name="code" type="text" inputmode="numeric" pattern="[0-9 ]*" maxlength="16" placeholder="12 or 13 digits" aria-describedby="manualHelp">
-          <button type="submit" class="btn btn-secondary">Look up</button>
-        </div>
-        <p id="manualHelp" class="help">The numbers under the bars. UPC and EAN both work.</p>
-      </form>
+      <div id="recent" class="card" hidden>
+        <h2 class="small-title">Recent</h2>
+        <ul id="recentList" class="recent"></ul>
+      </div>
+    </section>
 
+    <section id="view-shop" class="view" hidden aria-labelledby="shopTitle">
+      <div class="card intro slim">
+        <h2 id="shopTitle">Shop</h2>
+        <p>Your grocery list and pantry stay on this phone. Scan a package, or type an item.</p>
+      </div>
       <section class="card" id="groceryList">
         <h2 class="small-title">Grocery list</h2>
         <p class="help">Saved on this phone. A score is Tortuga’s, from the catalog or the scan. A typed item has no score until you scan it.</p>
@@ -127,28 +166,6 @@
           <button type="button" class="btn btn-outline" data-act="clear-pantry">Clear pantry</button>
         </div>
       </section>
-
-      <div id="catalogWelcome" class="card" hidden>
-        <h2 class="small-title">In the catalog</h2>
-        <p id="catalogWelcomeText" class="help"></p>
-        <ul id="catalogWelcomeList" class="recent"></ul>
-        <div class="link-row">
-          <button type="button" class="btn btn-outline" data-tab="map">Food map</button>
-          <button type="button" class="btn btn-outline" data-tab="catalog">Catalog</button>
-          <button type="button" class="btn btn-outline" data-tab="store">Approved store</button>
-        </div>
-      </div>
-
-      <div id="mineCard" class="card" hidden>
-        <h2 class="small-title">My products</h2>
-        <p class="help">Saved on this phone only. A scan opens the shared catalog first.</p>
-        <ul id="mineList" class="recent"></ul>
-      </div>
-
-      <div id="recent" class="card" hidden>
-        <h2 class="small-title">Recent</h2>
-        <ul id="recentList" class="recent"></ul>
-      </div>
     </section>
 
     <section id="view-scan" class="view" hidden aria-labelledby="scanTitle">
@@ -167,7 +184,7 @@
     <section id="view-map" class="view" hidden aria-labelledby="mapTitle">
       <div class="card intro slim">
         <h2 id="mapTitle">Food map</h2>
-        <p>Las Vegas and Henderson. A place score is 0 to 10, separate from the 0 to 100 package meter. Most pins start as “Unrated — need reports.”</p>
+        <p>Las Vegas and Henderson. Place scores are 0 to 10, separate from the package meter.</p>
       </div>
       <form id="mapForm" class="card filters" autocomplete="off" role="search">
         <label class="label" for="mapQ">Search</label>
@@ -181,28 +198,31 @@
           <button type="button" class="chip" data-map-kind="chocolatier">Chocolatiers</button>
           <button type="button" class="chip" data-map-kind="shop">Shops</button>
         </div>
-        <p class="label" id="mapCityLabel">City</p>
-        <div class="filter-row" role="group" aria-labelledby="mapCityLabel">
-          <button type="button" class="chip on" data-map-city="">Both</button>
-          <button type="button" class="chip" data-map-city="Henderson">Henderson</button>
-          <button type="button" class="chip" data-map-city="Las Vegas">Las Vegas</button>
-        </div>
-        <p class="label" id="mapScoreLabel">Score</p>
-        <div class="filter-row" role="group" aria-labelledby="mapScoreLabel">
-          <button type="button" class="chip on" data-map-score="">Any</button>
-          <button type="button" class="chip" data-map-score="needs">Needs reports</button>
-          <button type="button" class="chip" data-map-score="scored">Has a score</button>
-          <button type="button" class="chip" data-map-score="approved">Tortuga approved</button>
-        </div>
         <p class="label" id="mapSmartLabel">Find</p>
         <div class="filter-row" role="group" aria-labelledby="mapSmartLabel">
           <button type="button" class="chip" id="mapNear" data-map-near>Near me</button>
           <button type="button" class="chip" data-map-healthy>Healthy only</button>
           <button type="button" class="chip" data-map-open>Open now</button>
         </div>
-        <p id="mapNearNote" class="help" role="status">Near me uses this phone’s location. Distances stay hidden until location is allowed.</p>
-        <p id="mapHealthyNote" class="help">Healthy only keeps places with evidence already on the map: Tortuga approved, including an owner pick that still has that mark, or a place score of 6.0 or higher. Unrated places stay out.</p>
-        <p id="mapOpenNote" class="help" role="status">Open now uses Pacific time. A place stays out when its saved hours cannot be read as a full week.</p>
+        <details class="disclosure nested" id="mapMoreFilters">
+          <summary>City, score, and notes</summary>
+          <p class="label" id="mapCityLabel">City</p>
+          <div class="filter-row" role="group" aria-labelledby="mapCityLabel">
+            <button type="button" class="chip on" data-map-city="">Both</button>
+            <button type="button" class="chip" data-map-city="Henderson">Henderson</button>
+            <button type="button" class="chip" data-map-city="Las Vegas">Las Vegas</button>
+          </div>
+          <p class="label" id="mapScoreLabel">Score</p>
+          <div class="filter-row" role="group" aria-labelledby="mapScoreLabel">
+            <button type="button" class="chip on" data-map-score="">Any</button>
+            <button type="button" class="chip" data-map-score="needs">Needs reports</button>
+            <button type="button" class="chip" data-map-score="scored">Has a score</button>
+            <button type="button" class="chip" data-map-score="approved">Tortuga approved</button>
+          </div>
+          <p id="mapNearNote" class="help" role="status">Near me uses this phone’s location. Distances stay hidden until location is allowed.</p>
+          <p id="mapHealthyNote" class="help">Healthy only keeps places with evidence already on the map: Tortuga approved, including an owner pick that still has that mark, or a place score of 6.0 or higher. Unrated places stay out.</p>
+          <p id="mapOpenNote" class="help" role="status">Open now uses Pacific time. A place stays out when its saved hours cannot be read as a full week.</p>
+        </details>
       </form>
       <div class="map-shell">
         <div id="foodMap" role="application" aria-label="Map of Las Vegas and Henderson places"></div>
@@ -223,25 +243,27 @@
         <button type="button" class="btn btn-secondary" data-act="add-place">Add a place</button>
         <button type="button" class="btn btn-outline" data-act="export-places">Copy my places and reports</button>
       </div>
-      <form id="spotForm" class="card paste" autocomplete="off">
-        <h2 class="small-title">Suggest a spot</h2>
-        <p class="help">This stays on this phone. It is a note for Scout, not a new pin and not a score.</p>
-        <label class="label" for="spotName">Name</label>
-        <input id="spotName" type="text" required placeholder="The cafe’s name">
-        <label class="label" for="spotWhere">Neighborhood or address</label>
-        <input id="spotWhere" type="text" required placeholder="Henderson, or the street">
-        <label class="label" for="spotWeb">Website, if you have one</label>
-        <input id="spotWeb" type="text" inputmode="url" placeholder="https://">
-        <label class="label" for="spotNote">Note</label>
-        <input id="spotNote" type="text" placeholder="What you noticed">
-        <div class="link-row">
-          <button type="submit" class="btn btn-secondary">Save on this phone</button>
-          <button type="button" class="btn btn-outline" data-act="copy-spots">Copy for Scout</button>
-          <button type="button" class="btn btn-outline" data-act="share-spots">Share for Scout</button>
-        </div>
-        <p id="spotStatus" class="help" role="status"></p>
-        <div id="spotList"></div>
-      </form>
+      <details class="card disclosure" id="spotCard">
+        <summary>Suggest a spot</summary>
+        <form id="spotForm" class="paste" autocomplete="off">
+          <p class="help">This stays on this phone. It is a note for Scout, not a new pin and not a score.</p>
+          <label class="label" for="spotName">Name</label>
+          <input id="spotName" type="text" required placeholder="The cafe’s name">
+          <label class="label" for="spotWhere">Neighborhood or address</label>
+          <input id="spotWhere" type="text" required placeholder="Henderson, or the street">
+          <label class="label" for="spotWeb">Website, if you have one</label>
+          <input id="spotWeb" type="text" inputmode="url" placeholder="https://">
+          <label class="label" for="spotNote">Note</label>
+          <input id="spotNote" type="text" placeholder="What you noticed">
+          <div class="link-row">
+            <button type="submit" class="btn btn-secondary">Save on this phone</button>
+            <button type="button" class="btn btn-outline" data-act="copy-spots">Copy for Scout</button>
+            <button type="button" class="btn btn-outline" data-act="share-spots">Share for Scout</button>
+          </div>
+          <p id="spotStatus" class="help" role="status"></p>
+          <div id="spotList"></div>
+        </form>
+      </details>
       <p id="mapMeta" class="help" role="status"></p>
       <div id="mapList" class="catalog-list"></div>
       <details class="card disclosure" id="placeImport">
@@ -362,9 +384,13 @@
     <section id="view-place-item" class="view" hidden aria-labelledby="placeItemTitle"></section>
 
     <section id="view-catalog" class="view" hidden aria-labelledby="catalogTitle">
-      <div class="card intro">
+      <div class="card intro slim">
         <h2 id="catalogTitle">Catalog</h2>
-        <p>Food and household products in Tortuga’s list. Tap one for its page. Household lives here behind the filter.</p>
+        <p>Food and household products in Tortuga’s list. Tap one for its page.</p>
+        <div class="seg" role="tablist" aria-label="Catalog or store">
+          <button type="button" class="chip on" data-tab="catalog">All products</button>
+          <button type="button" class="chip" data-tab="store">Approved store</button>
+        </div>
       </div>
       <form id="catalogForm" class="card filters" autocomplete="off" role="search">
         <label class="label" for="catalogQ">Search</label>
@@ -388,12 +414,21 @@
       <div id="catalogMine"></div>
       <p id="catalogMeta" class="help" role="status"></p>
       <div id="catalogList" class="catalog-list"></div>
+      <div id="catalogWelcome" class="card" hidden>
+        <h2 class="small-title">In the catalog</h2>
+        <p id="catalogWelcomeText" class="help"></p>
+        <ul id="catalogWelcomeList" class="recent"></ul>
+      </div>
     </section>
 
     <section id="view-store" class="view" hidden aria-labelledby="storeTitle">
-      <div class="card intro">
+      <div class="card intro slim">
         <h2 id="storeTitle">Approved store</h2>
-        <p>A short shelf of products we looked up one by one and marked as Tortuga verified picks. This is our shelf, not an official FlavCity, Bobby Approved, Olive, or Seed Oil Scout list. The site cannot check out. Buy with Grok Bot opens the Grok Bot app, or go to a brand site when we have a real one.</p>
+        <p>A short shelf of Tortuga verified picks. This is our shelf, not an official FlavCity, Bobby Approved, Olive, or Seed Oil Scout list.</p>
+        <div class="seg" role="tablist" aria-label="Catalog or store">
+          <button type="button" class="chip" data-tab="catalog">All products</button>
+          <button type="button" class="chip on" data-tab="store">Approved store</button>
+        </div>
       </div>
       <form id="storeForm" class="card filters" autocomplete="off" role="search">
         <label class="label" for="storeQ">Search</label>
@@ -409,9 +444,10 @@
     </section>
 
     <section id="view-book" class="view" hidden aria-labelledby="bookTitle">
-      <div class="card intro">
+      <div class="card intro slim">
+        <p class="back-row"><button type="button" class="btn btn-outline" data-tab="more">Back to More</button></p>
         <h2 id="bookTitle">Ingredient book</h2>
-        <p>Green, yellow, and red are Tortuga’s read of the wording. Organic, non-GMO, and pasture-raised can change a color. These are short notes, not a lab test.</p>
+        <p>Green, yellow, and red are Tortuga’s read of the wording. Organic, non-GMO, and pasture-raised can change a color.</p>
       </div>
       <form id="bookForm" class="card filters" autocomplete="off" role="search">
         <label class="label" for="bookQ">Search ingredients</label>
@@ -436,7 +472,7 @@
           <img src="icons/torty-portrait.png" alt="" width="64" height="64">
           <div>
             <h2 id="tortyTitle">Torty</h2>
-            <p class="help">She reads the catalog, Ingredient Book, news, map, and lab tests on this phone. There’s no one else in the chat.</p>
+            <p class="help">Ask about a cereal, an ingredient, today’s news, or a place. There’s no one else in the chat.</p>
           </div>
         </div>
         <div id="tortyLog" class="chat-log" role="log" aria-live="polite"></div>
@@ -451,32 +487,73 @@
     </section>
 
     <section id="view-more" class="view" hidden aria-labelledby="moreTitle">
-      <div class="card intro">
+      <div class="card intro slim">
         <h2 id="moreTitle">More</h2>
-        <p>News, public lab tests, and a way to grade a package that isn’t in the catalog yet.</p>
+        <p>Pick a feature. Each one opens on its own screen, so this page stays short.</p>
       </div>
-      <nav class="more-jump" aria-label="On this page">
-        <a href="#book" data-tab="book">Ingredient book</a>
-        <a href="#addAnchor">Add a product</a>
-        <a href="#blogAnchor" data-tab="blog">Blog</a>
-        <a href="#newsAnchor">News</a>
-        <a href="#labsAnchor">Lab tests</a>
-        <a href="#aboutAnchor">About</a>
+
+      <nav class="more-menu" aria-label="More features">
+        <div class="card more-group">
+          <h3 class="group-title">Look up</h3>
+          <button type="button" class="more-row" data-tab="book"><span>Ingredient book</span><span class="more-go">Open</span></button>
+          <button type="button" class="more-row" data-tab="labs"><span>Lab tests</span><span class="more-go">Open</span></button>
+          <button type="button" class="more-row" data-tab="catalog"><span>Catalog</span><span class="more-go">Open</span></button>
+          <button type="button" class="more-row" data-tab="store"><span>Approved store</span><span class="more-go">Open</span></button>
+        </div>
+        <div class="card more-group">
+          <h3 class="group-title">Shop and kitchen</h3>
+          <button type="button" class="more-row" data-tab="shop"><span>Grocery list and pantry</span><span class="more-go">Open</span></button>
+          <button type="button" class="more-row" data-tab="map"><span>Food map</span><span class="more-go">Open</span></button>
+        </div>
+        <div class="card more-group">
+          <h3 class="group-title">Read</h3>
+          <button type="button" class="more-row" data-tab="news"><span>News</span><span class="more-go">Open</span></button>
+          <button type="button" class="more-row" data-tab="blog"><span>Pi-rat and Torty’s blog</span><span class="more-go">Open</span></button>
+        </div>
+        <div class="card more-group">
+          <h3 class="group-title">Add or grade</h3>
+          <button type="button" class="more-row" data-tab="add"><span>Add a product</span><span class="more-go">Open</span></button>
+          <button type="button" class="more-row" data-tab="grade"><span>Grade a label by hand</span><span class="more-go">Open</span></button>
+        </div>
+        <div class="card more-group">
+          <h3 class="group-title">This phone</h3>
+          <button type="button" class="more-row" data-tab="settings"><span>Name, look, and about</span><span class="more-go">Open</span></button>
+        </div>
       </nav>
+    </section>
 
-      <div class="card" id="profileCard">
-        <h2 class="small-title">Name on this phone</h2>
-        <p class="help">Reports and catalog uploads use this name. The profile lives on this device for now. There is no login.</p>
-        <form id="profileForm" class="paste" autocomplete="off">
-          <label for="profileName" class="label">Display name</label>
-          <input id="profileName" name="name" type="text" maxlength="40" placeholder="What should Scout call you?">
-          <p id="profileId" class="help"></p>
-          <button type="submit" class="btn btn-outline">Save name</button>
-        </form>
+    <section id="view-news" class="view" hidden aria-labelledby="newsTitle">
+      <div class="card intro slim" id="newsAnchor">
+        <p class="back-row"><button type="button" class="btn btn-outline" data-tab="more">Back to More</button></p>
+        <h2 id="newsTitle">News</h2>
+        <p>Short notes with sources. We don’t invent recalls, studies, or product launches.</p>
       </div>
+      <div id="newsList" class="stack"></div>
+    </section>
 
+    <section id="view-labs" class="view" hidden aria-labelledby="labsTitle">
+      <div class="card intro slim" id="labsAnchor">
+        <p class="back-row"><button type="button" class="btn btn-outline" data-tab="more">Back to More</button></p>
+        <h2 id="labsTitle">Lab tests</h2>
+        <p>Public tests from agencies, journals, and universities. We didn’t run them.</p>
+      </div>
+      <div id="labList" class="stack"></div>
+    </section>
+
+    <section id="view-blog" class="view" hidden aria-labelledby="blogTitle">
+      <div class="card intro slim" id="blogAnchor">
+        <p class="back-row"><button type="button" class="btn btn-outline" data-tab="more">Back to More</button></p>
+        <h2 id="blogTitle">Pi-rat and Torty’s blog</h2>
+        <p>A weekly issue from Pi-rat and Torty. Every factual line points at a news source already saved on this phone, or at a place already on the food map. Pi-rat’s picture is a drawing for now. A real photo can replace it later.</p>
+      </div>
+      <div id="blogIssue" class="stack"></div>
+      <div id="blogPast" class="stack"></div>
+    </section>
+
+    <section id="view-add" class="view" hidden aria-labelledby="addTitle">
       <div class="card" id="addAnchor">
-        <h2 class="small-title">Add a product</h2>
+        <p class="back-row"><button type="button" class="btn btn-outline" data-tab="more">Back to More</button></p>
+        <h2 id="addTitle" class="small-title">Add a product</h2>
         <p class="help" id="addProductHelp">Save a food or household product on this phone and grade it immediately. Upload to catalog packages the same item so you can send it to Scout. It stays unverified until someone reviews the shared catalog. A scan still opens the shared catalog first.</p>
         <form id="addProductForm" class="paste" autocomplete="off">
           <div class="kind-row" role="radiogroup" aria-label="Food or household">
@@ -516,9 +593,12 @@
           <p class="help">Upload does not publish the item. It builds a file and, if you want, a GitHub issue you can send. The photo stays on this phone.</p>
         </form>
       </div>
+    </section>
 
-      <details class="card disclosure" id="pasteHome">
-        <summary>Grade a label by hand</summary>
+    <section id="view-grade" class="view" hidden aria-labelledby="gradeTitle">
+      <div class="card" id="pasteHome">
+        <p class="back-row"><button type="button" class="btn btn-outline" data-tab="more">Back to More</button></p>
+        <h2 id="gradeTitle" class="small-title">Grade a label by hand</h2>
         <form id="pasteHomeForm" class="paste" autocomplete="off">
           <label for="pasteHomeName" class="label">Product name</label>
           <input id="pasteHomeName" name="name" type="text" autocomplete="off" placeholder="Rolled oats">
@@ -536,31 +616,35 @@
           <label class="save-line" for="pasteHomeSave"><input type="checkbox" id="pasteHomeSave"> Save this food on this phone</label>
           <button type="submit" class="btn btn-secondary">Grade these ingredients</button>
         </form>
-      </details>
+      </div>
+    </section>
 
-      <div id="blogAnchor">
-        <div class="card intro slim">
-          <h2>Pi-rat and Torty’s blog</h2>
-          <p>A weekly issue from Pi-rat and Torty. Every factual line points at a news source already saved on this phone, or at a place already on the food map. Pi-rat’s picture is a drawing for now. A real photo can replace it later.</p>
-        </div>
-        <div id="blogIssue" class="stack"></div>
-        <div id="blogPast" class="stack"></div>
+    <section id="view-settings" class="view" hidden aria-labelledby="settingsTitle">
+      <div class="card intro slim">
+        <p class="back-row"><button type="button" class="btn btn-outline" data-tab="more">Back to More</button></p>
+        <h2 id="settingsTitle">This phone</h2>
+        <p>Name, look, and how Tortuga grades. Everything here stays on this device.</p>
       </div>
 
-      <div id="newsAnchor">
-        <div class="card intro slim">
-          <h2>News</h2>
-          <p>Short notes with sources. We don’t invent recalls, studies, or product launches. Day to day, prefer clean-product launches, studies, and clean-living policy. Skip most FDA recall items unless they clearly affect people here, such as a product sold in Nevada or a nationally relevant clean-living product.</p>
+      <div class="card" id="appearanceCard">
+        <h2 class="small-title">Appearance</h2>
+        <p class="help">Light, dark, or match this phone. The choice stays on this device.</p>
+        <div class="filter-row" role="radiogroup" aria-label="Appearance">
+          <button type="button" class="chip" data-theme-pref="light" role="radio" aria-checked="false">Light</button>
+          <button type="button" class="chip" data-theme-pref="dark" role="radio" aria-checked="false">Dark</button>
+          <button type="button" class="chip on" data-theme-pref="system" role="radio" aria-checked="true">Match phone</button>
         </div>
-        <div id="newsList" class="stack"></div>
       </div>
 
-      <div id="labsAnchor">
-        <div class="card intro slim">
-          <h2>Lab tests</h2>
-          <p>Public tests from agencies, journals, and universities. We didn’t run them. A brand name here is not a grade for every jar of that brand.</p>
-        </div>
-        <div id="labList" class="stack"></div>
+      <div class="card" id="profileCard">
+        <h2 class="small-title">Name on this phone</h2>
+        <p class="help">Reports and catalog uploads use this name. The profile lives on this device for now. There is no login.</p>
+        <form id="profileForm" class="paste" autocomplete="off">
+          <label for="profileName" class="label">Display name</label>
+          <input id="profileName" name="name" type="text" maxlength="40" placeholder="What should Scout call you?">
+          <p id="profileId" class="help"></p>
+          <button type="submit" class="btn btn-outline">Save name</button>
+        </form>
       </div>
 
       <div class="card" id="aboutAnchor">
@@ -586,6 +670,10 @@
       <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 8V5.5A1.5 1.5 0 0 1 5.5 4H8M16 4h2.5A1.5 1.5 0 0 1 20 5.5V8M20 16v2.5a1.5 1.5 0 0 1-1.5 1.5H16M8 20H5.5A1.5 1.5 0 0 1 4 18.5V16M8 9v6M12 9v6M16 9v6" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
       Scan
     </button>
+    <button type="button" data-tab="shop">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 7h15l-1.4 8.2A2 2 0 0 1 17.6 17H9.2a2 2 0 0 1-2-1.6L5.2 4H3" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/><circle cx="10" cy="20" r="1.3" fill="currentColor"/><circle cx="17" cy="20" r="1.3" fill="currentColor"/></svg>
+      Shop
+    </button>
     <button type="button" data-tab="map">
       <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 21s7-6.1 7-11a7 7 0 1 0-14 0c0 4.9 7 11 7 11z" fill="none" stroke="currentColor" stroke-width="2"/><circle cx="12" cy="10" r="2.2" fill="none" stroke="currentColor" stroke-width="2"/></svg>
       Map
@@ -593,10 +681,6 @@
     <button type="button" data-tab="catalog">
       <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 4.5h9.5A2.5 2.5 0 0 1 18 7v13H8.5A2.5 2.5 0 0 0 6 17.5v-13zM6 17.5A2.5 2.5 0 0 1 8.5 15H18" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/></svg>
       Catalog
-    </button>
-    <button type="button" data-tab="store">
-      <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 9.5 6 4h12l2 5.5M4 9.5h16V20a1 1 0 0 1-1 1H5a1 1 0 0 1-1-1V9.5zM9 13h6" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/></svg>
-      Store
     </button>
     <button type="button" data-tab="torty">
       <img class="tab-torty" src="icons/torty-portrait.png" alt="" width="22" height="22">

@@ -21,6 +21,7 @@
   var PANTRY_KEY = 'tortuga.pantry.v1';
   var SPOTS_KEY = 'tortuga.spots.v1';
   var MENU_KEY = 'tortuga.menu.v1';
+  var THEME_KEY = 'tortuga.theme.v1';
   var Places = window.TortugaPlaces;
   var MapKit = window.TortugaMap;
   var Chat = window.TortugaChat;
@@ -36,11 +37,48 @@
   var PHOTO_STORE = 'photos';
 
   var $ = function (id) { return document.getElementById(id); };
+  function themePref() {
+    var pref = 'system';
+    try { pref = localStorage.getItem(THEME_KEY) || 'system'; } catch (e) {}
+    if (pref !== 'light' && pref !== 'dark' && pref !== 'system') pref = 'system';
+    return pref;
+  }
+  function resolvedTheme(pref) {
+    pref = pref || themePref();
+    if (pref === 'dark') return 'dark';
+    if (pref === 'light') return 'light';
+    return window.matchMedia && window.matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light';
+  }
+  function applyTheme(pref) {
+    pref = pref || themePref();
+    var theme = resolvedTheme(pref);
+    document.documentElement.dataset.appearance = pref;
+    document.documentElement.dataset.theme = theme;
+    document.documentElement.style.colorScheme = theme;
+    var meta = document.querySelector('meta[name="theme-color"]');
+    if (meta) meta.setAttribute('content', theme === 'dark' ? '#12180E' : '#3B5323');
+    syncThemeButtons();
+  }
+  function saveTheme(pref) {
+    if (pref !== 'light' && pref !== 'dark' && pref !== 'system') pref = 'system';
+    try { localStorage.setItem(THEME_KEY, pref); } catch (e) { /* private mode */ }
+    applyTheme(pref);
+  }
+  function syncThemeButtons() {
+    var pref = themePref();
+    document.querySelectorAll('[data-theme-pref]').forEach(function (btn) {
+      var on = btn.dataset.themePref === pref;
+      btn.classList.toggle('on', on);
+      btn.setAttribute('aria-checked', on ? 'true' : 'false');
+    });
+  }
   var views = {
     home: $('view-home'), scan: $('view-scan'), status: $('view-status'), result: $('view-result'),
     catalog: $('view-catalog'), store: $('view-store'), book: $('view-book'), brand: $('view-brand'), more: $('view-more'),
     map: $('view-map'), place: $('view-place'), report: $('view-report'), addplace: $('view-add-place'), menu: $('view-menu'),
-    placemenu: $('view-place-menu'), placeitem: $('view-place-item'), torty: $('view-torty')
+    placemenu: $('view-place-menu'), placeitem: $('view-place-item'), torty: $('view-torty'),
+    shop: $('view-shop'), news: $('view-news'), labs: $('view-labs'), blog: $('view-blog'),
+    add: $('view-add'), grade: $('view-grade'), settings: $('view-settings')
   };
   var scanner = null, scanning = false, lastProduct = null, currentTab = 'scan';
   var catalog = [], catalogByCode = {}, household = [], householdByCode = {}, labTests = [], newsReports = [], blogData = { posts: [] };
@@ -69,15 +107,15 @@
   }
   function setTabCurrent(name) {
     var tab = name === 'home' || name === 'result' || name === 'brand' || name === 'bookDetail' ? 'scan' : name;
-    if (name === 'catalog') tab = 'catalog';
-    if (name === 'store') tab = 'store';
-    if (name === 'book') tab = 'more';
-    if (name === 'more' || name === 'blog') tab = 'more';
+    if (name === 'catalog' || name === 'store' || name === 'household') tab = 'catalog';
+    if (name === 'shop' || name === 'list' || name === 'pantry') tab = 'shop';
+    if (name === 'book' || name === 'more' || name === 'blog' || name === 'news' || name === 'labs' || name === 'about' || name === 'add' || name === 'grade' || name === 'settings') tab = 'more';
     if (name === 'map' || name === 'place' || name === 'report' || name === 'addplace' || name === 'menu' || name === 'placemenu' || name === 'placeitem') tab = 'map';
     if (name === 'torty') tab = 'torty';
     if (name === 'brand' || name === 'result') {
-      tab = currentTab === 'store' || currentTab === 'catalog' || currentTab === 'more' || currentTab === 'map' || currentTab === 'torty' ? currentTab : 'scan';
-      if (currentTab === 'book') tab = 'more';
+      tab = currentTab === 'store' || currentTab === 'catalog' || currentTab === 'more' || currentTab === 'map' || currentTab === 'torty' || currentTab === 'shop' ? currentTab : 'scan';
+      if (currentTab === 'store') tab = 'catalog';
+      if (currentTab === 'book' || currentTab === 'news' || currentTab === 'labs' || currentTab === 'blog' || currentTab === 'settings' || currentTab === 'add' || currentTab === 'grade') tab = 'more';
     }
     document.querySelectorAll('.tabbar button').forEach(function (b) {
       if (b.dataset.tab === tab) b.setAttribute('aria-current', 'page');
@@ -601,8 +639,8 @@
         '<path d="' + arc(45, 59) + '" fill="none" stroke="#E0A83A" stroke-width="18" stroke-linecap="butt"/>' +
         '<path d="' + arc(60, 100) + '" fill="none" stroke="#6E9A4E" stroke-width="18" stroke-linecap="round"/>' +
         '<g class="needle" data-score="' + meter.score + '" transform="rotate(-90 160 148)">' +
-          '<line x1="160" y1="148" x2="160" y2="58" stroke="#243516" stroke-width="4" stroke-linecap="round"/>' +
-          '<circle cx="160" cy="148" r="7" fill="#243516"/>' +
+          '<line class="meter-needle" x1="160" y1="148" x2="160" y2="58" stroke-width="4" stroke-linecap="round"/>' +
+          '<circle class="meter-hub" cx="160" cy="148" r="7"/>' +
         '</g>' +
       '</svg>' +
       '<div class="meter-words"><span class="w-avoid">Avoid</span><span class="w-limit">Limit</span><span class="w-eat">Eat as you like</span></div>' +
@@ -1793,17 +1831,12 @@
       document.querySelectorAll('#catalogForm [data-kind]').forEach(function (c) { c.classList.toggle('on', c.dataset.kind === 'household'); });
       name = 'catalog';
       writeUrl(tabPath('household'), replace !== false);
-    } else if (name === 'news' || name === 'labs' || name === 'about' || name === 'blog') {
-      showView('more');
-      currentTab = 'more';
-      setTabCurrent('more');
-      writeUrl(tabPath(name), replace !== false);
-      renderNews();
-      renderLabs();
-      renderBlog();
-      var anchor = document.getElementById(name === 'about' ? 'aboutAnchor' : name + 'Anchor');
-      if (anchor) anchor.scrollIntoView({ block: 'start' });
-      return;
+    } else if (name === 'list' || name === 'pantry') {
+      name = 'shop';
+      writeUrl(tabPath('shop'), replace !== false);
+    } else if (name === 'about') {
+      name = 'settings';
+      writeUrl(tabPath('about'), replace !== false);
     } else {
       writeUrl(tabPath(name), replace !== false);
     }
@@ -1811,10 +1844,15 @@
     currentTab = name;
     showView(name === 'catalog' ? 'catalog' : name);
     setTabCurrent(name);
-    if (name === 'catalog') renderCatalog();
+    if (name === 'catalog') { renderWelcome(); renderCatalog(); }
     if (name === 'store') renderStore();
     if (name === 'book') { $('bookList').hidden = false; $('bookDetail').hidden = true; renderBook(); }
-    if (name === 'more') { renderNews(); renderLabs(); renderBlog(); renderProfile(); }
+    if (name === 'more') { renderBlog(); }
+    if (name === 'news') renderNews();
+    if (name === 'labs') renderLabs();
+    if (name === 'blog') renderBlog();
+    if (name === 'settings') { renderProfile(); syncThemeButtons(); }
+    if (name === 'shop') { renderList(); renderPantry(); }
     if (name === 'torty') renderTorty();
     if (name === 'map') openMap();
   }
@@ -2660,6 +2698,11 @@
   });
 
   document.addEventListener('click', function (e) {
+    var themeBtn = e.target.closest('button[data-theme-pref]');
+    if (themeBtn) {
+      saveTheme(themeBtn.dataset.themePref);
+      return;
+    }
     var tabBtn = e.target.closest('[data-tab]');
     var b = e.target.closest('[data-act]');
     if (tabBtn) {
@@ -2672,8 +2715,7 @@
     if (act === 'retry-scan' || act === 'start-scan') startScan();
     else if (act === 'home') showHome();
     else if (act === 'show-list') {
-      showHome();
-      if ($('groceryList') && $('groceryList').scrollIntoView) $('groceryList').scrollIntoView({ block: 'start' });
+      showTab('shop', false);
     } else if (act === 'add-list') {
       e.preventDefault();
       if (b.dataset.swap === '1') {
@@ -2761,6 +2803,7 @@
         blogOpenId = b.dataset.id;
         renderBlog();
         if ($('blogAnchor')) $('blogAnchor').scrollIntoView({ block: 'start' });
+        else showTab('blog', false);
       }
     } else if (act === 'share-list') {
       var shareText = Grocery ? Grocery.asText(loadList()) : '';
@@ -3220,6 +3263,13 @@
   });
   window.addEventListener('popstate', function () { applyLocation(true); });
 
+  applyTheme(themePref());
+  if (window.matchMedia) {
+    var themeMedia = window.matchMedia('(prefers-color-scheme: dark)');
+    var onThemeMedia = function () { if (themePref() === 'system') applyTheme('system'); };
+    if (themeMedia.addEventListener) themeMedia.addEventListener('change', onThemeMedia);
+    else if (themeMedia.addListener) themeMedia.addListener(onThemeMedia);
+  }
   renderRecent();
   window.__tortugaData = Promise.all([
     loadJson('data/catalog.json').catch(function () { return { products: [] }; }),

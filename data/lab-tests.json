@@ -3,6 +3,32 @@
   "about": "Public lab tests cited by Tortuga Scan. Add a test by copying an object into tests[]. Every number must come from the linked source. See README.md. These are not tests we ran.",
   "tests": [
     {
+      "id": "clp-glyphosate-guide-2026",
+      "product": "2,955 packaged food, beverage, and pet-food products across 23 categories (including 68 U.S. and Italian pastas)",
+      "brand": null,
+      "barcode": null,
+      "match": "category-samples",
+      "scopeNote": "Clean Label Project benchmarked 2,955 retail samples across 23 categories using an ISO 17025-accredited lab and did not publish individual barcodes. It is a category-level screening benchmark, not a safety rating for any single brand or package.",
+      "date": "2026-12-16",
+      "lab": "Independent ISO 17025-accredited laboratory hired by Clean Label Project",
+      "publisher": "Clean Label Project",
+      "summary": "Clean Label Project screened 2,955 products across 23 categories for glyphosate and detected it in 158 samples (5.3%), with the highest detection rates in pet food (40.8%) and pasta (21.8%). In 2026 pasta testing of 68 products made in the U.S. or Italy, U.S.-made pasta tested positive about 7 times more often than Italian-made pasta.",
+      "findings": [
+        {
+          "analyte": "Glyphosate (all 23 categories)",
+          "value": "158 of 2,955 products (5.3%)",
+          "note": "Highest category rates were pet food (73 of 179, 40.8%) and pasta (43 of 197, 21.8%); baby and toddler food was 11 of 773 (1.4%)."
+        },
+        {
+          "analyte": "Glyphosate (2026 U.S. vs. Italian pasta)",
+          "value": "18 of 38 U.S.-made (47%) vs. 2 of 30 Italian-made (6.7%)",
+          "note": "U.S.-made pasta was about 7 times more likely to test positive; choosing organic or '100% Italian Wheat' was associated with lower odds."
+        }
+      ],
+      "sourceName": "Clean Label Project — How to Reduce Your Glyphosate Exposure",
+      "sourceUrl": "https://cleanlabelproject.org/glyphosate-guide/"
+    },
+    {
       "id": "crfb-happy-baby-squash-chickpea-spinach-2026",
       "product": "Happy Baby Squash, Chickpeas & Spinach pouches",
       "brand": "Happy Baby",
@@ -127,7 +153,11 @@
       "id": "ucdavis-avocado-oil-2020",
       "product": "22 avocado oils sold in the U.S.",
       "brand": null,
-      "brands": ["Chosen Foods", "Marianne's", "CalPure"],
+      "brands": [
+        "Chosen Foods",
+        "Marianne's",
+        "CalPure"
+      ],
       "barcode": null,
       "match": "brand-samples",
       "scopeNote": "University of California, Davis tested 22 bottles they could buy in stores and online, plus oil they pressed themselves. Chosen Foods and Marianne’s were the refined samples that were both pure and not oxidized. CalPure was the fresher pure virgin sample. Those were the bottles in that study, not a standing certificate for every bottle those brands sell now. The study did not publish barcodes.",

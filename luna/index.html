@@ -1,0 +1,206 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Luna</title>
+  <meta name="description" content="Luna is a dark-mode scanner in the Tortuga Scan network. Scores use Tortuga’s own rules. Not affiliated with FlavCity, Bobby Approved, Olive, or Seed Oil Scout.">
+  <meta name="theme-color" content="#0E1420">
+  <meta name="color-scheme" content="dark">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+  <meta name="apple-mobile-web-app-title" content="Luna">
+  <link rel="manifest" href="manifest.webmanifest">
+  <link rel="icon" type="image/png" sizes="192x192" href="icons/icon-192.png">
+  <link rel="icon" type="image/svg+xml" href="icons/luna-mark.svg">
+  <link rel="apple-touch-icon" sizes="180x180" href="icons/apple-touch-icon.png">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="top">
+    <img class="logo" src="icons/luna-mark.svg" width="48" height="48" alt="Luna, a drawn fancy rat">
+    <div class="brand">
+      <h1>Luna</h1>
+      <p>Dark-mode scanner · Tortuga Scan network</p>
+    </div>
+  </header>
+
+  <div id="onboard" class="onboard hidden" role="dialog" aria-labelledby="onboardTitle">
+    <div class="card">
+      <h2 id="onboardTitle">Welcome to Luna</h2>
+      <p>Pick allergens and things to avoid. Luna keeps this on your phone and flags products from the ingredient list. She does not invent ingredients.</p>
+      <button type="button" class="btn btn-primary" id="onboardSaveTop">Save and start</button>
+      <label class="label" for="onboardName">Your name (optional)</label>
+      <input id="onboardName" maxlength="40" autocomplete="nickname">
+      <p class="label">Allergens</p>
+      <div id="onboardAllergens" class="chips"></div>
+      <p class="label">Things to avoid</p>
+      <div id="onboardAvoid" class="chips"></div>
+      <button type="button" class="btn btn-primary" id="onboardSave">Save and start</button>
+    </div>
+  </div>
+
+  <main>
+    <section id="view-home" class="view on">
+      <article class="card">
+        <h2>Hi, I’m Luna</h2>
+        <p>Scan a barcode, check a shelf, or ask me. Scores come from Tortuga Scan’s rules and catalog. Dark mode only.</p>
+        <button type="button" class="btn btn-primary" data-go="scan">Scan a barcode</button>
+        <button type="button" class="btn" data-go="shelf">Scan a shelf</button>
+      </article>
+      <article class="card">
+        <h2>Today</h2>
+        <p id="homeNews" class="help">Loading news…</p>
+        <button type="button" class="btn btn-outline" data-go="news">Open news</button>
+      </article>
+      <article class="card network">
+        <p>Luna is part of the Tortuga Scan network.</p>
+        <p><a href="../">Open Tortuga Scan</a></p>
+      </article>
+    </section>
+
+    <section id="view-scan" class="view">
+      <article class="card">
+        <h2>Barcode scanner</h2>
+        <p class="help">Same catalog and scoring as Tortuga Scan. Type the number if the camera is blocked.</p>
+        <div id="reader"></div>
+        <button type="button" class="btn btn-primary" id="scanBtn">Scan barcode</button>
+        <button type="button" class="btn btn-outline" id="stopBtn">Stop scanning</button>
+        <p id="scanHint" class="help"></p>
+      </article>
+      <form id="manualForm" class="card" autocomplete="off">
+        <label class="label" for="manualCode">Type the barcode</label>
+        <div class="row">
+          <input id="manualCode" inputmode="numeric" maxlength="16" placeholder="12 or 13 digits">
+          <button class="btn btn-primary" type="submit">Look up</button>
+        </div>
+      </form>
+      <div id="scanResult"></div>
+    </section>
+
+    <section id="view-shelf" class="view">
+      <article class="card">
+        <h2>Shelf scanner</h2>
+        <p>Take or upload a shelf photo. Luna reads barcodes on the photo when the phone can, and you can add the items you see. She ranks them with Tortuga’s score and highlights the best one. This is not a cloud vision model.</p>
+        <label class="btn btn-primary">Take a shelf photo<input id="shelfCam" type="file" accept="image/*" capture="environment" hidden></label>
+        <label class="btn">Choose a photo<input id="shelfFile" type="file" accept="image/*" hidden></label>
+        <img id="shelfPhoto" class="photo hidden" alt="Shelf photo">
+        <div id="shelfReader" hidden></div>
+        <p id="shelfHint" class="help"></p>
+      </article>
+      <form id="shelfAdd" class="card" autocomplete="off">
+        <label class="label" for="shelfQuery">Add an item you can see</label>
+        <input id="shelfQuery" placeholder="Search the catalog, or type a barcode">
+        <div id="shelfSuggest"></div>
+      </form>
+      <div id="shelfRank"></div>
+      <article class="card">
+        <h2>What full AI vision would need</h2>
+        <p class="help">Reading every package name from a messy shelf photo needs a vision model. That usually needs a secret API key or a server. This static GitHub Pages app cannot hide a key, so Luna does not call one. A later version could add on-device OCR or a user-supplied key outside this repo.</p>
+      </article>
+    </section>
+
+    <section id="view-finds" class="view">
+      <article class="card">
+        <h2>New finds</h2>
+        <p class="help">Newest items already in Tortuga’s catalog, by the date they were added. Luna does not invent products.</p>
+        <div id="findsList"></div>
+      </article>
+      <article class="card">
+        <h2>Alternatives</h2>
+        <p class="help">Same-kind swaps from Tortuga’s catalog. A swap only appears when that kind has an Eat as you like item.</p>
+        <label class="label" for="altQuery">Find swaps for</label>
+        <input id="altQuery" placeholder="Cheerios, mayo, soap…">
+        <div id="altResult"></div>
+      </article>
+    </section>
+
+    <section id="view-chat" class="view">
+      <article class="card">
+        <h2>Ask Luna</h2>
+        <p class="help">On this phone only. She answers from saved catalog, news, and your lists. If she doesn’t know, she says so, and she links sources when she has them.</p>
+        <div id="chatLog" class="chat-log"></div>
+        <form id="chatForm" autocomplete="off">
+          <label class="label" for="chatInput">Ask Luna</label>
+          <input id="chatInput" maxlength="200" placeholder="Any clean cereal?">
+          <button class="btn btn-primary" type="submit">Send</button>
+        </form>
+      </article>
+    </section>
+
+    <section id="view-more" class="view">
+      <article class="card">
+        <h2>More</h2>
+        <button type="button" class="btn" data-go="news">News</button>
+        <button type="button" class="btn" data-go="approved">Approved list</button>
+        <button type="button" class="btn" data-go="avoid">Allergens and avoid list</button>
+        <button type="button" class="btn" data-go="goals">Health goals</button>
+        <button type="button" class="btn" data-go="finds">New finds and alternatives</button>
+      </article>
+    </section>
+
+    <section id="view-news" class="view">
+      <article class="card">
+        <h2>News</h2>
+        <p class="help">The same sourced notes as Tortuga Scan. Luna does not invent recalls, studies, or launches.</p>
+      </article>
+      <div id="newsList"></div>
+    </section>
+
+    <section id="view-approved" class="view">
+      <article class="card">
+        <h2>Approved list</h2>
+        <p class="help">Only Tortuga verified store picks, grouped by category. A high score alone is not an approved mark. These are Tortuga’s own picks, not an official Olive, Seed Oil Scout, FlavCity, or Bobby Approved certification.</p>
+      </article>
+      <div id="approvedList"></div>
+    </section>
+
+    <section id="view-avoid" class="view">
+      <article class="card">
+        <h2>Allergens and things to avoid</h2>
+        <p class="help">Saved on this phone. Luna flags a product only when the ingredient list matches.</p>
+        <p class="label">Allergens</p>
+        <div id="avoidAllergens" class="chips"></div>
+        <p class="label">Things to avoid</p>
+        <div id="avoidThings" class="chips"></div>
+        <button type="button" class="btn btn-primary" id="avoidSave">Save list</button>
+      </article>
+    </section>
+
+    <section id="view-goals" class="view">
+      <article class="card">
+        <h2>Health goals</h2>
+        <p class="help">Stored on this phone. Checking a goal does not change a product score.</p>
+        <ul id="goalList" class="list"></ul>
+        <form id="goalForm" autocomplete="off">
+          <label class="label" for="goalTitle">Add a goal</label>
+          <input id="goalTitle" maxlength="80" placeholder="Pack a clean snack">
+          <button class="btn" type="submit">Add goal</button>
+        </form>
+      </article>
+    </section>
+
+    <section id="view-product" class="view">
+      <div id="productCard"></div>
+    </section>
+  </main>
+
+  <p class="disclaimer">Luna uses Tortuga Scan scores and badges. They are not official Olive, Seed Oil Scout, FlavCity, or Bobby Approved scores or certifications. Always read the package. Data stays on this phone.</p>
+
+  <nav class="tabbar" aria-label="Luna sections">
+    <button type="button" data-go="home" aria-current="page">Home</button>
+    <button type="button" data-go="scan">Scan</button>
+    <button type="button" data-go="shelf">Shelf</button>
+    <button type="button" data-go="chat">Luna</button>
+    <button type="button" data-go="more">More</button>
+  </nav>
+
+  <script src="../vendor/html5-qrcode.min.js" defer></script>
+  <script src="../rules.js" defer></script>
+  <script src="../swaps.js" defer></script>
+  <script src="luna-core.js" defer></script>
+  <script src="luna-chat.js" defer></script>
+  <script src="app.js" defer></script>
+</body>
+</html>

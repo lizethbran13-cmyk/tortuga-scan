@@ -58,6 +58,7 @@ tests/phase3.test.js   Progress, pantry check, and swaps
 tests/phase4.test.js   Near me, healthy and open filters, spot notes, order helper
 tests/phase5.test.js   Weekly blog schema, sources, and chat hook
 tests/nav.test.js      Streamlined navigation and dark mode
+tests/luna.test.js     Luna sub-app shell, scoring reuse, chat, shelf ranking
 ```
 
 ## Run / deploy
@@ -67,7 +68,11 @@ No build step.
 - **Local:** `python3 -m http.server 8000` in this folder, then open <http://localhost:8000>. The camera works on `localhost`. A phone needs HTTPS.
 - **GitHub Pages:** Settings → Pages → Deploy from a branch → `main` / `(root)`. Open the `https://` link in Safari.
 - **Add to Home Screen (iPhone):** Share → Add to Home Screen.
-- **Tests:** `node tests/rules.test.js`, `node tests/data.test.js`, `node tests/places.test.js`, `node tests/features.test.js`, `node tests/chat.test.js`, `node tests/phase2.test.js`, `node tests/phase3.test.js`, `node tests/phase4.test.js`, `node tests/phase5.test.js`, and `node tests/nav.test.js` (Node 18+, `node:assert` only).
+- **Tests:** `node tests/rules.test.js`, `node tests/data.test.js`, `node tests/places.test.js`, `node tests/features.test.js`, `node tests/chat.test.js`, `node tests/phase2.test.js`, `node tests/phase3.test.js`, `node tests/phase4.test.js`, `node tests/phase5.test.js`, `node tests/nav.test.js`, and `node tests/luna.test.js` (Node 18+, `node:assert` only).
+
+## Luna
+
+Luna is a separate dark-mode app in the Tortuga Scan network. It lives in `luna/` and is meant to be opened at `/luna/` (on GitHub Pages, `https://lizethbran13-cmyk.github.io/tortuga-scan/luna/`). It has its own manifest, icons, and service worker. Scores, catalog, news, swaps, and barcode decoding reuse Tortuga Scan. User prefs, goals, and chat stay on the phone. The shelf scanner reads barcodes when the phone can and otherwise ranks items you add. It does not call a cloud vision model, because a static site cannot hide an API key. Luna links back to Tortuga Scan. A later small link from Tortuga Scan to Luna can go in Settings or the More menu.
 
 ### Links
 

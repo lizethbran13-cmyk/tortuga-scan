@@ -5,6 +5,69 @@
   "editorial": "Dial down FDA recall items unless they clearly affect people using this app, for example a product sold in Nevada or a nationally relevant clean-living product. Prefer clean-product launches, studies, and clean-living policy news.",
   "reports": [
     {
+      "id": "2026-12-23",
+      "date": "2026-12-23",
+      "timezone": "America/Los_Angeles",
+      "title": "Wednesday, December 23, 2026",
+      "dek": "Oyster-mushroom mycelium crisps and a new chilled coconut milk line debut, two studies show how upgrading the Mediterranean diet cuts diabetes risk 31% and small vegetable-and-legume swaps lower meal costs, the 2026 Farm Bill clears Congress with expanded organic funding and import testing, and New York standardizes food date labels.",
+      "items": [
+        {
+          "id": "myforest-foods-mychips-mycelium-crisps-us",
+          "category": "launch",
+          "headline": "MyForest Foods rolls out MyChips, oyster-mushroom mycelium crisps, in the U.S.",
+          "summary": "MyForest Foods, a subsidiary of mycelium specialist Ecovative, has launched MyChips in the United States. Made from oyster mushroom mycelium, the crisps come in sea salt and bacon flavors and deliver 10 g of fiber and 12 g of protein per 2 oz bag—a whole-food-leaning alternative to conventional fried chips.",
+          "sourceName": "Green Queen",
+          "sourceUrl": "https://www.greenqueen.com.hk/future-food-quick-bites-mycelium-chips-cocowild-upside-foods/",
+          "sourceDate": "2026-12-23"
+        },
+        {
+          "id": "hp-hood-cocowild-chilled-coconut-milk",
+          "category": "launch",
+          "headline": "HP Hood launches CocoWild, a chilled coconut milk line heading to U.S. grocers in 2027",
+          "summary": "HP Hood, the company behind Planet Oat, unveiled CocoWild, a new line of chilled coconut milks in original, unsweetened, and mango flavors ($4.49 per 48 oz bottle). The line is slated to hit Kroger (parent of Smith’s in Nevada), Stop & Shop, Wakefern/ShopRite, Stater Bros, and other U.S. retailers in 2027. As with any plant milk, it’s worth checking the ingredient label for gums or added sugars when it arrives.",
+          "sourceName": "Green Queen",
+          "sourceUrl": "https://www.greenqueen.com.hk/future-food-quick-bites-mycelium-chips-cocowild-upside-foods/",
+          "sourceDate": "2026-12-23"
+        },
+        {
+          "id": "predimed-plus-mediterranean-diet-diabetes-31",
+          "category": "study",
+          "headline": "Six-year PREDIMED-Plus trial: upgrading the Mediterranean diet cut type 2 diabetes risk by 31%",
+          "summary": "In the six-year PREDIMED-Plus clinical trial led by the University of Navarra and 22 other Spanish research institutions across more than 100 primary care centers, pairing a whole-food Mediterranean diet (vegetables, fruits, legumes, whole grains, nuts, olive oil, and fish) with moderate calorie reduction, regular physical activity, and weight-management support lowered the relative risk of developing type 2 diabetes by 31% compared with a traditional Mediterranean diet alone.",
+          "sourceName": "ScienceDaily",
+          "sourceUrl": "https://www.sciencedaily.com/releases/2026/12/261222034052.htm",
+          "sourceDate": "2026-12-23"
+        },
+        {
+          "id": "uc-davis-vegetable-legume-swaps-nutrition-cost",
+          "category": "study",
+          "headline": "UC Davis study: swapping 1 to 3 meal items for vegetables and legumes lifted nutrition and cut costs 19%–32%",
+          "summary": "Analyzing 135,491 dietary records from 55,228 U.S. adults in PLOS Digital Health, UC Davis researchers found that people don’t need a total diet overhaul to eat cleaner on a budget. Replacing just one to three items in familiar meals—adding vegetables or legumes and swapping out high-sodium or processed foods—improved meal nutritional quality by about 10% while reducing meal costs by 19% to 32% (a single swap boosted nutrition 5.2% and cut costs 22%).",
+          "sourceName": "Health Chosun",
+          "sourceUrl": "https://health.chosun.com/english/site/data/html_dir/2026/12/22/2026122201671.html",
+          "sourceDate": "2026-12-22"
+        },
+        {
+          "id": "congress-passes-2026-farm-bill-organic-oversight",
+          "category": "policy",
+          "headline": "2026 Farm Bill clears Congress with expanded organic funding, import testing, and Dietary Guidelines disclosures",
+          "summary": "After clearing the House (376–43) on December 11 and the Senate (88–9) on December 18, the Farm, Food, and National Security Act of 2026 awaits the President’s signature. The bill strengthens organic oversight—requiring testing of higher-risk imported organic feed for prohibited substances and lifting annual organic certification cost-share funding from $8 million to $12 million—while preserving the five-year Dietary Guidelines update cycle with public conflict-of-interest disclosures.",
+          "sourceName": "FoodNavigator",
+          "sourceUrl": "https://www.foodnavigator.com/Article/2026/12/22/2026-farm-bill-key-changes-for-the-food-industry/",
+          "sourceDate": "2026-12-22"
+        },
+        {
+          "id": "new-york-food-date-labeling-good-food-laws",
+          "category": "policy",
+          "headline": "New York signs the Food Date Labeling Act and Good Food New York Act",
+          "summary": "Signed by Gov. Kathy Hochul on December 19, New York’s Food Date Labeling Act (taking effect June 2027) standardizes packaging dates to “Best if Used by” for quality and “Use by” for safety, bans consumer-facing “Sell by” labels, and requires scientifically valid shelf-life methods plus in-store signage. A companion law, the Good Food New York Act, gives municipalities more flexibility to prioritize local and sustainable food sourcing.",
+          "sourceName": "FoodNavigator",
+          "sourceUrl": "https://www.foodnavigator.com/Article/2026/12/22/new-york-advances-food-labeling-and-sourcing-reforms/",
+          "sourceDate": "2026-12-22"
+        }
+      ]
+    },
+    {
       "id": "2026-12-22",
       "date": "2026-12-22",
       "timezone": "America/Los_Angeles",

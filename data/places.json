@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated": "2026-12-22",
+  "updated": "2026-12-23",
   "area": {
     "name": "Las Vegas and Henderson, Nevada",
     "center": [-115.14, 36.08],
@@ -11163,6 +11163,424 @@
           "url": "https://geocoding.geo.census.gov/geocoder/locations/onelineaddress?address=3561%20Saint%20Rose%20Parkway,%20Henderson,%20NV%2089052&benchmark=Public_AR_Current&format=json",
           "accessed": "2026-12-22",
           "note": "Public address point for 3561 Saint Rose Parkway, Henderson, NV 89052."
+        }
+      ]
+    },
+    {
+      "id": "the-protein-source-grand-canyon",
+      "name": "The Protein Source",
+      "kind": "restaurant",
+      "city": "Las Vegas",
+      "address": "4220 South Grand Canyon Drive, Las Vegas, NV 89147",
+      "lat": 36.112898,
+      "lng": -115.306207,
+      "phone": "702-701-7054",
+      "website": "https://theproteinsource.kitchen/",
+      "hoursNote": "Copied from the official website on December 23, 2026: Mon–Sat 9:00 AM – 9:30 PM; Sun 9:00 AM – 8:00 PM. Hours change.",
+      "coordinateNote": "The pin is the U.S. Census Bureau public address point for 4220 S GRAND CANYON DR, LAS VEGAS, NV, 89147. The pin is that address point, not a surveyed door.",
+      "summary": "Founded in 2013, healthy kitchen and juice bar in Las Vegas focused on fresh ingredients, all-natural dishes, and balanced meals (breakfast plates, protein waffles/pancakes, acai bowls, bison/salmon/turkey/vegan burgers, and bowls). Official menu does not publish a kitchen cooking-fat or fryer-oil list.",
+      "offerings": [
+        {
+          "name": "Keto Skillet Breakfast",
+          "basis": "official-menu",
+          "note": "Listed on the official menu: Turkey Sausage, Eggs or Egg Whites, Broccoli, Cauliflower, Green and Red Bell Peppers, Zucchini, Squash, Black Olives, Mushrooms, Avocado, Salsa. The line does not name a cooking fat.",
+          "sourceUrl": "https://theproteinsource.kitchen/food-menu"
+        },
+        {
+          "name": "Veggie Omelette",
+          "basis": "official-menu",
+          "note": "Listed on the official menu: Eggs or Egg Whites, Green and Red Bell Peppers, Red Onions, Tomatoes, Mushrooms, Black Olives, Asparagus, Yukon Gold Potato Hash, Salsa. The line does not name a cooking fat.",
+          "sourceUrl": "https://theproteinsource.kitchen/food-menu"
+        },
+        {
+          "name": "Green Sunrise Breakfast",
+          "basis": "official-menu",
+          "note": "Listed on the official menu: 9 Grain Whole Wheat Toast, Avocado, Green and Red Bell Peppers, Red Onions, Cherry Tomatoes, Hard Boiled Egg. The line does not name a cooking fat.",
+          "sourceUrl": "https://theproteinsource.kitchen/food-menu"
+        },
+        {
+          "name": "Protein Berry Acai Bowl",
+          "basis": "official-menu",
+          "note": "Listed on the official menu: Acai, Whey or Vegan Protein, Granola, Strawberries, Blueberries, Bananas, Walnuts, Agave Nectar. The line does not name a cooking fat.",
+          "sourceUrl": "https://theproteinsource.kitchen/food-menu"
+        },
+        {
+          "name": "The Original Acai Bowl",
+          "basis": "official-menu",
+          "note": "Listed on the official menu: Acai, Granola, Strawberries, Blueberries, Bananas, Walnuts, Agave Nectar. The line does not name a cooking fat.",
+          "sourceUrl": "https://theproteinsource.kitchen/food-menu"
+        },
+        {
+          "name": "Mediterranean Salmon Burger",
+          "basis": "official-menu",
+          "note": "Listed on the official menu: Atlantic Salmon, Spinach, Tomato, Feta Cheese, Cucumbers, Red Onion, Balsamic Glaze, Balsamic Vinaigrette. The line does not name a cooking fat.",
+          "sourceUrl": "https://theproteinsource.kitchen/food-menu"
+        },
+        {
+          "name": "Source Burger",
+          "basis": "official-menu",
+          "note": "Listed on the official menu: Bison, Turkey Bacon, Avocado, Asparagus, Feta Cheese, Romaine Lettuce, Balsamic Glaze. The line does not name a cooking fat.",
+          "sourceUrl": "https://theproteinsource.kitchen/food-menu"
+        },
+        {
+          "name": "Vegan Love Burger",
+          "basis": "official-menu",
+          "note": "Listed on the official menu: Beyond Meat Patty, Avocado, Romaine Lettuce, Tomato, Cilantro Pesto, Dijon Balsamic. The line does not name a cooking fat.",
+          "sourceUrl": "https://theproteinsource.kitchen/food-menu"
+        },
+        {
+          "name": "Ahi Poke Bowl",
+          "basis": "official-menu",
+          "note": "Listed on the official menu: Ahi Tuna, Cucumbers, Avocado, Green and Red Bell Peppers, Edamame, Kale, Spinach, Cabbage, Carrots. The line does not name a cooking fat.",
+          "sourceUrl": "https://theproteinsource.kitchen/food-menu"
+        },
+        {
+          "name": "Fruit Salad",
+          "basis": "official-menu",
+          "note": "Listed on the official menu: Fresh strawberries, blueberries, pineapple, and banana. The line does not name a cooking fat.",
+          "sourceUrl": "https://theproteinsource.kitchen/food-menu"
+        }
+      ],
+      "sourcedNotes": [
+        {
+          "id": "the-protein-source-grand-canyon-menu-not-a-kitchen-fat",
+          "kind": "menu-item",
+          "text": "The official menu lists breakfast plates, acai bowls, bison, salmon, turkey, and vegan burgers, and bowls. The official menu does not publish a kitchen cooking-fat or fryer-oil list.",
+          "fats": [],
+          "sourceUrl": "https://theproteinsource.kitchen/food-menu",
+          "accessed": "2026-12-23"
+        }
+      ],
+      "sources": [
+        {
+          "title": "The Protein Source",
+          "url": "https://theproteinsource.kitchen/",
+          "accessed": "2026-12-23",
+          "note": "Official website. Hours copied here: Mon–Sat 9:00 AM – 9:30 PM; Sun 9:00 AM – 8:00 PM. Founded in 2013, healthy kitchen and juice bar in Las Vegas focused on fresh ingredients, all-natural dishes, and balanced meals."
+        },
+        {
+          "title": "The Protein Source food menu",
+          "url": "https://theproteinsource.kitchen/food-menu",
+          "accessed": "2026-12-23",
+          "note": "Published menu with the breakfast plates, acai bowls, burgers, poke bowl, and fruit salad copied here. The official menu does not publish a kitchen cooking-fat or fryer-oil list."
+        },
+        {
+          "title": "U.S. Census Bureau address point",
+          "url": "https://geocoding.geo.census.gov/geocoder/locations/onelineaddress?address=4220%20South%20Grand%20Canyon%20Drive,%20Las%20Vegas,%20NV%2089147&benchmark=Public_AR_Current&format=json",
+          "accessed": "2026-12-23",
+          "note": "Public address point for 4220 S GRAND CANYON DR, LAS VEGAS, NV, 89147."
+        }
+      ]
+    },
+    {
+      "id": "salad-and-go-fort-apache",
+      "name": "Salad and Go, Fort Apache & Hacienda",
+      "kind": "restaurant",
+      "city": "Las Vegas",
+      "address": "5275 South Fort Apache Road, Las Vegas, NV 89148",
+      "lat": 36.093042,
+      "lng": -115.297427,
+      "phone": "866-724-0926",
+      "website": "https://www.saladandgo.com/locations/ft-apache-hacienda/",
+      "hoursNote": "Copied from the official Fort Apache & Hacienda page on December 23, 2026: Mon–Fri 6:30 AM – 9:00 PM; Sat–Sun 7:00 AM – 9:00 PM (breakfast weekdays until 10:30 AM, weekends until 11:00 AM). Hours change.",
+      "coordinateNote": "The pin is the U.S. Census Bureau public address point for 5275 S FORT APACHE RD, LAS VEGAS, NV, 89148. The pin is that address point, not a surveyed door.",
+      "summary": "Drive-thru and pick-up healthy fast-food spot serving made-to-order salads, wraps, breakfast burritos, and drinks with house-made dressings. Official menu page does not publish a kitchen cooking-fat or dressing-oil list.",
+      "offerings": [
+        {
+          "name": "Arcadia Salad",
+          "basis": "official-menu",
+          "note": "Listed on the official menu: Apples, goat cheese, crispy onions, dried cranberries, candied pecans, mixed greens, and choice of protein (roasted chicken, buffalo chicken, tofu, or steak). The line does not name a cooking fat.",
+          "sourceUrl": "https://www.saladandgo.com/menu/"
+        },
+        {
+          "name": "Mediterranean Salad",
+          "basis": "official-menu",
+          "note": "Listed on the official menu: Marinated chickpeas, pickled red onions, cucumbers, Kalamata olives, feta cheese, romaine, and choice of protein. The line does not name a cooking fat.",
+          "sourceUrl": "https://www.saladandgo.com/menu/"
+        },
+        {
+          "name": "Fajita Salad",
+          "basis": "official-menu",
+          "note": "Listed on the official menu: Avocado, poblano peppers, red peppers, black beans, pico de gallo, pepper jack cheese, romaine, paired with Jalapeno Ranch Dressing. The line does not name a cooking fat.",
+          "sourceUrl": "https://www.saladandgo.com/menu/"
+        },
+        {
+          "name": "Cobb Salad",
+          "basis": "official-menu",
+          "note": "Listed on the official menu: Hard boiled egg, bacon, avocado, tomatoes, blue cheese crumbles, romaine, mixed greens, chicken or tofu, paired with Creamy Blue Cheese or Ranch Dressing. The line does not name a cooking fat.",
+          "sourceUrl": "https://www.saladandgo.com/menu/"
+        },
+        {
+          "name": "Caesar Salad",
+          "basis": "official-menu",
+          "note": "Listed on the official menu: Parmesan cheese, croutons, romaine, chicken or tofu, paired with Caesar Dressing. The line does not name a cooking fat.",
+          "sourceUrl": "https://www.saladandgo.com/menu/"
+        },
+        {
+          "name": "BBQ Ranch Salad",
+          "basis": "official-menu",
+          "note": "Listed on the official menu: Corn, black beans, pico de gallo, avocado, tortilla strips, pepper jack cheese, romaine, mixed greens, chicken or tofu, paired with BBQ Ranch Dressing. The line does not name a cooking fat.",
+          "sourceUrl": "https://www.saladandgo.com/menu/"
+        },
+        {
+          "name": "Roasted Autumn Salad",
+          "basis": "official-menu",
+          "note": "Listed on the official menu: Sweet potatoes, Brussels sprouts, candied pecans, dried cranberries, shaved Parmesan cheese, romaine, chicken or tofu, paired with Balsamic Vinaigrette. The line does not name a cooking fat.",
+          "sourceUrl": "https://www.saladandgo.com/menu/"
+        },
+        {
+          "name": "Buffalo Chicken Salad",
+          "basis": "official-menu",
+          "note": "Listed on the official menu: Carrots, celery, jalapenos, tomatoes, croutons, romaine, buffalo chicken, paired with Creamy Blue Cheese Dressing. The line does not name a cooking fat.",
+          "sourceUrl": "https://www.saladandgo.com/menu/"
+        },
+        {
+          "name": "Elote Salad",
+          "basis": "official-menu",
+          "note": "Listed on the official menu: Roasted corn, pepitas, fresh-sliced jalapeños, cornbread croutons, cotija cheese, Tajin-sprinkle, romaine, choice of protein, paired with Elote Dressing. The line does not name a cooking fat.",
+          "sourceUrl": "https://www.saladandgo.com/menu/"
+        }
+      ],
+      "sourcedNotes": [
+        {
+          "id": "salad-and-go-fort-apache-menu-not-a-kitchen-fat",
+          "kind": "menu-item",
+          "text": "The official menu lists made-to-order salads, wraps, breakfast burritos, and drinks with house-made dressings. The official menu page does not publish a kitchen cooking-fat or dressing-oil list.",
+          "fats": [],
+          "sourceUrl": "https://www.saladandgo.com/menu/",
+          "accessed": "2026-12-23"
+        }
+      ],
+      "sources": [
+        {
+          "title": "Salad and Go Fort Apache & Hacienda",
+          "url": "https://www.saladandgo.com/locations/ft-apache-hacienda/",
+          "accessed": "2026-12-23",
+          "note": "Official Fort Apache & Hacienda page. Hours copied here: Mon–Fri 6:30 AM – 9:00 PM; Sat–Sun 7:00 AM – 9:00 PM (breakfast weekdays until 10:30 AM, weekends until 11:00 AM). Drive-thru and pick-up healthy fast-food spot serving made-to-order salads, wraps, breakfast burritos, and drinks with house-made dressings."
+        },
+        {
+          "title": "Salad and Go menu",
+          "url": "https://www.saladandgo.com/menu/",
+          "accessed": "2026-12-23",
+          "note": "Published menu with the salads copied here. The official menu page does not publish a kitchen cooking-fat or dressing-oil list."
+        },
+        {
+          "title": "U.S. Census Bureau address point",
+          "url": "https://geocoding.geo.census.gov/geocoder/locations/onelineaddress?address=5275%20South%20Fort%20Apache%20Road,%20Las%20Vegas,%20NV%2089148&benchmark=Public_AR_Current&format=json",
+          "accessed": "2026-12-23",
+          "note": "Public address point for 5275 S FORT APACHE RD, LAS VEGAS, NV, 89148."
+        }
+      ]
+    },
+    {
+      "id": "bootlegger-italian-bistro",
+      "name": "The Bootlegger Italian Bistro",
+      "kind": "restaurant",
+      "city": "Las Vegas",
+      "address": "7700 Las Vegas Blvd S, Las Vegas, NV 89123",
+      "lat": 36.04958,
+      "lng": -115.172268,
+      "phone": "702-736-4939",
+      "website": "https://www.bootleggerlasvegas.com/",
+      "hoursNote": "Check https://www.bootleggerlasvegas.com/ before going; hours are not printed on the official homepage or dinner menu page (accessed December 23, 2026).",
+      "coordinateNote": "The pin is the U.S. Census Bureau public address point for 7700 LAS VEGAS BLVD S, LAS VEGAS, NV, 89123. The pin is that address point, not a surveyed door.",
+      "summary": "Iconic four-generation family-run Las Vegas Italian bistro serving Chef Maria's recipes (poultry, pizza, pasta, seafood, steaks, veal, plus vegan and vegetarian options) since 1949. Take-out phone also listed as (702) 736-7080. Several vegetable and salad lines on the dinner menu name olive oil and scampi/mushroom lines name herb butter, while fried items and overall kitchen/fryer cooking fats are not published.",
+      "offerings": [
+        {
+          "name": "Fresh Grilled Vegetables",
+          "basis": "official-menu",
+          "note": "Listed on the official dinner menu: Grilled Zucchini, Broccoli, Portabella Mushrooms & Peppers with Olive Oil & Garlic (Gluten free, Vegetarian, Vegan). The line names Olive Oil. That is one dish, not a claim about the kitchen.",
+          "sourceUrl": "https://www.bootleggerlasvegas.com/menu?menu=dinner"
+        },
+        {
+          "name": "Mozzarella Caprese",
+          "basis": "official-menu",
+          "note": "Listed on the official dinner menu: Fresh Tomatoes, Fresh Mozzarella, Shaved Red Onion & Fresh Basil with Balsamic Reduction & Olive Oil (Gluten free). The line names Olive Oil. That is one dish, not a claim about the kitchen.",
+          "sourceUrl": "https://www.bootleggerlasvegas.com/menu?menu=dinner"
+        },
+        {
+          "name": "Fresh Italian Zucchini",
+          "basis": "official-menu",
+          "note": "Listed on the official dinner menu: Sautéed with Olive Oil, Garlic & Herbs (Gluten free, Vegan). The line names Olive Oil. That is one dish, not a claim about the kitchen.",
+          "sourceUrl": "https://www.bootleggerlasvegas.com/menu?menu=dinner"
+        },
+        {
+          "name": "Fresh Spinach Aglio e Olio",
+          "basis": "official-menu",
+          "note": "Listed on the official dinner menu: Sautéed in Olive Oil & Garlic (Gluten free, Vegan). The line names Olive Oil. That is one dish, not a claim about the kitchen.",
+          "sourceUrl": "https://www.bootleggerlasvegas.com/menu?menu=dinner"
+        },
+        {
+          "name": "Zuppa di Minestrone (Bowl)",
+          "basis": "official-menu",
+          "note": "Listed on the official menu: Chef Maria's recipe with Fresh Vegetables, House-Made Sausage, White Beans & Pasta. The line does not name a cooking fat.",
+          "sourceUrl": "https://www.bootleggerlasvegas.com/menu?menu=dinner"
+        },
+        {
+          "name": "Funghi di Maria",
+          "basis": "official-menu",
+          "note": "Listed on the official dinner menu: Fresh Mushroom Caps Filled with House-Made Sausage Broiled in Herb Butter Cream Sauce. The line names Herb Butter. That is one dish, not a claim about the kitchen.",
+          "sourceUrl": "https://www.bootleggerlasvegas.com/menu?menu=dinner"
+        },
+        {
+          "name": "Prawns Scampi Linguine",
+          "basis": "official-menu",
+          "note": "Listed on the official dinner menu: Jumbo Prawns Sautéed with Garlic, White Wine & Chef Maria's Herb Butter over Linguini. The line names Herb Butter. That is one dish, not a claim about the kitchen.",
+          "sourceUrl": "https://www.bootleggerlasvegas.com/menu?menu=dinner"
+        },
+        {
+          "name": "Lasagna \"House Specialty\"",
+          "basis": "official-menu",
+          "note": "Listed on the official menu: Chef Maria's Classic Baked Lasagna with Meat Sauce. The line does not name a cooking fat.",
+          "sourceUrl": "https://www.bootleggerlasvegas.com/menu?menu=dinner"
+        },
+        {
+          "name": "Linguine alla Vongole",
+          "basis": "official-menu",
+          "note": "Listed on the official menu: Whole & Baby Clams Sautéed in Wine & Served in Chef Maria's Red or White Sauce over Linguine. The line does not name a cooking fat.",
+          "sourceUrl": "https://www.bootleggerlasvegas.com/menu?menu=dinner"
+        },
+        {
+          "name": "Calamari Fritti",
+          "basis": "official-menu",
+          "note": "Listed on the official dinner menu: Marinated, Lightly Breaded, Flash Fried & Served with Chef Maria's Marinara Sauce. The line does not name a frying oil.",
+          "sourceUrl": "https://www.bootleggerlasvegas.com/menu?menu=dinner"
+        }
+      ],
+      "sourcedNotes": [
+        {
+          "id": "bootlegger-italian-bistro-menu-not-a-kitchen-fat",
+          "kind": "menu-item",
+          "text": "The official dinner menu publishes Chef Maria's recipes with dish descriptions. Individual dishes name fats such as Olive Oil on Fresh Grilled Vegetables, Mozzarella Caprese, Fresh Italian Zucchini, and Fresh Spinach Aglio e Olio, and Herb Butter on Funghi di Maria and Prawns Scampi Linguine. Those are single-dish notes. Calamari Fritti is listed as flash fried and the fryer oil is not stated. The site does not publish a full kitchen cooking-fat or fryer-oil list.",
+          "fats": [],
+          "sourceUrl": "https://www.bootleggerlasvegas.com/menu?menu=dinner",
+          "accessed": "2026-12-23"
+        }
+      ],
+      "sources": [
+        {
+          "title": "The Bootlegger Italian Bistro",
+          "url": "https://www.bootleggerlasvegas.com/",
+          "accessed": "2026-12-23",
+          "note": "Official homepage. Iconic four-generation family-run Las Vegas Italian bistro serving Chef Maria's recipes since 1949. Hours are not printed on the official homepage (accessed December 23, 2026). Take-out phone also listed as (702) 736-7080."
+        },
+        {
+          "title": "The Bootlegger Italian Bistro dinner menu",
+          "url": "https://www.bootleggerlasvegas.com/menu?menu=dinner",
+          "accessed": "2026-12-23",
+          "note": "Published dinner menu with dish descriptions, including lines that name Olive Oil and Herb Butter on specific dishes. Hours are not printed on the dinner menu page (accessed December 23, 2026)."
+        },
+        {
+          "title": "U.S. Census Bureau address point",
+          "url": "https://geocoding.geo.census.gov/geocoder/locations/onelineaddress?address=7700%20Las%20Vegas%20Blvd%20S,%20Las%20Vegas,%20NV%2089123&benchmark=Public_AR_Current&format=json",
+          "accessed": "2026-12-23",
+          "note": "Public address point for 7700 LAS VEGAS BLVD S, LAS VEGAS, NV, 89123."
+        }
+      ]
+    },
+    {
+      "id": "juans-flaming-fajitas-henderson",
+      "name": "Juan's Flaming Fajitas & Cantina, Henderson",
+      "kind": "restaurant",
+      "city": "Henderson",
+      "address": "16 S Water St, Henderson, NV 89015",
+      "lat": 36.035794,
+      "lng": -114.986257,
+      "phone": "702-476-4647",
+      "website": "https://juansflamingfajitas.com/locations",
+      "hoursNote": "Official locations page (accessed December 23, 2026) lists Happy Hour daily 3:00 PM – 6:00 PM and notes all locations are closed Christmas Eve & Christmas Day; check the site for full dining hours.",
+      "coordinateNote": "The pin is the U.S. Census Bureau public address point for 16 S WATER ST, HENDERSON, NV, 89015. The pin is that address point, not a surveyed door.",
+      "summary": "Well-known local Las Vegas valley and Water Street Henderson Mexican restaurant known for signature sizzling fajitas, traditional Mexican entrees, and handmade tortillas. Official menu notes refried beans are vegetarian friendly (bean dip is not) and does not publish a kitchen cooking-fat or fryer-oil list.",
+      "offerings": [
+        {
+          "name": "Fajitas for One",
+          "basis": "official-menu",
+          "note": "Listed on the official menu: Sizzling skillet with grilled onions and mixed bell peppers (Chicken, Pork, Steak, Basa Fillet, or Shrimp), served with sopa de fideo, rice & beans or steamed vegetables, pico de gallo, sour cream, guacamole, and handmade tortillas. The line does not name a cooking fat.",
+          "sourceUrl": "https://juansflamingfajitas.com/menu"
+        },
+        {
+          "name": "Combo Fajitas for Two",
+          "basis": "official-menu",
+          "note": "Listed on the official menu: Sizzling skillet for two with up to two proteins (Chicken, Pork, Steak, or Shrimp), grilled onions, and mixed bell peppers. The line does not name a cooking fat.",
+          "sourceUrl": "https://juansflamingfajitas.com/menu"
+        },
+        {
+          "name": "Fresh Guacamole",
+          "basis": "official-menu",
+          "note": "Listed on the official menu: Made fresh with ripe avocados, diced tomatoes, onions, cilantro, and lime (also available table-side). The line does not name a cooking fat.",
+          "sourceUrl": "https://juansflamingfajitas.com/menu"
+        },
+        {
+          "name": "Queso Fundido",
+          "basis": "official-menu",
+          "note": "Listed on the official menu: Sizzling skillet with mixed Monterey and cheddar cheese, pico de gallo, salsa española, and salsa tomatillo. The line does not name a cooking fat.",
+          "sourceUrl": "https://juansflamingfajitas.com/menu"
+        },
+        {
+          "name": "Quesadilla",
+          "basis": "official-menu",
+          "note": "Listed on the official menu: Handmade corn or flour tortilla filled with mixed Monterey and cheddar cheese (optional shredded chicken, beef, carnitas, pollo asado, carne asada, or shrimp & scallops). The line does not name a cooking fat.",
+          "sourceUrl": "https://juansflamingfajitas.com/menu"
+        },
+        {
+          "name": "Elotes",
+          "basis": "official-menu",
+          "note": "Listed on the official menu: Two pieces of grilled corn on the cob with creamy butter and mayo, tajín, and cotija cheese. The line names butter. That is one dish, not a claim about the kitchen.",
+          "sourceUrl": "https://juansflamingfajitas.com/menu"
+        },
+        {
+          "name": "Birria Taquitos",
+          "basis": "official-menu",
+          "note": "Listed on the official menu: Four crispy, rolled corn tortillas stuffed with Birria-style shredded beef, melted Monterey cheese, onions, and cilantro, served with consommé. The line does not name a frying oil.",
+          "sourceUrl": "https://juansflamingfajitas.com/menu"
+        },
+        {
+          "name": "Taquitos Rancheritos",
+          "basis": "official-menu",
+          "note": "Listed on the official menu: Four crispy rolled tortillas filled with pollo asado or carne asada, topped with salsa casera, onions, cilantro, and queso fresco. The line does not name a frying oil.",
+          "sourceUrl": "https://juansflamingfajitas.com/menu"
+        },
+        {
+          "name": "Shrimp Ceviche",
+          "basis": "official-menu",
+          "note": "Listed on the official menu: Diced shrimp, cucumbers, avocados, and pico de gallo tossed in citrusy lime juice. The line does not name a cooking fat.",
+          "sourceUrl": "https://juansflamingfajitas.com/menu"
+        },
+        {
+          "name": "Nachos",
+          "basis": "official-menu",
+          "note": "Listed on the official menu: Crisp corn chips layered with refried beans, melted cheeses, and shredded chicken, beef, or ground beef. The line does not name a cooking fat.",
+          "sourceUrl": "https://juansflamingfajitas.com/menu"
+        }
+      ],
+      "sourcedNotes": [
+        {
+          "id": "juans-flaming-fajitas-henderson-menu-not-a-kitchen-fat",
+          "kind": "menu-item",
+          "text": "The official menu lists signature sizzling fajitas, traditional Mexican entrees, and handmade tortillas. The official menu notes refried beans are vegetarian friendly (bean dip is not). Elotes names creamy butter on that dish. That is a single-dish note. The menu does not publish a kitchen cooking-fat or fryer-oil list.",
+          "fats": [],
+          "sourceUrl": "https://juansflamingfajitas.com/menu",
+          "accessed": "2026-12-23"
+        }
+      ],
+      "sources": [
+        {
+          "title": "Juan's Flaming Fajitas locations",
+          "url": "https://juansflamingfajitas.com/locations",
+          "accessed": "2026-12-23",
+          "note": "Official locations page. Lists Happy Hour daily 3:00 PM – 6:00 PM and notes all locations are closed Christmas Eve & Christmas Day. Check the site for full dining hours."
+        },
+        {
+          "title": "Juan's Flaming Fajitas menu",
+          "url": "https://juansflamingfajitas.com/menu",
+          "accessed": "2026-12-23",
+          "note": "Published menu with dish descriptions for the fajitas, guacamole, queso, quesadilla, elotes, taquitos, ceviche, and nachos copied here. Notes refried beans are vegetarian friendly (bean dip is not). Does not publish a kitchen cooking-fat or fryer-oil list."
+        },
+        {
+          "title": "U.S. Census Bureau address point",
+          "url": "https://geocoding.geo.census.gov/geocoder/locations/onelineaddress?address=16%20S%20Water%20St,%20Henderson,%20NV%2089015&benchmark=Public_AR_Current&format=json",
+          "accessed": "2026-12-23",
+          "note": "Public address point for 16 S WATER ST, HENDERSON, NV, 89015."
         }
       ]
     }

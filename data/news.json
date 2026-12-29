@@ -5,6 +5,51 @@
   "editorial": "Dial down FDA recall items unless they clearly affect people using this app, for example a product sold in Nevada or a nationally relevant clean-living product. Prefer clean-product launches, studies, and clean-living policy news.",
   "reports": [
     {
+      "id": "2026-12-29",
+      "date": "2026-12-29",
+      "timezone": "America/Los_Angeles",
+      "title": "Tuesday, December 29, 2026",
+      "dek": "On The Border is launching organic-corn tortilla chips with no seed oils, Like Air puffcorn heads into more stores for January, a global diet study ranks too little fruit as a bigger health drag than too much salt, and a new presidential memo speeds up federal safety reviews of glyphosate and three other farm chemicals.",
+      "items": [
+        {
+          "id": "on-the-border-simply-select-organic-no-seed-oils",
+          "category": "launch",
+          "headline": "On The Border Simply Select: organic corn flour tortilla chips with no seed oils",
+          "summary": "Utz Brands announced On The Border Simply Select, a new tortilla chip line made with organic corn flour and no seed oils. It comes in three shapes (Café Style, Tortilla Strips, and Tortilla Rounds) and is due in grocery stores and mass retailers nationwide starting in February 2027. Utz hasn’t said which cooking oil it uses, so check the label when it lands.",
+          "sourceName": "PotatoPro (from Utz Brands)",
+          "sourceUrl": "https://www.potatopro.com/news/2026/utz-brands-introduces-border-simply-select-tortilla-chips-made-organic-corn-flour",
+          "sourceDate": "2026-12-21"
+        },
+        {
+          "id": "like-air-puffcorn-january-distribution-2027",
+          "category": "launch",
+          "headline": "Like Air puffcorn and drizzled rice cakes expand for January",
+          "summary": "Like Air says its Puffcorn (made with non-GMO corn, gluten-free) and Drizzled Rice Cakes are now in more than 15,000 U.S. stores. In January they’ll be on promotion and display at retailers including Kroger (Smith’s parent in Nevada), Sprouts, and others, and its rice cake variety pack is reaching more Costco regions. Scan it to see how the full ingredient list scores.",
+          "sourceName": "FoodInfoTech",
+          "sourceUrl": "https://www.foodinfotech.com/like-air-expands-distribution-ahead-of-new-year-snacking-season/",
+          "sourceDate": "2026-12-28"
+        },
+        {
+          "id": "gbd-2023-low-fruit-diet-risk",
+          "category": "study",
+          "headline": "Global Burden of Disease study: too little fruit costs the most healthy years",
+          "summary": "A Global Burden of Disease 2023 analysis of adults 25 and older in 204 countries estimated that unhealthy diets were linked to about 7.34 million deaths in 2023. Eating too little fruit cost the most healthy life years, ahead of eating too much sodium and too few whole grains. Fewer than 1% of adults reached the fruit level the researchers set as best (345 g a day). These are modeled estimates, not counted deaths.",
+          "sourceName": "Health Chosun",
+          "sourceUrl": "https://health.chosun.com/english/site/data/html_dir/2026/12/28/2026122800324.html",
+          "sourceDate": "2026-12-28"
+        },
+        {
+          "id": "trump-memo-expedites-glyphosate-pesticide-reviews",
+          "category": "policy",
+          "headline": "Presidential memo speeds EPA reviews of glyphosate, atrazine, paraquat, and chlorpyrifos",
+          "summary": "A presidential memo signed December 23 tells the EPA to finish safety reviews of glyphosate, atrazine, paraquat, and chlorpyrifos by the end of the current term in January 2029, working with HHS on the human health evidence. The newly signed farm bill had given the EPA five more years for those reviews. Leaders of the MAHA movement had pushed back on that extension.",
+          "sourceName": "Agri-Pulse",
+          "sourceUrl": "https://www.agri-pulse.com/articles/25699-trump-memo-seesks-quicker-reviews-of-four-pesticides-including-glyphosate",
+          "sourceDate": "2026-12-28"
+        }
+      ]
+    },
+    {
       "id": "2026-12-23",
       "date": "2026-12-23",
       "timezone": "America/Los_Angeles",

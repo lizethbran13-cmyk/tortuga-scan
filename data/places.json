@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated": "2026-12-23",
+  "updated": "2026-12-29",
   "area": {
     "name": "Las Vegas and Henderson, Nevada",
     "center": [-115.14, 36.08],
@@ -11581,6 +11581,510 @@
           "url": "https://geocoding.geo.census.gov/geocoder/locations/onelineaddress?address=16%20S%20Water%20St,%20Henderson,%20NV%2089015&benchmark=Public_AR_Current&format=json",
           "accessed": "2026-12-23",
           "note": "Public address point for 16 S WATER ST, HENDERSON, NV, 89015."
+        }
+      ]
+    },
+    {
+      "id": "cafe-zupas-eastern",
+      "name": "Cafe Zupas, Eastern",
+      "kind": "cafe",
+      "city": "Henderson",
+      "address": "9460 South Eastern Avenue, Henderson, NV 89123",
+      "lat": 36.01755,
+      "lng": -115.118379,
+      "phone": "702-763-6415",
+      "website": "https://cafezupas.com/location/eastern",
+      "hoursNote": "Copied from the official Eastern location page on December 29, 2026: Monday–Thursday 11:00 AM–9:00 PM; Friday–Saturday 11:00 AM–10:00 PM; Sunday closed. Hours change.",
+      "coordinateNote": "The pin is the OpenStreetMap node named Zupas at 9460 South Eastern Avenue. OpenStreetMap lists the city as Las Vegas, suburb West Henderson, postcode 89123. The official Eastern page prints Henderson, NV 89123. The U.S. Census Bureau address point for 9460 S EASTERN AVE, LAS VEGAS, NV, 89123 is nearby. The pin is the named restaurant node, not a surveyed door.",
+      "summary": "Cafe Zupas at the Eastern store. The official location page gives 9460 South Eastern Avenue, Henderson, NV 89123, and the phone. The company menu names extra virgin olive oil in the tomato basil soup and brown butter in the crispy marshmallow bar. Those are single-item notes. The menu does not name one cooking fat for the cafe, so the place stays unrated.",
+      "offerings": [
+        {
+          "name": "Tomato Basil",
+          "basis": "official-menu",
+          "fats": ["olive oil"],
+          "suggest": "get",
+          "note": "Listed on the soup menu: vine ripe tomatoes, fresh basil, chopped garlic, Parmesan cheese, sautéed celery and onions, extra virgin olive oil, and spices in a creamy broth. The olive oil is named in this soup.",
+          "sourceUrl": "https://cafezupas.com/menu"
+        },
+        {
+          "name": "Crispy Marshmallow Bar",
+          "basis": "official-menu",
+          "fats": ["butter"],
+          "suggest": "get",
+          "note": "Listed on the dessert menu: crispy rice puffs mixed with marshmallow cream, brown butter, and a hint of sea salt, hand dipped in milk chocolate. The brown butter is named in this bar.",
+          "sourceUrl": "https://cafezupas.com/menu"
+        },
+        {
+          "name": "Athlete Bowl",
+          "basis": "official-menu",
+          "note": "Listed on the protein bowl menu: roasted chicken, rice, roasted broccoli, roasted sweet potatoes, and high-protein chipotle ranch. The line does not name a cooking fat.",
+          "sourceUrl": "https://cafezupas.com/menu"
+        },
+        {
+          "name": "Mediterranean Bowl",
+          "basis": "official-menu",
+          "note": "Listed on the protein bowl menu: arugula and rice, roasted chicken, grape tomatoes, sliced cucumbers, black olives, roasted cauliflower, goat cheese, crispy chickpeas, tzatziki, red pepper hummus, with lemon oregano vinaigrette. The line does not name the oil in the vinaigrette.",
+          "sourceUrl": "https://cafezupas.com/menu"
+        },
+        {
+          "name": "Nourish Bowl",
+          "basis": "official-menu",
+          "note": "Listed on the protein bowl menu: arugula and rice, roasted chicken, roasted sweet potatoes, roasted cauliflower, sliced apples, grapes, goat cheese, and pistachios with balsamic vinaigrette. The line does not name the oil in the vinaigrette.",
+          "sourceUrl": "https://cafezupas.com/menu"
+        },
+        {
+          "name": "Green Goddess Bowl",
+          "basis": "official-menu",
+          "note": "Listed on the protein bowl menu: baby butter lettuce, rice, grilled chicken, freshly grated Parmesan, edamame, sugar snap peas, sliced cucumber, and Hass avocado with green goddess dressing. The line names baby butter lettuce. It does not name a cooking fat.",
+          "sourceUrl": "https://cafezupas.com/menu"
+        },
+        {
+          "name": "Veggie Crunch",
+          "basis": "official-menu",
+          "note": "Listed on the sandwich menu: roasted sweet potatoes, sliced avocado, baby cucumber, mixed greens, Roma tomato, goat cheese, roasted red pepper hummus, and pesto spread. The line does not name a cooking fat.",
+          "sourceUrl": "https://cafezupas.com/menu"
+        },
+        {
+          "name": "Avocado Caesar Salad",
+          "basis": "official-menu",
+          "note": "Listed on the salad menu: house-chopped mixed greens, grilled chicken, Parmesan cheese, avocado, house-made croutons, and avocado Caesar dressing. The line does not name the oil in the dressing.",
+          "sourceUrl": "https://cafezupas.com/menu"
+        }
+      ],
+      "sourcedNotes": [
+        {
+          "id": "zupas-eastern-two-named-fats",
+          "kind": "menu-item",
+          "text": "The company menu names extra virgin olive oil in the tomato basil soup and brown butter in the crispy marshmallow bar. The green goddess bowl names baby butter lettuce and does not name a cooking fat. The menu does not name one cooking fat for the cafe. The Eastern location page does not print a separate Eastern dish list.",
+          "fats": [],
+          "sourceUrl": "https://cafezupas.com/menu",
+          "accessed": "2026-12-29"
+        }
+      ],
+      "sources": [
+        {
+          "title": "Cafe Zupas Eastern",
+          "url": "https://cafezupas.com/location/eastern",
+          "accessed": "2026-12-29",
+          "note": "Official Eastern location page. Address 9460 South Eastern Avenue, Henderson, NV 89123. Phone 702-763-6415. Hours Monday–Thursday 11:00 AM–9:00 PM; Friday–Saturday 11:00 AM–10:00 PM; Sunday closed. The page describes soups, salads, sandwiches, and protein bowls."
+        },
+        {
+          "title": "Cafe Zupas menu",
+          "url": "https://cafezupas.com/menu",
+          "accessed": "2026-12-29",
+          "note": "The company menu page. It does not print a separate Eastern dish list. Tomato basil soup names extra virgin olive oil. Crispy marshmallow bar names brown butter."
+        },
+        {
+          "title": "OpenStreetMap",
+          "url": "https://www.openstreetmap.org/copyright",
+          "accessed": "2026-12-29",
+          "note": "Node named Zupas at 9460 South Eastern Avenue, Las Vegas, suburb West Henderson, postcode 89123. OSM id node 5358927819."
+        },
+        {
+          "title": "U.S. Census Bureau address point",
+          "url": "https://geocoding.geo.census.gov/geocoder/locations/onelineaddress?address=9460%20South%20Eastern%20Avenue,%20Henderson,%20NV%2089123&benchmark=Public_AR_Current&format=json",
+          "accessed": "2026-12-29",
+          "note": "Public address point for 9460 S EASTERN AVE, LAS VEGAS, NV, 89123."
+        }
+      ]
+    },
+    {
+      "id": "jamba-fashion-show",
+      "name": "Jamba, Fashion Show Mall",
+      "kind": "cafe",
+      "city": "Las Vegas",
+      "address": "3200 Las Vegas Blvd, Las Vegas, NV 89109",
+      "lat": 36.1272658,
+      "lng": -115.1702729,
+      "phone": "702-691-2760",
+      "website": "https://locations.jamba.com/nv/las-vegas/3200-las-vegas-blvd",
+      "hoursNote": "The official Fashion Show Mall location page, read on December 29, 2026, does not print hours. Hours change.",
+      "coordinateNote": "The pin is the OpenStreetMap way named Jamba at 3200 South Las Vegas Boulevard, Las Vegas, postcode 89109. The official location page lists Fashion Show Mall at that street address and does not print a suite. The pin is that named cafe, not a surveyed door.",
+      "summary": "Jamba at Fashion Show Mall. The official location page gives 3200 Las Vegas Blvd, Las Vegas, NV 89109, and the phone. The company smoothie, bowl, and juice menus name fruit, granola, juice, and waffle items. Those pages do not name a cooking fat, so the place stays unrated.",
+      "offerings": [
+        {
+          "name": "Mango-A-Go-Go",
+          "basis": "official-menu",
+          "note": "Named on the official smoothie menu and on the Fashion Show location page as a mango and pineapple smoothie. The line does not name a cooking fat.",
+          "sourceUrl": "https://www.jamba.com/menu/smoothies"
+        },
+        {
+          "name": "Acai Primo",
+          "basis": "official-menu",
+          "note": "Named on the official bowls menu and on the Fashion Show location page as an acai bowl topped with strawberries, blueberries, banana, and granola. The line does not name a cooking fat.",
+          "sourceUrl": "https://www.jamba.com/menu/bowls"
+        },
+        {
+          "name": "Apple 'N Greens",
+          "basis": "official-menu",
+          "note": "Named under super blends on the official smoothie menu. The line does not list ingredients or a cooking fat.",
+          "sourceUrl": "https://www.jamba.com/menu/smoothies"
+        },
+        {
+          "name": "Strawberry Surf Rider",
+          "basis": "official-menu",
+          "note": "Named under Whirl'd Famous Smoothies on the official smoothie menu. The line does not list ingredients or a cooking fat.",
+          "sourceUrl": "https://www.jamba.com/menu/smoothies"
+        },
+        {
+          "name": "PB & Banana Protein",
+          "basis": "official-menu",
+          "note": "Named on the official smoothie menu in whey and soy versions. The line does not name a cooking fat.",
+          "sourceUrl": "https://www.jamba.com/menu/smoothies"
+        },
+        {
+          "name": "Chunky Strawberry",
+          "basis": "official-menu",
+          "note": "Named on the official bowls menu. The line does not list ingredients or a cooking fat.",
+          "sourceUrl": "https://www.jamba.com/menu/bowls"
+        },
+        {
+          "name": "Purely Orange",
+          "basis": "official-menu",
+          "note": "Named on the official fresh juice menu. The line does not name a cooking fat.",
+          "sourceUrl": "https://www.jamba.com/menu/fresh-juice"
+        },
+        {
+          "name": "Orange Carrot Twist",
+          "basis": "official-menu",
+          "note": "Named on the official fresh juice menu. The line does not name a cooking fat.",
+          "sourceUrl": "https://www.jamba.com/menu/fresh-juice"
+        }
+      ],
+      "sourcedNotes": [
+        {
+          "id": "jamba-fashion-show-menu-not-a-kitchen-fat",
+          "kind": "menu-item",
+          "text": "The official smoothie, bowl, and juice menus name fruit smoothies, acai bowls, and juices. The Fashion Show location page repeats Mango-A-Go-Go and Acai Primo. Those pages do not publish a kitchen cooking-fat list.",
+          "fats": [],
+          "sourceUrl": "https://www.jamba.com/menu/smoothies",
+          "accessed": "2026-12-29"
+        }
+      ],
+      "sources": [
+        {
+          "title": "Jamba Fashion Show Mall",
+          "url": "https://locations.jamba.com/nv/las-vegas/3200-las-vegas-blvd",
+          "accessed": "2026-12-29",
+          "note": "Official Fashion Show Mall location page. Address 3200 Las Vegas Blvd, Las Vegas, NV 89109. Phone 702-691-2760. Hours are not printed on that page."
+        },
+        {
+          "title": "Jamba smoothies menu",
+          "url": "https://www.jamba.com/menu/smoothies",
+          "accessed": "2026-12-29",
+          "note": "Official smoothie menu with the smoothie names copied here. The page does not name a cooking fat."
+        },
+        {
+          "title": "Jamba bowls menu",
+          "url": "https://www.jamba.com/menu/bowls",
+          "accessed": "2026-12-29",
+          "note": "Official bowls menu with Acai Primo and Chunky Strawberry. The page does not name a cooking fat."
+        },
+        {
+          "title": "Jamba fresh juice menu",
+          "url": "https://www.jamba.com/menu/fresh-juice",
+          "accessed": "2026-12-29",
+          "note": "Official juice menu with Purely Orange and Orange Carrot Twist. The page does not name a cooking fat."
+        },
+        {
+          "title": "OpenStreetMap",
+          "url": "https://www.openstreetmap.org/copyright",
+          "accessed": "2026-12-29",
+          "note": "Way named Jamba at 3200 South Las Vegas Boulevard, Las Vegas, postcode 89109. OSM id way 1421446212."
+        }
+      ]
+    },
+    {
+      "id": "maggianos-fashion-show",
+      "name": "Maggiano's Little Italy, Fashion Show Mall",
+      "kind": "restaurant",
+      "city": "Las Vegas",
+      "address": "3200 Las Vegas Blvd S, Las Vegas, NV 89109",
+      "lat": 36.1276309,
+      "lng": -115.1686203,
+      "phone": "702-732-2550",
+      "website": "https://www.maggianos.com/locations/nevada/las-vegas/3200-las-vegas-blvd-south/",
+      "hoursNote": "The official Fashion Show Mall page, read on December 29, 2026, listed a holiday-week schedule that included Christmas Day closed. Regular weekly hours are not copied here. Hours change.",
+      "coordinateNote": "The pin is the OpenStreetMap way named Maggiano's Little Italy at Fashion Show Drive, Las Vegas, postcode 89109. The official location page gives 3200 Las Vegas Blvd S. The pin is that named restaurant, not a surveyed door.",
+      "summary": "Maggiano's Little Italy at Fashion Show Mall. The official location page gives 3200 Las Vegas Blvd S, Las Vegas, NV 89109. Carryout is listed as 702-784-8486 and reservations as 702-732-2550. The Las Vegas menu names butter on several dishes, including lemon butter sauces, herb butter, and ricotta butter. Those are single-dish notes. Fried items do not name a fryer oil, and the menu does not publish a kitchen cooking-fat list, so the place stays unrated.",
+      "offerings": [
+        {
+          "name": "Italian Meatballs",
+          "basis": "official-menu",
+          "note": "Listed on the official Las Vegas menu: housemade meatballs, marinara, house cheese. The line does not name a cooking fat.",
+          "sourceUrl": "https://www.maggianos.com/menus/3200-las-vegas-blvd-south"
+        },
+        {
+          "name": "Calamari Fritté",
+          "basis": "official-menu",
+          "note": "Listed on the official Las Vegas menu with marinara. The line does not name a frying oil.",
+          "sourceUrl": "https://www.maggianos.com/menus/3200-las-vegas-blvd-south"
+        },
+        {
+          "name": "Truffle Garlic Bread",
+          "basis": "official-menu",
+          "note": "Listed on the official Las Vegas menu: ricotta butter, Romano, mozzarella, house cheese. The line names ricotta butter. That is one dish, not a claim about the kitchen.",
+          "sourceUrl": "https://www.maggianos.com/menus/3200-las-vegas-blvd-south"
+        },
+        {
+          "name": "Mom's Lasagna",
+          "basis": "official-menu",
+          "note": "Listed on the official Las Vegas menu: beef and Italian sausage, herb-ricotta, marinara. The line does not name a cooking fat.",
+          "sourceUrl": "https://www.maggianos.com/menus/3200-las-vegas-blvd-south"
+        },
+        {
+          "name": "Spaghetti & Meatballs",
+          "basis": "official-menu",
+          "note": "Listed on the official Las Vegas menu with marinara or meat sauce. The line does not name a cooking fat.",
+          "sourceUrl": "https://www.maggianos.com/menus/3200-las-vegas-blvd-south"
+        },
+        {
+          "name": "Grilled Salmon",
+          "basis": "official-menu",
+          "note": "Listed on the official Las Vegas menu: herb butter and sautéed spinach. The line names herb butter. That is one dish, not a claim about the kitchen.",
+          "sourceUrl": "https://www.maggianos.com/menus/3200-las-vegas-blvd-south"
+        },
+        {
+          "name": "Shrimp Scampi",
+          "basis": "official-menu",
+          "note": "Listed on the official Las Vegas menu: garlic herb lemon butter and spaghetti. The line names lemon butter. That is one dish, not a claim about the kitchen.",
+          "sourceUrl": "https://www.maggianos.com/menus/3200-las-vegas-blvd-south"
+        },
+        {
+          "name": "Chicken Piccata",
+          "basis": "official-menu",
+          "note": "Listed on the official Las Vegas menu: capers, spinach, lemon butter, spaghetti aglio olio. The line names lemon butter. Aglio olio is a dish name here and does not spell out olive oil. That is one dish, not a claim about the kitchen.",
+          "sourceUrl": "https://www.maggianos.com/menus/3200-las-vegas-blvd-south"
+        },
+        {
+          "name": "Maggiano's Salad",
+          "basis": "official-menu",
+          "note": "Listed on the official Las Vegas menu: smoked bacon, avocado, red onion, blue cheese, house dressing. The line does not name the oil in the dressing.",
+          "sourceUrl": "https://www.maggianos.com/menus/3200-las-vegas-blvd-south"
+        }
+      ],
+      "sourcedNotes": [
+        {
+          "id": "maggianos-fashion-show-menu-not-a-kitchen-fat",
+          "kind": "menu-item",
+          "text": "The official Las Vegas menu names butter on Truffle Garlic Bread, Grilled Salmon, Shrimp Scampi, and Chicken Piccata. Those are single-dish notes. Calamari Fritté and Zucchini Fritté are fried and the fryer oil is not stated. The menu does not publish a kitchen cooking-fat or fryer-oil list.",
+          "fats": [],
+          "sourceUrl": "https://www.maggianos.com/menus/3200-las-vegas-blvd-south",
+          "accessed": "2026-12-29"
+        }
+      ],
+      "sources": [
+        {
+          "title": "Maggiano's Fashion Show Mall",
+          "url": "https://www.maggianos.com/locations/nevada/las-vegas/3200-las-vegas-blvd-south/",
+          "accessed": "2026-12-29",
+          "note": "Official Fashion Show Mall location page. Address 3200 Las Vegas Blvd S, Las Vegas, Nevada 89109. Carryout 702-784-8486. Reserve a table 702-732-2550. The hours block read on December 29, 2026 included Christmas Day closed, so regular hours are not copied."
+        },
+        {
+          "title": "Maggiano's Las Vegas menu",
+          "url": "https://www.maggianos.com/menus/3200-las-vegas-blvd-south",
+          "accessed": "2026-12-29",
+          "note": "Published Las Vegas menu with the dishes copied here. Several lines name butter. Fried lines do not name a fryer oil."
+        },
+        {
+          "title": "OpenStreetMap",
+          "url": "https://www.openstreetmap.org/copyright",
+          "accessed": "2026-12-29",
+          "note": "Way named Maggiano's Little Italy at Fashion Show Drive, Las Vegas, postcode 89109. OSM id way 1421675368."
+        }
+      ]
+    },
+    {
+      "id": "giada-vanderpump",
+      "name": "Giada at The Vanderpump Hotel",
+      "kind": "restaurant",
+      "city": "Las Vegas",
+      "address": "3595 Las Vegas Blvd South, Las Vegas, NV 89109",
+      "lat": 36.114934,
+      "lng": -115.1723407,
+      "phone": "702-777-3777",
+      "website": "https://www.caesars.com/vanderpump-hotel/restaurants/giada",
+      "hoursNote": "The official Giada page, read on December 29, 2026, said the restaurant closes at 2:30 PM that day. Full weekly hours are not printed on that page. Hours change.",
+      "coordinateNote": "The pin is the OpenStreetMap node named Giada at 3595 South Las Vegas Boulevard, Las Vegas, postcode 89109. The official restaurant page gives that street address. The pin is that named restaurant, not a surveyed door.",
+      "summary": "Giada at The Vanderpump Hotel. The official Caesars page gives 3595 Las Vegas Blvd South, Las Vegas, NV 89109, and the phone. The dinner and brunch menus name pastas, pizza, seafood, and brunch plates. The brunch avocado toast line names Calabrian oil. That is one dish, not a claim about the kitchen. The menus do not publish a kitchen cooking-fat list, so the place stays unrated.",
+      "offerings": [
+        {
+          "name": "Giada's Signature Lemon Spaghetti",
+          "basis": "official-menu",
+          "note": "Listed on the official dinner menu: shrimp, mascarpone cheese, lemon, and basil. The line does not name a cooking fat.",
+          "sourceUrl": "https://www.caesars.com/vanderpump-hotel/restaurants/giada/main-menu"
+        },
+        {
+          "name": "Cacio e Pepe",
+          "basis": "official-menu",
+          "note": "Listed on the official dinner menu: bucatini pasta served in a warm pecorino toscano cheese wheel. The line does not name a cooking fat.",
+          "sourceUrl": "https://www.caesars.com/vanderpump-hotel/restaurants/giada/main-menu"
+        },
+        {
+          "name": "Margherita Pizza",
+          "basis": "official-menu",
+          "note": "Listed on the official dinner menu: buffalo mozzarella, roasted tomato, torn basil. The line does not name a cooking fat.",
+          "sourceUrl": "https://www.caesars.com/vanderpump-hotel/restaurants/giada/main-menu"
+        },
+        {
+          "name": "Giada's Signature Focaccia",
+          "basis": "official-menu",
+          "note": "Listed on the official dinner menu with tableside scarpetta. The line does not name a cooking fat.",
+          "sourceUrl": "https://www.caesars.com/vanderpump-hotel/restaurants/giada/main-menu"
+        },
+        {
+          "name": "Fritto Misto",
+          "basis": "official-menu",
+          "note": "Listed on the official dinner menu: calamari, shrimp, lemon caper aioli. The line does not name a frying oil.",
+          "sourceUrl": "https://www.caesars.com/vanderpump-hotel/restaurants/giada/main-menu"
+        },
+        {
+          "name": "Mediterranean Branzino",
+          "basis": "official-menu",
+          "note": "Listed on the official dinner menu: puttanesca orzo, crispy capers. The line does not name a cooking fat.",
+          "sourceUrl": "https://www.caesars.com/vanderpump-hotel/restaurants/giada/main-menu"
+        },
+        {
+          "name": "Avocado Toast",
+          "basis": "official-menu",
+          "note": "Listed on the official brunch menu: poached eggs, mashed avocado, roasted tomato, Calabrian oil. The line names Calabrian oil and does not say olive oil. That is one dish, not a claim about the kitchen.",
+          "sourceUrl": "https://www.caesars.com/vanderpump-hotel/restaurants/giada/brunch-menu"
+        },
+        {
+          "name": "Eggs Benedict",
+          "basis": "official-menu",
+          "note": "Listed on the official brunch menu: house focaccia, poached eggs, spinach, piquillo, and avocado. The line does not name a cooking fat.",
+          "sourceUrl": "https://www.caesars.com/vanderpump-hotel/restaurants/giada/brunch-menu"
+        },
+        {
+          "name": "Giada's Breakfast Risotto",
+          "basis": "official-menu",
+          "note": "Listed on the official brunch menu: sunny side up eggs, sugar snap peas, applewood smoked bacon. The line does not name a cooking fat.",
+          "sourceUrl": "https://www.caesars.com/vanderpump-hotel/restaurants/giada/brunch-menu"
+        }
+      ],
+      "sourcedNotes": [
+        {
+          "id": "giada-vanderpump-menu-not-a-kitchen-fat",
+          "kind": "menu-item",
+          "text": "The official dinner and brunch menus publish dish descriptions. The brunch avocado toast names Calabrian oil. That is a single-dish note. Fritto Misto is listed and the frying oil is not stated. The menus do not publish a kitchen cooking-fat or fryer-oil list.",
+          "fats": [],
+          "sourceUrl": "https://www.caesars.com/vanderpump-hotel/restaurants/giada/main-menu",
+          "accessed": "2026-12-29"
+        }
+      ],
+      "sources": [
+        {
+          "title": "Giada at The Vanderpump Hotel",
+          "url": "https://www.caesars.com/vanderpump-hotel/restaurants/giada",
+          "accessed": "2026-12-29",
+          "note": "Official restaurant page. Address 3595 Las Vegas Blvd South, Las Vegas, NV 89109. Phone 702-777-3777. The page said the restaurant closes at 2:30 PM on December 29, 2026. Full weekly hours are not printed there."
+        },
+        {
+          "title": "Giada dinner menu",
+          "url": "https://www.caesars.com/vanderpump-hotel/restaurants/giada/main-menu",
+          "accessed": "2026-12-29",
+          "note": "Published dinner menu with the dishes copied here. The page does not publish a kitchen cooking-fat list."
+        },
+        {
+          "title": "Giada brunch menu",
+          "url": "https://www.caesars.com/vanderpump-hotel/restaurants/giada/brunch-menu",
+          "accessed": "2026-12-29",
+          "note": "Published brunch menu. Avocado toast names Calabrian oil. The page does not publish a kitchen cooking-fat list."
+        },
+        {
+          "title": "OpenStreetMap",
+          "url": "https://www.openstreetmap.org/copyright",
+          "accessed": "2026-12-29",
+          "note": "Node named Giada at 3595 South Las Vegas Boulevard, Las Vegas, postcode 89109. OSM id node 10696154434."
+        }
+      ]
+    },
+    {
+      "id": "in-n-out-henderson-sunset",
+      "name": "In-N-Out Burger, Henderson Sunset",
+      "kind": "restaurant",
+      "city": "Henderson",
+      "address": "1051 W. Sunset Rd., Henderson, NV 89014",
+      "lat": 36.0633002,
+      "lng": -115.0339557,
+      "website": "https://locations.in-n-out.com/150-Henderson",
+      "hoursNote": "Copied from the official Henderson location page on December 29, 2026: Sunday–Thursday 10:30 a.m.–1:00 a.m.; Friday–Saturday 10:30 a.m.–1:30 a.m. Drive-thru and dine-in seating. Hours change.",
+      "coordinateNote": "The pin is the OpenStreetMap way named In-N-Out Burger at 1051 West Sunset Road, Henderson, postcode 89014. The U.S. Census Bureau geocoder did not return a match for 1051 W. Sunset Rd., Henderson, NV 89014. A looser query matched 1051 E SUNSET RD, HENDERSON, NV, 89011, which is a different street direction and ZIP, so that point is not used. The pin is the named restaurant way, not a surveyed door.",
+      "summary": "In-N-Out Burger on West Sunset Road in Henderson. The official location page gives 1051 W. Sunset Rd., Henderson, NV 89014, and does not print a phone. The official menu says French fries are prepared in 100% sunflower oil. That is a published cooking-fat fact for the fries. The same menu does not name the fat used on the burgers.",
+      "offerings": [
+        {
+          "name": "Hamburger",
+          "basis": "official-menu",
+          "note": "Listed on the official menu with toasted buns, lettuce, tomato, onions, and spread. Beef is described as 100% American beef with no additives, fillers, or preservatives. The line does not name a cooking fat.",
+          "sourceUrl": "https://www.in-n-out.com/menu/"
+        },
+        {
+          "name": "Cheeseburger",
+          "basis": "official-menu",
+          "note": "Listed on the official menu with a cheese slice. The line does not name a cooking fat.",
+          "sourceUrl": "https://www.in-n-out.com/menu/"
+        },
+        {
+          "name": "Double-Double",
+          "basis": "official-menu",
+          "note": "Listed on the official menu with two beef patties and two cheese slices. The line does not name a cooking fat.",
+          "sourceUrl": "https://www.in-n-out.com/menu/"
+        },
+        {
+          "name": "French Fries",
+          "basis": "official-menu",
+          "fats": ["sunflower oil"],
+          "note": "Listed on the official menu: fresh, hand-cut potatoes prepared in 100% sunflower oil. The line names sunflower oil.",
+          "sourceUrl": "https://www.in-n-out.com/menu/"
+        },
+        {
+          "name": "Chocolate shake",
+          "basis": "official-menu",
+          "note": "Listed on the official menu as a chocolate shake made with real ice cream. The line does not name a cooking fat.",
+          "sourceUrl": "https://www.in-n-out.com/menu/"
+        },
+        {
+          "name": "Strawberry shake",
+          "basis": "official-menu",
+          "note": "Listed on the official menu as a strawberry shake made with real ice cream. The line does not name a cooking fat.",
+          "sourceUrl": "https://www.in-n-out.com/menu/"
+        },
+        {
+          "name": "Vanilla shake",
+          "basis": "official-menu",
+          "note": "Listed on the official menu as a vanilla shake made with real ice cream. The line does not name a cooking fat.",
+          "sourceUrl": "https://www.in-n-out.com/menu/"
+        }
+      ],
+      "sourcedNotes": [
+        {
+          "id": "in-n-out-henderson-sunflower-fries",
+          "kind": "cooking-fat",
+          "text": "The official In-N-Out menu says French fries are fresh, hand-cut potatoes prepared in 100% sunflower oil. The same menu describes the burgers, spread, and shakes and does not name the cooking fat used on the patties.",
+          "fats": ["sunflower oil"],
+          "sourceUrl": "https://www.in-n-out.com/menu/",
+          "accessed": "2026-12-29"
+        }
+      ],
+      "sources": [
+        {
+          "title": "In-N-Out Burger Henderson, 1051 W. Sunset Rd.",
+          "url": "https://locations.in-n-out.com/150-Henderson",
+          "accessed": "2026-12-29",
+          "note": "Official location page. Address Henderson NV - 1051 W. Sunset Rd., 89014. Drive-thru and dine-in. Hours Sunday–Thursday 10:30 a.m.–1:00 a.m.; Friday–Saturday 10:30 a.m.–1:30 a.m. The page does not print a phone."
+        },
+        {
+          "title": "In-N-Out Burger menu",
+          "url": "https://www.in-n-out.com/menu/",
+          "accessed": "2026-12-29",
+          "note": "Official menu. French fries are described as prepared in 100% sunflower oil. Burgers, shakes, and drinks are listed. The burger lines do not name a cooking fat."
+        },
+        {
+          "title": "OpenStreetMap",
+          "url": "https://www.openstreetmap.org/copyright",
+          "accessed": "2026-12-29",
+          "note": "Way named In-N-Out Burger at 1051 West Sunset Road, Henderson, postcode 89014. OSM id way 461571637."
         }
       ]
     }

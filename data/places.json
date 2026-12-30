@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated": "2026-12-29",
+  "updated": "2026-12-30",
   "area": {
     "name": "Las Vegas and Henderson, Nevada",
     "center": [-115.14, 36.08],
@@ -12085,6 +12085,466 @@
           "url": "https://www.openstreetmap.org/copyright",
           "accessed": "2026-12-29",
           "note": "Way named In-N-Out Burger at 1051 West Sunset Road, Henderson, postcode 89014. OSM id way 461571637."
+        }
+      ]
+    },
+    {
+      "id": "rawbry-south-rainbow",
+      "name": "RAWBRY Juice Bar, Acai and Cafe",
+      "kind": "cafe",
+      "city": "Las Vegas",
+      "address": "7920 S Rainbow Blvd Suite 100, Las Vegas, NV 89139",
+      "lat": 36.044691,
+      "lng": -115.243249,
+      "phone": "702-605-1736",
+      "website": "https://www.rawbry.com/",
+      "hoursNote": "Copied from the official accessibility page on December 30, 2026: Monday–Friday 7 AM–5 PM; weekends 9 AM–7 PM. Hours change.",
+      "coordinateNote": "OpenStreetMap had no named RAWBRY feature and no address node for 7920 South Rainbow Boulevard. The pin is the U.S. Census Bureau public address point for 7920 S Rainbow Blvd, Las Vegas, NV 89139. It is not a surveyed door.",
+      "summary": "RAWBRY is a juice bar and cafe on South Rainbow Boulevard. The official site gives the address, phone, and hours, and describes cold-pressed juices, acai bowls, smoothies, toasts, and coffee. The nutrition page publishes calorie counts and ingredient lists for the superfood bases. Those base lists name sugar and gums. They are base formulas, not a kitchen cooking-fat list, so the cafe stays unrated.",
+      "offerings": [
+        {
+          "name": "The Farmacist",
+          "basis": "official-menu",
+          "note": "Listed on the official nutrition page as a 16 oz juice, 203 calories. The page describes it as a daily multi-vitamin juice and does not print a full ingredient list on that line.",
+          "sourceUrl": "https://www.rawbry.com/faqs"
+        },
+        {
+          "name": "Rawnchy Bowl",
+          "basis": "official-menu",
+          "note": "Listed on the official nutrition page as an acai bowl, 593 calories at 12 oz and 695 calories at 16 oz. The line does not print a cooking fat.",
+          "sourceUrl": "https://www.rawbry.com/faqs"
+        },
+        {
+          "name": "Avocado Toast",
+          "basis": "official-menu",
+          "note": "Listed on the official nutrition page at 327 calories. The line does not name a cooking fat or an oil.",
+          "sourceUrl": "https://www.rawbry.com/faqs"
+        },
+        {
+          "name": "Chicken Pesto Sandwich",
+          "basis": "official-menu",
+          "note": "Listed on the official nutrition page at 507 calories. The line does not name a cooking fat.",
+          "sourceUrl": "https://www.rawbry.com/faqs"
+        },
+        {
+          "name": "Pineapple Express Smoothie",
+          "basis": "official-menu",
+          "note": "Listed on the official nutrition page as a 16 oz smoothie, 286 calories. The line does not name a cooking fat.",
+          "sourceUrl": "https://www.rawbry.com/faqs"
+        },
+        {
+          "name": "Brazilian Acai base",
+          "basis": "official-menu",
+          "note": "The official nutrition page prints this base formula: filtered water, organic acai puree, sugar, tara gum, and guar gum. That is a published base list, not a cooking-fat note for the cafe.",
+          "sourceUrl": "https://www.rawbry.com/faqs"
+        }
+      ],
+      "sourcedNotes": [
+        {
+          "id": "rawbry-base-gums-not-a-kitchen-fat",
+          "kind": "quality",
+          "text": "The official nutrition page prints superfood-base ingredient lists. The Brazilian acai base lists filtered water, organic acai puree, sugar, tara gum, and guar gum. Other bases list guar gum, xanthan gum, locust bean gum, sugar, or cane sugar. Those are published base formulas. The page does not name a kitchen cooking fat or fryer oil.",
+          "fats": [],
+          "sourceUrl": "https://www.rawbry.com/faqs",
+          "accessed": "2026-12-30"
+        }
+      ],
+      "sources": [
+        {
+          "title": "RAWBRY homepage",
+          "url": "https://www.rawbry.com/",
+          "accessed": "2026-12-30",
+          "note": "Official site. Address 7920 S Rainbow Blvd Suite 100, Las Vegas NV 89139. Phone 702-605-1736. Describes acai bowls, fresh juices, smoothies, toasts, and coffee."
+        },
+        {
+          "title": "RAWBRY nutrition and FAQ",
+          "url": "https://www.rawbry.com/faqs",
+          "accessed": "2026-12-30",
+          "note": "Published calorie list and superfood-base ingredient lists. The page does not name a kitchen cooking fat."
+        },
+        {
+          "title": "RAWBRY accessibility page",
+          "url": "https://www.rawbry.com/accessibility",
+          "accessed": "2026-12-30",
+          "note": "Prints the same address and phone, and the hours copied here: Monday–Friday 7 AM–5 PM; weekends 9 AM–7 PM."
+        },
+        {
+          "title": "U.S. Census Bureau address point",
+          "url": "https://geocoding.geo.census.gov/geocoder/locations/onelineaddress?address=7920%20S%20Rainbow%20Blvd,%20Las%20Vegas,%20NV%2089139&benchmark=Public_AR_Current&format=json",
+          "accessed": "2026-12-30",
+          "note": "Public address point for 7920 S Rainbow Blvd, Las Vegas, NV 89139. OpenStreetMap had no named RAWBRY feature."
+        },
+        {
+          "title": "OpenStreetMap",
+          "url": "https://www.openstreetmap.org/copyright",
+          "accessed": "2026-12-30",
+          "note": "A Nominatim search for RAWBRY in Las Vegas returned no named feature. A reverse lookup of the census point landed on South Rainbow Boulevard, not a shop node."
+        }
+      ]
+    },
+    {
+      "id": "aspire-coffee-skye-canyon",
+      "name": "Aspire Coffee House",
+      "kind": "cafe",
+      "city": "Las Vegas",
+      "address": "10111 West Skye Canyon Park Drive, Las Vegas, NV 89166",
+      "lat": 36.313578,
+      "lng": -115.315414,
+      "phone": "702-786-0211",
+      "website": "https://aspirecoffeehouse.com/",
+      "hoursNote": "Copied from the official homepage on December 30, 2026: Monday–Wednesday 7:00am–2:00pm; Thursday–Saturday 7:00am–5pm, with happy hour 2pm–5pm; Sunday 8:00am–4:00pm. The page also said no live music until February. Hours change.",
+      "coordinateNote": "The pin is the OpenStreetMap way named Aspire Coffee House at 10111 West Skye Canyon Park Drive, Las Vegas, postcode 89166. The official homepage gives that street address. The pin is the named cafe way, not a surveyed door.",
+      "summary": "Aspire Coffee House in Skye Canyon. The official homepage gives the address, phone, and hours, and says the shop uses organic and local coffees and makes syrups in-house with no refined sugar or artificial ingredients. The food and drink menus list toasts, bowls, smoothies, and coffee. Empower Coffee and Empower Latte name vanilla ghee and MCT oil. Those are drink lines, not a kitchen cooking-fat list, so the cafe stays unrated.",
+      "offerings": [
+        {
+          "name": "Avocado Toast",
+          "basis": "official-menu",
+          "note": "Listed on the official food menu: local artisan bread, avocado, micro greens, everything but the bagel seasoning, hemp seeds, topped with scrambled or over easy egg. The line does not name a cooking fat.",
+          "sourceUrl": "https://aspirecoffeehouse.com/las-vegas-aspire-coffee-house-food-menu"
+        },
+        {
+          "name": "Acai Berry smoothie bowl",
+          "basis": "official-menu",
+          "note": "Listed on the official food menu: acai, banana, blueberries, strawberries, unsweetened vanilla almond milk, with berries, banana, gluten-free granola, almonds, coconut, and local honey or agave. The line does not name a cooking fat.",
+          "sourceUrl": "https://aspirecoffeehouse.com/las-vegas-aspire-coffee-house-food-menu"
+        },
+        {
+          "name": "Overnight Oats",
+          "basis": "official-menu",
+          "note": "Listed on the official food menu: gluten free oats, oat milk, cinnamon, agave, fruit, and coconut or almonds. The line does not name a cooking fat.",
+          "sourceUrl": "https://aspirecoffeehouse.com/las-vegas-aspire-coffee-house-food-menu"
+        },
+        {
+          "name": "Caprese Toast",
+          "basis": "official-menu",
+          "note": "Listed on the official food menu: local artisan bread, kale walnut pesto, tomato, mozzarella, balsamic drizzle, and hemp seeds. The line does not name a cooking fat.",
+          "sourceUrl": "https://aspirecoffeehouse.com/las-vegas-aspire-coffee-house-food-menu"
+        },
+        {
+          "name": "Empower Coffee",
+          "basis": "official-menu",
+          "note": "Listed on the official drink menu: coffee, vanilla ghee, MCT oil, and organic heavy cream. The line names ghee and MCT oil in this drink. That is one drink, not a claim about the kitchen.",
+          "sourceUrl": "https://aspirecoffeehouse.com/las-vegas-aspire-coffee-house-drink-menu"
+        },
+        {
+          "name": "Superfood Pour Over Coffee",
+          "basis": "official-menu",
+          "note": "Listed on the official drink menu as organic, low acid, brewed with matcha, rooibos, and chia. The line does not name a cooking fat.",
+          "sourceUrl": "https://aspirecoffeehouse.com/las-vegas-aspire-coffee-house-drink-menu"
+        }
+      ],
+      "sourcedNotes": [
+        {
+          "id": "aspire-drink-ghee-not-a-kitchen-fat",
+          "kind": "menu-item",
+          "text": "The official drink menu names vanilla ghee and MCT oil in Empower Coffee and Empower Latte. Those are single-drink notes. The homepage says syrups are made in-house with no refined sugar or artificial ingredients. The menus do not publish a kitchen cooking-fat or fryer-oil list.",
+          "fats": [],
+          "sourceUrl": "https://aspirecoffeehouse.com/las-vegas-aspire-coffee-house-drink-menu",
+          "accessed": "2026-12-30"
+        }
+      ],
+      "sources": [
+        {
+          "title": "Aspire Coffee House homepage",
+          "url": "https://aspirecoffeehouse.com/",
+          "accessed": "2026-12-30",
+          "note": "Official homepage. Address 10111 West Skye Canyon Park Drive, Las Vegas, NV 89166. Phone (702)-786-0211. Hours copied here. The page says organic and local coffees, syrups, and goodies, and that syrups are made in-house with no refined sugar or artificial ingredients."
+        },
+        {
+          "title": "Aspire Coffee House food menu",
+          "url": "https://aspirecoffeehouse.com/las-vegas-aspire-coffee-house-food-menu",
+          "accessed": "2026-12-30",
+          "note": "Published food menu with the toasts, oats, and acai bowl copied here. The page does not publish a kitchen cooking-fat list."
+        },
+        {
+          "title": "Aspire Coffee House drink menu",
+          "url": "https://aspirecoffeehouse.com/las-vegas-aspire-coffee-house-drink-menu",
+          "accessed": "2026-12-30",
+          "note": "Published drink menu. Empower Coffee and Empower Latte name vanilla ghee and MCT oil. Those are drink lines."
+        },
+        {
+          "title": "OpenStreetMap",
+          "url": "https://www.openstreetmap.org/copyright",
+          "accessed": "2026-12-30",
+          "note": "Way named Aspire Coffee House at 10111 West Skye Canyon Park Drive, Las Vegas, postcode 89166. OSM id way 1236133473. The website tag is https://www.aspirecoffeehouse.com/."
+        }
+      ]
+    },
+    {
+      "id": "raising-canes-henderson-stephanie",
+      "name": "Raising Cane's, Henderson Stephanie",
+      "kind": "restaurant",
+      "city": "Henderson",
+      "address": "110 Stephanie Street, Henderson, NV 89074",
+      "lat": 36.035115,
+      "lng": -115.04636,
+      "phone": "702-971-2388",
+      "website": "https://locations.raisingcanes.com/nv/henderson/110-stephanie-street",
+      "hoursNote": "Copied from the official Stephanie Street location page on December 30, 2026: Sunday–Saturday 9:00 AM–3:00 AM for restaurant, drive-thru, and dine-in. The page lists holiday hours for December 25, December 31, and January 1. Hours change.",
+      "coordinateNote": "The pin is the OpenStreetMap way named Raising Cane's at 110 North Stephanie Street, Henderson. The official location page prints 110 Stephanie Street, Henderson, NV 89074, and the phone matches the OSM phone tag. OSM postcode on that way is 89012, which differs from the official ZIP. The pin is the named restaurant way, not a surveyed door.",
+      "summary": "Raising Cane's on Stephanie Street in Henderson. The official location page gives the address, phone, and hours. The official menu lists chicken-finger combos, crinkle-cut fries, Cane's Sauce, Texas toast, coleslaw, and lemonade. The pages read for this catalog do not name a cooking oil or fryer fat, so the place stays unrated.",
+      "offerings": [
+        {
+          "name": "The Box Combo",
+          "basis": "official-menu",
+          "note": "Listed on the official menu: 4 chicken fingers, crinkle-cut fries, one Cane's Sauce, Texas toast, coleslaw, and a regular fountain drink or tea. The line does not name a cooking fat.",
+          "sourceUrl": "https://www.raisingcanes.com/menu/"
+        },
+        {
+          "name": "The 3 Finger Combo",
+          "basis": "official-menu",
+          "note": "Listed on the official menu: 3 chicken fingers, crinkle-cut fries, one Cane's Sauce, Texas toast, and a regular fountain drink or tea. The line does not name a cooking fat.",
+          "sourceUrl": "https://www.raisingcanes.com/menu/"
+        },
+        {
+          "name": "The Sandwich Combo",
+          "basis": "official-menu",
+          "note": "Listed on the official menu: 3 chicken fingers, Cane's Sauce, lettuce, toasted bun, crinkle-cut fries, and a regular fountain drink or tea. The line does not name a cooking fat.",
+          "sourceUrl": "https://www.raisingcanes.com/menu/"
+        },
+        {
+          "name": "Chicken Finger",
+          "basis": "official-menu",
+          "note": "Listed on the official menu at 130 calories per finger. The line does not name a cooking fat.",
+          "sourceUrl": "https://www.raisingcanes.com/menu/"
+        },
+        {
+          "name": "Crinkle-Cut Fries",
+          "basis": "official-menu",
+          "note": "Listed on the official menu at 400 calories per serving. The line does not name a fryer oil.",
+          "sourceUrl": "https://www.raisingcanes.com/menu/"
+        },
+        {
+          "name": "Lemonade",
+          "basis": "official-menu",
+          "note": "Listed on the official menu as freshly squeezed daily, 290 calories per 22 fl. oz. The line does not name a cooking fat.",
+          "sourceUrl": "https://www.raisingcanes.com/menu/"
+        }
+      ],
+      "sourcedNotes": [
+        {
+          "id": "raising-canes-stephanie-menu-no-oil",
+          "kind": "menu-item",
+          "text": "The official menu lists chicken fingers, crinkle-cut fries, Cane's Sauce, Texas toast, coleslaw, and lemonade. The food-preparation page says the fingers are hand-battered and cooked to order, and that lemonade is freshly squeezed. Those pages do not name a cooking oil or fryer fat.",
+          "fats": [],
+          "sourceUrl": "https://www.raisingcanes.com/menu/",
+          "accessed": "2026-12-30"
+        }
+      ],
+      "sources": [
+        {
+          "title": "Raising Cane's Stephanie Street, Henderson",
+          "url": "https://locations.raisingcanes.com/nv/henderson/110-stephanie-street",
+          "accessed": "2026-12-30",
+          "note": "Official location page. Address 110 Stephanie Street, Henderson, NV 89074. Phone (702) 971-2388. Hours Sunday–Saturday 9:00 AM–3:00 AM. Drive-thru, curbside pickup, and late night."
+        },
+        {
+          "title": "Raising Cane's menu",
+          "url": "https://www.raisingcanes.com/menu/",
+          "accessed": "2026-12-30",
+          "note": "Official menu with the combos and sides copied here. The page does not name a cooking oil."
+        },
+        {
+          "title": "Raising Cane's food preparation",
+          "url": "https://raisingcanes.com/food-preparation/",
+          "accessed": "2026-12-30",
+          "note": "Official food-preparation page. Says chicken fingers are hand-battered and cooked to order, and that lemonade is freshly squeezed. It does not name a cooking oil."
+        },
+        {
+          "title": "OpenStreetMap",
+          "url": "https://www.openstreetmap.org/copyright",
+          "accessed": "2026-12-30",
+          "note": "Way named Raising Cane's at 110 North Stephanie Street, Henderson. OSM id way 675282020. Phone tag +1-702-971-2388. OSM postcode 89012 differs from the official ZIP 89074. OSM opening hours were not copied."
+        }
+      ]
+    },
+    {
+      "id": "five-guys-grand-canal",
+      "name": "Five Guys, Grand Canal Shoppes",
+      "kind": "restaurant",
+      "city": "Las Vegas",
+      "address": "3377 South Las Vegas Boulevard, Las Vegas, NV 89109",
+      "lat": 36.121263,
+      "lng": -115.171626,
+      "phone": "702-602-2338",
+      "website": "https://restaurants.fiveguys.com/3377-south-las-vegas-boulevard",
+      "hoursNote": "The official Grand Canal Shoppes store page, read on December 30, 2026, lists dine-in, takeout, delivery, breakfast, a full bar, and boozy milkshakes. That page did not print weekly hours in the copy that was read. Hours change.",
+      "coordinateNote": "The pin is the OpenStreetMap node named Five Guys on South Las Vegas Boulevard, Paradise, postcode 89109. The official store page gives 3377 South Las Vegas Boulevard. The OSM node does not carry a house number. A second Five Guys node farther south on Las Vegas Boulevard is a different store and is not this pin.",
+      "summary": "Five Guys at Grand Canal Shoppes. The official store page gives 3377 South Las Vegas Boulevard and the phone. The official fries page says the fries are cooked in 100% refined peanut oil. The official FAQ says burgers are grilled without using oil, and that fries are the only menu item cooked in peanut oil. Peanut oil is a published cooking-fat fact. It is not one of the oils Tortuga's place scorer treats as a seed oil or as olive, avocado, butter, ghee, tallow, or lard, so the place stays unrated.",
+      "offerings": [
+        {
+          "name": "Hamburger",
+          "basis": "official-menu",
+          "note": "Listed on the official burger menu: fresh 100% beef patties on a toasted sesame seed bun. The line does not name a cooking fat. The official FAQ says burgers are grilled without using oil.",
+          "sourceUrl": "https://www.fiveguys.com/menu/burgers/"
+        },
+        {
+          "name": "Cheeseburger",
+          "basis": "official-menu",
+          "note": "Listed on the official burger menu with American-style cheese. The line does not name a cooking fat.",
+          "sourceUrl": "https://www.fiveguys.com/menu/burgers/"
+        },
+        {
+          "name": "Bacon Cheeseburger",
+          "basis": "official-menu",
+          "note": "Listed on the official burger menu with American-style cheese and Applewood smoked bacon. The line does not name a cooking fat.",
+          "sourceUrl": "https://www.fiveguys.com/menu/burgers/"
+        },
+        {
+          "name": "Five Guys Style fries",
+          "basis": "official-menu",
+          "fats": [
+            "peanut oil"
+          ],
+          "note": "Listed on the official fries page as freshly made boardwalk-style fries cooked in 100% refined peanut oil, lightly salted. The line names peanut oil.",
+          "sourceUrl": "https://www.fiveguys.com/menu/fries/"
+        },
+        {
+          "name": "Cajun Style fries",
+          "basis": "official-menu",
+          "fats": [
+            "peanut oil"
+          ],
+          "note": "Listed on the official fries page as cooked in 100% refined peanut oil, with Cajun spice. The line names peanut oil.",
+          "sourceUrl": "https://www.fiveguys.com/menu/fries/"
+        },
+        {
+          "name": "Handspun milkshake",
+          "basis": "official-menu",
+          "note": "The official shake page says all milkshakes start with a handspun vanilla base. The line does not name a cooking fat.",
+          "sourceUrl": "https://www.fiveguys.com/menu/shakes/"
+        }
+      ],
+      "sourcedNotes": [
+        {
+          "id": "five-guys-grand-canal-peanut-oil-fries",
+          "kind": "cooking-fat",
+          "text": "The official Five Guys fries page says Five Guys Style and Cajun Style fries are cooked in 100% refined peanut oil. The official FAQ says fries are the only menu item cooked in peanut oil, and that burgers are grilled without using oil. The FAQ also says peanut oil is used only for the fries.",
+          "fats": [
+            "peanut oil"
+          ],
+          "sourceUrl": "https://www.fiveguys.com/menu/fries/",
+          "accessed": "2026-12-30"
+        }
+      ],
+      "sources": [
+        {
+          "title": "Five Guys Grand Canal Shoppes",
+          "url": "https://restaurants.fiveguys.com/3377-south-las-vegas-boulevard",
+          "accessed": "2026-12-30",
+          "note": "Official store page. Address 3377 South Las Vegas Boulevard, Las Vegas, NV 89109. Phone 702-602-2338. Lists dine-in, takeout, delivery, breakfast, full bar, and boozy milkshakes. Weekly hours were not printed in the copy that was read."
+        },
+        {
+          "title": "Five Guys fries",
+          "url": "https://www.fiveguys.com/menu/fries/",
+          "accessed": "2026-12-30",
+          "note": "Official fries page. Says the fries are cooked in 100% refined peanut oil, and that peanut oil is only used to cook the fries."
+        },
+        {
+          "title": "Five Guys FAQ",
+          "url": "https://www.fiveguys.com/support-hub/faqs/",
+          "accessed": "2026-12-30",
+          "note": "Official FAQ. Says fries are cooked in 100 percent refined peanut oil, that fries are the only menu item cooked in peanut oil, and that burgers are grilled without using oil."
+        },
+        {
+          "title": "Five Guys burgers",
+          "url": "https://www.fiveguys.com/menu/burgers/",
+          "accessed": "2026-12-30",
+          "note": "Official burger menu. Burgers are described as 100% beef on a toasted sesame seed bun. The burger lines do not name a cooking fat."
+        },
+        {
+          "title": "Five Guys shakes",
+          "url": "https://www.fiveguys.com/menu/shakes/",
+          "accessed": "2026-12-30",
+          "note": "Official shake page. Milkshakes start with a handspun vanilla base."
+        },
+        {
+          "title": "OpenStreetMap",
+          "url": "https://www.openstreetmap.org/copyright",
+          "accessed": "2026-12-30",
+          "note": "Node named Five Guys on South Las Vegas Boulevard, Paradise, postcode 89109. OSM id node 13477795456. The node does not carry a house number."
+        }
+      ]
+    },
+    {
+      "id": "capital-grille-las-vegas",
+      "name": "The Capital Grille, Las Vegas",
+      "kind": "restaurant",
+      "city": "Las Vegas",
+      "address": "3200 Las Vegas Blvd South, Las Vegas, NV 89109",
+      "lat": 36.127707,
+      "lng": -115.16856,
+      "phone": "702-932-6631",
+      "website": "https://www.thecapitalgrille.com/locations/nv/las-vegas/las-vegas/8020",
+      "hoursNote": "Copied from the official Las Vegas location page on December 30, 2026: open today 11:30 AM to 10:00 PM. The hours block listed lunch 11:30 AM–4:00 PM, happy hour 3:00 PM–6:00 PM, and dinner 4:00 PM–10:00 PM. The page also said special hours apply. Hours change.",
+      "coordinateNote": "The pin is the OpenStreetMap way named The Capital Grille at 3200 South Las Vegas Boulevard, Las Vegas. The phone and website tags on that way match the official location page. The pin is the named restaurant way, not a surveyed door.",
+      "summary": "The Capital Grille at Fashion Show, across from the Wynn. The official location page gives 3200 Las Vegas Blvd South, the phone, and the hours. The official dinner menu names butter, tallow butter, EVOO, brown butter, and white truffle oil on individual dishes. Those are single-dish notes. Fried calamari and Parmesan truffle fries do not name a fryer oil. The menu does not publish a kitchen cooking-fat list, so the place stays unrated.",
+      "offerings": [
+        {
+          "name": "Filet Mignon",
+          "basis": "official-menu",
+          "note": "Listed on the official dinner menu as a center-cut filet finished with tallow butter and fleur de sel. The line names tallow butter. That is one dish, not a claim about the kitchen.",
+          "sourceUrl": "https://www.thecapitalgrille.com/menu/dinner?setRestaurant=8020"
+        },
+        {
+          "name": "Porcini-Rubbed Bone-In Ribeye",
+          "basis": "official-menu",
+          "note": "Listed on the official dinner menu with a porcini rub, EVOO, and aged balsamic. The line names EVOO. That is one dish, not a claim about the kitchen.",
+          "sourceUrl": "https://www.thecapitalgrille.com/menu/dinner?setRestaurant=8020"
+        },
+        {
+          "name": "Sam's Mashed Potatoes",
+          "basis": "official-menu",
+          "note": "Listed on the official menu as red bliss potatoes, sweet cream, butter, and salt. The line names butter. That is one dish, not a claim about the kitchen.",
+          "sourceUrl": "https://www.thecapitalgrille.com/menu/dinner?setRestaurant=8020"
+        },
+        {
+          "name": "Parmesan Truffle Fries",
+          "basis": "official-menu",
+          "note": "Listed on the official menu as crisp and golden with freshly grated Parmesan cheese and white truffle oil. The line names white truffle oil and does not name a fryer oil.",
+          "sourceUrl": "https://www.thecapitalgrille.com/menu/dinner?setRestaurant=8020"
+        },
+        {
+          "name": "Pan-Fried Calamari with Hot Cherry Peppers",
+          "basis": "official-menu",
+          "note": "Listed on the official menu as hand-battered and lightly fried. The line does not name a frying oil.",
+          "sourceUrl": "https://www.thecapitalgrille.com/menu/dinner?setRestaurant=8020"
+        },
+        {
+          "name": "Spinach Salad with Brown Butter Vinaigrette",
+          "basis": "official-menu",
+          "note": "Listed on the official dinner menu with Riesling poached pears, Gorgonzola, candied pecans, and a warm brown butter vinaigrette. The line names brown butter. That is one dish, not a claim about the kitchen.",
+          "sourceUrl": "https://www.thecapitalgrille.com/menu/dinner?setRestaurant=8020"
+        }
+      ],
+      "sourcedNotes": [
+        {
+          "id": "capital-grille-menu-not-a-kitchen-fat",
+          "kind": "menu-item",
+          "text": "The official Las Vegas menu names tallow butter on the filet, EVOO on the porcini-rubbed ribeye, butter on Sam's mashed potatoes, brown butter on a spinach salad, and white truffle oil on the Parmesan truffle fries. Those are single-dish notes. Pan-fried calamari and the fries do not name a fryer oil. The menu does not publish a kitchen cooking-fat or fryer-oil list.",
+          "fats": [],
+          "sourceUrl": "https://www.thecapitalgrille.com/menu/dinner?setRestaurant=8020",
+          "accessed": "2026-12-30"
+        }
+      ],
+      "sources": [
+        {
+          "title": "The Capital Grille Las Vegas",
+          "url": "https://www.thecapitalgrille.com/locations/nv/las-vegas/las-vegas/8020",
+          "accessed": "2026-12-30",
+          "note": "Official location page. Address 3200 Las Vegas Blvd South, Las Vegas, NV 89109. Phone (702) 932-6631. Hours copied here. The page says the restaurant is across the street from the Wynn."
+        },
+        {
+          "title": "The Capital Grille Las Vegas menu",
+          "url": "https://www.thecapitalgrille.com/menu/dinner?setRestaurant=8020",
+          "accessed": "2026-12-30",
+          "note": "Published menu for restaurant 8020. Several lines name butter, tallow butter, EVOO, brown butter, or white truffle oil. Fried lines do not name a fryer oil."
+        },
+        {
+          "title": "OpenStreetMap",
+          "url": "https://www.openstreetmap.org/copyright",
+          "accessed": "2026-12-30",
+          "note": "Way named The Capital Grille at 3200 South Las Vegas Boulevard, Las Vegas. OSM id way 1421449944. Phone tag +1-702-932-6631. Website tag matches the official location page."
         }
       ]
     }

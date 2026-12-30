@@ -5,6 +5,51 @@
   "editorial": "Dial down FDA recall items unless they clearly affect people using this app, for example a product sold in Nevada or a nationally relevant clean-living product. Prefer clean-product launches, studies, and clean-living policy news.",
   "reports": [
     {
+      "id": "2026-12-30",
+      "date": "2026-12-30",
+      "timezone": "America/Los_Angeles",
+      "title": "Wednesday, December 30, 2026",
+      "dek": "Elavi’s new Cookies & Cream protein brownie skips seed oils and sugar alcohols and heads to Sprouts in January, a USC brain-scan study links ultra-processed food to stronger food-reward responses in kids, a big UK Biobank study ties fish oil and oily fish to lower sepsis risk, and Texas’ additive warning labels hit their January 1 start date while a court fight continues.",
+      "items": [
+        {
+          "id": "elavi-cookies-cream-protein-brownie-sprouts",
+          "category": "launch",
+          "headline": "Elavi launches a Cookies & Cream protein brownie with no seed oils, heading to Sprouts",
+          "summary": "Elavi announced a Cookies & Cream protein brownie made with dates, almonds, flax, and brown rice protein, with 10 g of fiber, 10 g of plant protein, and 8 g of sugar per brownie. The brand says it has no seed oils, sugar alcohols, or artificial ingredients, and it’s vegan, gluten-free, dairy-free, and soy-free. It’s on Elavi’s website now and rolls out to Sprouts stores nationwide in January 2027. Scan it to see how the white chocolate frosting and cookie pieces score.",
+          "sourceName": "NOSH (Elavi press release)",
+          "sourceUrl": "https://www.nosh.com/pr/2026/12/29/elavi-unveils-cookies--cream-protein-brownie-rolling-out-to-sprouts-nationwide/",
+          "sourceDate": "2026-12-29"
+        },
+        {
+          "id": "usc-kids-upf-brain-reward-jama",
+          "category": "study",
+          "headline": "USC study: kids who ate more ultra-processed food had stronger brain reward responses to food pictures",
+          "summary": "In a JAMA Network Open study of 46 children ages 7 to 10 who started at a healthy weight, USC researchers scanned brains while kids looked at photos of tempting foods like cookies and fries. Kids who ate more ultra-processed food showed stronger responses in the dorsal striatum, a reward and motivation area, and those stronger responses went with higher BMI and body fat a year later. It’s a small observational study, so it shows a link, not proof of cause.",
+          "sourceName": "Medical Dialogues",
+          "sourceUrl": "https://medicaldialogues.in/diet-nutrition/news/children-who-eat-more-ultra-processed-foods-show-stronger-brain-responses-to-appetizing-foods-study-finds-184527",
+          "sourceDate": "2026-12-30"
+        },
+        {
+          "id": "uk-biobank-fish-oil-oily-fish-sepsis",
+          "category": "study",
+          "headline": "UK Biobank study: fish oil and oily fish go with lower sepsis risk",
+          "summary": "Researchers followed 437,133 UK Biobank adults for a median of 13.6 years. Regular fish oil users had a 13% lower risk of sepsis, and people who ate oily fish like salmon, sardines, or mackerel at least twice a week had a 16% lower risk compared with those who never ate it. The study was published in Life Metabolism. It’s observational, so other habits could play a part.",
+          "sourceName": "Medical Dialogues",
+          "sourceUrl": "https://medicaldialogues.in/critical-care/news/fish-oil-and-oily-fish-linked-to-lower-sepsis-risk-suggests-study-186145",
+          "sourceDate": "2026-12-30"
+        },
+        {
+          "id": "texas-sb25-additive-warnings-jan-1-2027",
+          "category": "policy",
+          "headline": "Texas additive warning labels reach their January 1 start, but a court order limits them",
+          "summary": "Texas’ Make Texas Healthy Again Act (SB 25) requires a warning on new food labels made on or after January 1, 2027, when a product contains one of 44 listed ingredients, such as Red 40, Yellow 5, titanium dioxide, and BHA. It doesn’t ban them. A federal judge has blocked enforcement against members of four big food industry groups while the state appeals, so many packages may not show the warning yet. Separately, the FDA’s deadline to reformulate foods with Red No. 3 is January 15, 2027.",
+          "sourceName": "The Dallas Express",
+          "sourceUrl": "https://dallasexpress.com/state/why-texas-new-food-ingredient-warnings-may-be-missing-from-store-shelves-jan-1/",
+          "sourceDate": "2026-12-29"
+        }
+      ]
+    },
+    {
       "id": "2026-12-29",
       "date": "2026-12-29",
       "timezone": "America/Los_Angeles",

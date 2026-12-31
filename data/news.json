@@ -5,6 +5,60 @@
   "editorial": "Dial down FDA recall items unless they clearly affect people using this app, for example a product sold in Nevada or a nationally relevant clean-living product. Prefer clean-product launches, studies, and clean-living policy news.",
   "reports": [
     {
+      "id": "2026-12-31",
+      "date": "2026-12-31",
+      "timezone": "America/Los_Angeles",
+      "title": "Thursday, December 31, 2026",
+      "dek": "Kettle & Fire’s instant bone broth sticks are heading to Target and Sprouts, Sap’s no-added-sugar hydration drink reaches 60 Natural Grocers stores, a UK study looks at sweeteners in young children’s drinks, researchers find microplastics in some cooking oils sold in Turkey, and Oregon’s ban on PFAS in cosmetics starts tomorrow.",
+      "items": [
+        {
+          "id": "kettle-fire-instant-bone-broth-sticks-target-sprouts",
+          "category": "launch",
+          "headline": "Kettle & Fire launches instant bone broth sticks for Target and Sprouts",
+          "summary": "BevNET’s December 30 roundup reports that Kettle & Fire is launching single-serving instant sticks with up to 10 g of protein. The three flavors are Classic Chicken, made with organic, free-range chicken bones; Classic Beef, made with grass-fed and grass-finished beef bones; and Hot Chocolate, made with beef bone broth. They come in 4-count boxes, arriving at Target in January and Sprouts later in the first quarter of 2027.",
+          "sourceName": "BevNET",
+          "sourceUrl": "https://www.bevnet.com/news/2026/new-beverages-gorgie-debuts-alix-earle-collab-fable-lazarus-pivot-from-hemp/",
+          "sourceDate": "2026-12-30"
+        },
+        {
+          "id": "saps-natural-grocers-mountain-west",
+          "category": "launch",
+          "headline": "Sap’s brings its no-added-sugar hydration drink to 60 Natural Grocers stores",
+          "summary": "Austin-based Sap’s is launching in 60 Natural Grocers stores across Colorado and surrounding states. The brand says its hydration drink combines electrolytes, adaptogens, and amino acids and has no added sugar. The rollout follows recent launches at Whole Foods, Harmons, and nearly 250 H-E-B stores in Texas.",
+          "sourceName": "BevNET (Sap’s press release)",
+          "sourceUrl": "https://www.bevnet.com/pr/2026/12/30/saps-launches-natural-grocers-across-the-mountain-west",
+          "sourceDate": "2026-12-30"
+        },
+        {
+          "id": "uk-twins-children-non-nutritive-sweetener-drinks",
+          "category": "study",
+          "headline": "UK study: over a third of toddlers in a twin cohort drank beverages with low-calorie sweeteners",
+          "summary": "A study in Nutrition Research analyzed short diet diaries from 2,592 British children at 21 months old, plus follow-up records for 592 of them at age 7. During those recorded days, 37% of the toddlers and 46.1% of the seven-year-olds had drinks containing non-nutritive sweeteners, most often fruit-flavored concentrates; acesulfame-potassium made up most of the estimated intake. The diaries are from 2009–2015, the amounts were estimates, and the study didn’t look at health effects.",
+          "sourceName": "News-Medical",
+          "sourceUrl": "https://www.news-medical.net/news/20261229/More-than-one-in-three-toddlers-consumed-artificial-sweeteners-in-a-UK-study.aspx",
+          "sourceDate": "2026-12-29"
+        },
+        {
+          "id": "turkey-olive-sunflower-oil-microplastics-study",
+          "category": "study",
+          "headline": "Researchers find microplastics in 10 of 25 olive and sunflower oils from Turkey",
+          "summary": "In a Food Science & Nutrition study, researchers examined 12 olive oils and 13 sunflower oils from the Turkish market and detected microplastics in 10 of them. All 16 particles confirmed by chemical analysis were polyethylene, mostly black fibers. The researchers didn’t determine where the contamination came from or study effects on human health.",
+          "sourceName": "Olive Oil Times",
+          "sourceUrl": "https://www.oliveoiltimes.com/business/africa-middle-east/study-detects-microplastics-in-turkish-market-olive-oils/147050",
+          "sourceDate": "2026-12-31"
+        },
+        {
+          "id": "oregon-toxic-free-cosmetics-pfas-january-2027",
+          "category": "policy",
+          "headline": "Oregon bans PFAS “forever chemicals” in cosmetics starting January 1",
+          "summary": "Oregon’s Toxic-Free Cosmetics Act takes effect on January 1, 2027, banning PFAS and other chemicals from cosmetic products. The state legislature passed the law in 2023. According to KOIN, the affected chemicals are ones the Oregon Health Authority links to risks such as cancer, hormone disruption, and harm to growth.",
+          "sourceName": "KOIN",
+          "sourceUrl": "https://www.koin.com/am-extra/new-oregon-law-to-ban-pfas-in-cosmetics/",
+          "sourceDate": "2026-12-29"
+        }
+      ]
+    },
+    {
       "id": "2026-12-30",
       "date": "2026-12-30",
       "timezone": "America/Los_Angeles",

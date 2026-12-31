@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated": "2026-12-30",
+  "updated": "2026-12-31",
   "area": {
     "name": "Las Vegas and Henderson, Nevada",
     "center": [-115.14, 36.08],
@@ -12545,6 +12545,480 @@
           "url": "https://www.openstreetmap.org/copyright",
           "accessed": "2026-12-30",
           "note": "Way named The Capital Grille at 3200 South Las Vegas Boulevard, Las Vegas. OSM id way 1421449944. Phone tag +1-702-932-6631. Website tag matches the official location page."
+        }
+      ]
+    },
+    {
+      "id": "tropical-smoothie-green-valley",
+      "name": "Tropical Smoothie Cafe, Green Valley Parkway",
+      "kind": "cafe",
+      "city": "Henderson",
+      "address": "745 S Green Valley Pkwy, Suite #100, Henderson, NV 89052",
+      "lat": 36.000775,
+      "lng": -115.083631,
+      "phone": "702-565-0112",
+      "website": "https://locations.tropicalsmoothiecafe.com/nv/henderson/745-s-green-valley-pkwy",
+      "hoursNote": "The official Green Valley Parkway location page, read on December 31, 2026, lists the address, phone, drive-thru, order online, breakfast, kids menu, and wifi. That page did not print weekly hours in the copy that was read. Hours change.",
+      "coordinateNote": "The pin is the OpenStreetMap way named Tropical Smoothie Cafe on South Green Valley Parkway, Henderson, postcode 89052. The way does not carry a house number. The official location page prints 745 S Green Valley Pkwy, Suite #100. The pin is the named cafe way, not a surveyed door.",
+      "summary": "Tropical Smoothie Cafe on South Green Valley Parkway in Henderson. The official location page gives the suite address and phone, and names smoothies, acai bowls, wraps, and flatbreads. The official Detox Island Green page lists spinach, kale, mango, pineapple, banana, and fresh ginger. Those pages do not name a kitchen cooking fat, so the cafe stays unrated.",
+      "offerings": [
+        {
+          "name": "Detox Island Green",
+          "basis": "official-menu",
+          "note": "Listed on the official menu as a green smoothie made with spinach, kale, mango, pineapple, banana, and fresh ginger. The ingredient line says naturally sweetened. The line does not name a cooking fat.",
+          "sourceUrl": "https://www.tropicalsmoothiecafe.com/menu/smoothies/super-veggie-smoothies/detox-island-green"
+        },
+        {
+          "name": "Island Green",
+          "basis": "official-menu",
+          "note": "Named on the official Henderson location page and on the official Island Green menu page. The menu page describes spinach, kale, mango, pineapple, and banana. The line does not name a cooking fat.",
+          "sourceUrl": "https://www.tropicalsmoothiecafe.com/menu/smoothies/super-veggie-smoothies/island-green"
+        },
+        {
+          "name": "Acai Bowl",
+          "basis": "official-menu",
+          "note": "Named on the official Henderson location page among the Tropic Bowls. The location page does not print a cooking fat for the bowl.",
+          "sourceUrl": "https://locations.tropicalsmoothiecafe.com/nv/henderson/745-s-green-valley-pkwy"
+        },
+        {
+          "name": "Sunrise Sunset",
+          "basis": "official-menu",
+          "note": "Named on the official Henderson location page as a guest-favorite smoothie. The line does not list ingredients or a cooking fat.",
+          "sourceUrl": "https://locations.tropicalsmoothiecafe.com/nv/henderson/745-s-green-valley-pkwy"
+        },
+        {
+          "name": "Peanut Paradise",
+          "basis": "official-menu",
+          "note": "Named on the official Henderson location page as a protein smoothie. The line does not name a cooking fat.",
+          "sourceUrl": "https://locations.tropicalsmoothiecafe.com/nv/henderson/745-s-green-valley-pkwy"
+        },
+        {
+          "name": "Buffalo Chicken Wrap",
+          "basis": "official-menu",
+          "note": "Named on the official Henderson location page as a food pick. The line does not name a cooking fat.",
+          "sourceUrl": "https://locations.tropicalsmoothiecafe.com/nv/henderson/745-s-green-valley-pkwy"
+        }
+      ],
+      "sourcedNotes": [
+        {
+          "id": "tropical-smoothie-green-valley-menu-no-fat",
+          "kind": "menu-item",
+          "text": "The official Henderson location page names Island Green, Sunrise Sunset, Peanut Paradise, acai bowls, and wraps. The official Detox Island Green page lists spinach, kale, mango, pineapple, banana, and fresh ginger. Those pages do not publish a kitchen cooking-fat list.",
+          "fats": [],
+          "sourceUrl": "https://locations.tropicalsmoothiecafe.com/nv/henderson/745-s-green-valley-pkwy",
+          "accessed": "2026-12-31"
+        }
+      ],
+      "sources": [
+        {
+          "title": "Tropical Smoothie Cafe, 745 S Green Valley Pkwy",
+          "url": "https://locations.tropicalsmoothiecafe.com/nv/henderson/745-s-green-valley-pkwy",
+          "accessed": "2026-12-31",
+          "note": "Official location page. Address 745 S Green Valley Pkwy, Suite #100, Henderson, NV 89052. Phone (702) 565-0112. Names Island Green, acai bowls, Sunrise Sunset, Peanut Paradise, and wraps. Weekly hours were not printed in the copy that was read."
+        },
+        {
+          "title": "Tropical Smoothie Cafe Detox Island Green",
+          "url": "https://www.tropicalsmoothiecafe.com/menu/smoothies/super-veggie-smoothies/detox-island-green",
+          "accessed": "2026-12-31",
+          "note": "Official menu page. Lists spinach, kale, mango, pineapple, banana, and fresh ginger, and says the smoothie is naturally sweetened."
+        },
+        {
+          "title": "Tropical Smoothie Cafe Island Green",
+          "url": "https://www.tropicalsmoothiecafe.com/menu/smoothies/super-veggie-smoothies/island-green",
+          "accessed": "2026-12-31",
+          "note": "Official menu page. Describes Island Green with spinach, kale, mango, pineapple, and banana."
+        },
+        {
+          "title": "OpenStreetMap",
+          "url": "https://www.openstreetmap.org/copyright",
+          "accessed": "2026-12-31",
+          "note": "Way named Tropical Smoothie Cafe on South Green Valley Parkway, Henderson, postcode 89052. OSM id way 1089362109. The way does not carry a house number."
+        }
+      ]
+    },
+    {
+      "id": "thailicious-henderson",
+      "name": "Thailicious, Henderson",
+      "kind": "restaurant",
+      "city": "Henderson",
+      "address": "19 S Stephanie St, Ste 160, Henderson, NV 89012",
+      "lat": 36.028165,
+      "lng": -115.048323,
+      "phone": "702-489-9441",
+      "website": "https://thailiciousvegas.com/",
+      "hoursNote": "Copied from the official menu page on December 31, 2026: Monday–Friday 11–3:30 and 4:30–9; Saturday–Sunday 12–9. The lunch-special block says Tuesday–Friday 11:00am–3:00pm. Hours change.",
+      "coordinateNote": "The pin is the OpenStreetMap way named Thailicious at 19 South Stephanie Street, unit 160, Henderson, postcode 89012. The phone tag on that way matches the official site. The pin is the named restaurant way, not a surveyed door.",
+      "summary": "Thailicious is a Thai restaurant on South Stephanie Street in Henderson. The official site gives the suite address, phone, and hours, and publishes a traditional Thai menu plus a vegan menu. Fried lines say deep fried and do not name a fryer oil. The pages do not publish a kitchen cooking-fat list, so the place stays unrated.",
+      "offerings": [
+        {
+          "name": "Pad Thai",
+          "basis": "official-menu",
+          "note": "Listed on the official menu: thin rice noodles, egg, green and red onion, carrot, bean sprouts, peanuts. The line does not name a cooking fat.",
+          "sourceUrl": "https://thailiciousvegas.com/menu.html"
+        },
+        {
+          "name": "Green Curry",
+          "basis": "official-menu",
+          "note": "Listed on the official menu with coconut milk, zucchini, bamboo, eggplant, bell pepper, and basil. The line does not name a cooking fat.",
+          "sourceUrl": "https://thailiciousvegas.com/menu.html"
+        },
+        {
+          "name": "Tom Yum Kung",
+          "basis": "official-menu",
+          "note": "Listed on the official menu as hot and sour soup with shrimp, lemongrass, tomato, and mushroom. The line does not name a cooking fat.",
+          "sourceUrl": "https://thailiciousvegas.com/menu.html"
+        },
+        {
+          "name": "Vegan Pad Thai Tofu",
+          "basis": "official-menu",
+          "note": "Listed on the official vegan menu: rice noodle, tofu, bean sprout, broccoli, carrot, green and red onion, peanut. The line does not name a cooking fat.",
+          "sourceUrl": "https://thailiciousvegas.com/menu.html"
+        },
+        {
+          "name": "Crispy Spring Rolls",
+          "basis": "official-menu",
+          "note": "Listed on the official menu as cabbage, carrot, and mushroom with sweet and sour sauce. A separate vegan crispy roll is also listed. The lines do not name a frying oil.",
+          "sourceUrl": "https://thailiciousvegas.com/menu.html"
+        },
+        {
+          "name": "Papaya Salad",
+          "basis": "official-menu",
+          "note": "Listed on the official menu with shredded papaya, shrimp, green beans, carrot, tomato, peanuts, lime, and Thai chili. A vegan papaya salad is also listed. The lines do not name a cooking fat.",
+          "sourceUrl": "https://thailiciousvegas.com/menu.html"
+        }
+      ],
+      "sourcedNotes": [
+        {
+          "id": "thailicious-menu-no-kitchen-fat",
+          "kind": "menu-item",
+          "text": "The official menu publishes traditional Thai dishes and a vegan menu, including pad thai, curries, soups, and salads. Fried lines say deep fried and do not name a fryer oil. The menu does not publish a kitchen cooking-fat list.",
+          "fats": [],
+          "sourceUrl": "https://thailiciousvegas.com/menu.html",
+          "accessed": "2026-12-31"
+        }
+      ],
+      "sources": [
+        {
+          "title": "Thailicious homepage",
+          "url": "https://thailiciousvegas.com/",
+          "accessed": "2026-12-31",
+          "note": "Official site. Address 19 S Stephanie St, Ste 160, Henderson, NV 89012. Phone (702) 489-9441. Hours Monday–Friday 11–3:30 and 4:30–9; Saturday–Sunday 12–9. Describes traditional Thai dishes and a vegan selection."
+        },
+        {
+          "title": "Thailicious menu",
+          "url": "https://thailiciousvegas.com/menu.html",
+          "accessed": "2026-12-31",
+          "note": "Published menu with the dishes copied here, including a vegan section. Fried lines do not name a fryer oil."
+        },
+        {
+          "title": "OpenStreetMap",
+          "url": "https://www.openstreetmap.org/copyright",
+          "accessed": "2026-12-31",
+          "note": "Way named Thailicious at 19 South Stephanie Street, unit 160, Henderson, postcode 89012. OSM id way 725687832. Phone tag +1-702-489-9441."
+        }
+      ]
+    },
+    {
+      "id": "chick-fil-a-henderson-stephanie",
+      "name": "Chick-fil-A, Stephanie at Warm Springs",
+      "kind": "restaurant",
+      "city": "Henderson",
+      "address": "460 N Stephanie St, Henderson, NV 89014",
+      "lat": 36.057421,
+      "lng": -115.045725,
+      "phone": "702-463-4004",
+      "website": "https://www.chick-fil-a.com/locations/nv/stephanie-at-warm-springs",
+      "hoursNote": "Copied from the official Stephanie at Warm Springs location page on December 31, 2026: Monday–Wednesday 6:00 AM–10:00 PM; Thursday 6:00 AM–6:00 PM; Friday 10:30 AM–4:00 PM; Saturday 6:00 AM–10:00 PM; Sunday closed. The page said hours may be affected by New Year's Eve. Hours change.",
+      "coordinateNote": "The pin is the OpenStreetMap way named Chick-fil-A at 460 North Stephanie Street, Henderson, postcode 89014. The phone and website tags on that way match the official location page. The pin is the named restaurant way, not a surveyed door.",
+      "summary": "Chick-fil-A at Stephanie and Warm Springs in Henderson. The official location page gives the address, phone, and hours. The official fries page says waffle potato fries are cooked in canola oil. The official chicken sandwich, nuggets, and strips pages say the chicken is cooked in fully refined peanut oil. Canola oil is a seed oil. Peanut oil is a published cooking fat that Tortuga's place scorer does not treat as a seed oil or as olive, avocado, butter, ghee, tallow, or lard.",
+      "offerings": [
+        {
+          "name": "Chick-fil-A Chicken Sandwich",
+          "basis": "official-menu",
+          "fats": [
+            "peanut oil",
+            "soybean oil"
+          ],
+          "note": "Listed on the official menu as a boneless chicken breast, freshly breaded, pressure cooked in 100% refined peanut oil, on a toasted bun with dill pickle chips. The ingredient list also names soybean oil in the chicken and the bun.",
+          "sourceUrl": "https://www.chick-fil-a.com/menu/entrees/chick-fil-a-chicken-sandwich"
+        },
+        {
+          "name": "Chick-fil-A Nuggets",
+          "basis": "official-menu",
+          "fats": [
+            "peanut oil",
+            "soybean oil"
+          ],
+          "note": "Listed on the official menu as bite-sized chicken breast, freshly breaded and pressure cooked in 100% refined peanut oil. The ingredient list also names soybean oil.",
+          "sourceUrl": "https://www.chick-fil-a.com/menu/entrees/chick-fil-a-nuggets"
+        },
+        {
+          "name": "Chick-fil-A Chick-n-Strips",
+          "basis": "official-menu",
+          "fats": [
+            "peanut oil",
+            "soybean oil"
+          ],
+          "note": "Listed on the official menu as chicken tenders, freshly breaded and cooked in 100% refined peanut oil. The ingredient list also names soybean oil.",
+          "sourceUrl": "https://www.chick-fil-a.com/menu/entrees/chick-n-strips"
+        },
+        {
+          "name": "Chick-fil-A Waffle Potato Fries",
+          "basis": "official-menu",
+          "fats": [
+            "canola oil"
+          ],
+          "note": "Listed on the official fries page as waffle-cut potatoes cooked in canola oil. The ingredient list names canola oil and vegetable oil (canola, palm, soy).",
+          "sourceUrl": "https://www.chick-fil-a.com/menu/sides/chick-fil-a-waffle-potato-fries"
+        },
+        {
+          "name": "Sausage, Egg and Cheese Biscuit",
+          "basis": "official-menu",
+          "note": "Listed on the official menu as a sausage patty, folded egg, and cheese on a buttermilk biscuit. The ingredient list names canola oil and soybean oil in the biscuit. That is one item, not a separate kitchen fryer claim.",
+          "sourceUrl": "https://www.chick-fil-a.com/menu/breakfast/sausage-egg-cheese-biscuit"
+        },
+        {
+          "name": "Mac and Cheese",
+          "basis": "official-menu",
+          "note": "Named on the official Henderson menu page under sides and kid's meals. The line on that page does not name a cooking fat.",
+          "sourceUrl": "https://www.chick-fil-a.com/locations/nv/stephanie-at-warm-springs/menu"
+        }
+      ],
+      "sourcedNotes": [
+        {
+          "id": "chick-fil-a-stephanie-canola-and-peanut",
+          "kind": "cooking-fat",
+          "text": "The official waffle fries page says the fries are cooked in canola oil, and the ingredient list names canola oil and vegetable oil (canola, palm, soy). The official chicken sandwich, nuggets, and strips pages say the chicken is cooked in fully refined peanut oil. The official peanut-oil page says hand-breaded chicken is cooked exclusively in fully refined peanut oil.",
+          "fats": [
+            "canola oil",
+            "vegetable oil",
+            "peanut oil",
+            "soybean oil"
+          ],
+          "sourceUrl": "https://www.chick-fil-a.com/menu/sides/chick-fil-a-waffle-potato-fries",
+          "accessed": "2026-12-31"
+        }
+      ],
+      "sources": [
+        {
+          "title": "Chick-fil-A Stephanie at Warm Springs",
+          "url": "https://www.chick-fil-a.com/locations/nv/stephanie-at-warm-springs",
+          "accessed": "2026-12-31",
+          "note": "Official location page. Address 460 N Stephanie St, Henderson, NV 89014. Phone (702) 463-4004. Hours copied here. Dine-in, drive-thru, carry-out, and delivery."
+        },
+        {
+          "title": "Chick-fil-A Stephanie at Warm Springs menu",
+          "url": "https://www.chick-fil-a.com/locations/nv/stephanie-at-warm-springs/menu",
+          "accessed": "2026-12-31",
+          "note": "Official menu page for this restaurant. Names the chicken sandwich, strips, waffle fries, breakfast biscuits, and mac and cheese."
+        },
+        {
+          "title": "Chick-fil-A waffle potato fries",
+          "url": "https://www.chick-fil-a.com/menu/sides/chick-fil-a-waffle-potato-fries",
+          "accessed": "2026-12-31",
+          "note": "Official fries page. Says the fries are cooked in canola oil. Ingredient list names canola oil and vegetable oil (canola, palm, soy)."
+        },
+        {
+          "title": "Chick-fil-A chicken sandwich",
+          "url": "https://www.chick-fil-a.com/menu/entrees/chick-fil-a-chicken-sandwich",
+          "accessed": "2026-12-31",
+          "note": "Official sandwich page. Says the chicken is pressure cooked in 100% refined peanut oil. Ingredient list names peanut oil and soybean oil."
+        },
+        {
+          "title": "Chick-fil-A peanut oil",
+          "url": "https://www.chick-fil-a.com/customer-support/our-food/nutrition-and-allergens/does-chick-fil-a-use-peanut-oil",
+          "accessed": "2026-12-31",
+          "note": "Official support page. Says hand-breaded chicken is cooked exclusively in fully refined, heat-processed peanut oil."
+        },
+        {
+          "title": "OpenStreetMap",
+          "url": "https://www.openstreetmap.org/copyright",
+          "accessed": "2026-12-31",
+          "note": "Way named Chick-fil-A at 460 North Stephanie Street, Henderson, postcode 89014. OSM id way 575783635. Phone tag +1 702-463-4004. Website tag matches the official location page. OSM opening hours were not copied."
+        }
+      ]
+    },
+    {
+      "id": "chipotle-henderson-sunset",
+      "name": "Chipotle, Henderson Sunset",
+      "kind": "restaurant",
+      "city": "Henderson",
+      "address": "1311 W Sunset Rd, Henderson, NV 89014",
+      "lat": 36.063208,
+      "lng": -115.043381,
+      "phone": "702-436-7740",
+      "website": "https://locations.chipotle.com/nv/henderson/1311-w-sunset-rd",
+      "hoursNote": "Copied from the official Sunset Road location page on December 31, 2026: Monday–Wednesday 10:30 AM–11:00 PM; Thursday 10:30 AM–8:00 PM; Friday–Sunday 10:30 AM–11:00 PM. Hours change.",
+      "coordinateNote": "The pin is the OpenStreetMap node named Chipotle at 1311 West Sunset Road, Henderson, postcode 89014. The phone and website tags on that node match the official location page. The pin is the named restaurant node, not a surveyed door.",
+      "summary": "Chipotle on West Sunset Road in Henderson, near Sunset Station. The official location page gives the address, phone, and hours, and names burritos, burrito bowls, tacos, quesadillas, and salads. The official quesadilla FAQ says Chipotle uses high oleic sunflower oil to cook chips, taco shells, and some menu items, and the same FAQ says chips are fried in vegetable oil. The official values page lists canola oil and high oleic sunflower oil among the ingredients. Those are seed oils, so the public notes can support a preliminary Avoid score. That is not a Tortuga approved badge.",
+      "offerings": [
+        {
+          "name": "Burrito Bowl",
+          "basis": "official-menu",
+          "note": "Named on the official Henderson location page. Guests can build it with chicken, steak, barbacoa, carnitas, sofritas, rice, beans, salsa, guacamole, and cheese. The location page does not name a cooking fat.",
+          "sourceUrl": "https://locations.chipotle.com/nv/henderson/1311-w-sunset-rd"
+        },
+        {
+          "name": "Burrito",
+          "basis": "official-menu",
+          "note": "Named on the official Henderson location page. The line does not name a cooking fat.",
+          "sourceUrl": "https://locations.chipotle.com/nv/henderson/1311-w-sunset-rd"
+        },
+        {
+          "name": "Tacos",
+          "basis": "official-menu",
+          "note": "Named on the official Henderson location page. The official quesadilla FAQ says taco shells are cooked in high oleic sunflower oil.",
+          "sourceUrl": "https://www.chipotle.com/quesadilla"
+        },
+        {
+          "name": "Chips",
+          "basis": "official-menu",
+          "fats": [
+            "sunflower oil",
+            "vegetable oil"
+          ],
+          "note": "The official quesadilla FAQ says chips are fried in vegetable oil, and that Chipotle uses high oleic sunflower oil to cook chips. The official chili lime chips page says those chips are made with corn masa flour, high-oleic sunflower oil, and water.",
+          "sourceUrl": "https://www.chipotle.com/quesadilla"
+        },
+        {
+          "name": "Quesadilla",
+          "basis": "official-menu",
+          "note": "Named on the official Henderson location page and on the official quesadilla page, with chicken, steak, barbacoa, carnitas, sofritas, or fajita veggies and Monterey Jack cheese. The quesadilla page does not name a cooking fat for the quesadilla itself.",
+          "sourceUrl": "https://www.chipotle.com/quesadilla"
+        },
+        {
+          "name": "Salad",
+          "basis": "official-menu",
+          "note": "Named on the official Henderson location page. The line does not name a cooking fat.",
+          "sourceUrl": "https://locations.chipotle.com/nv/henderson/1311-w-sunset-rd"
+        }
+      ],
+      "sourcedNotes": [
+        {
+          "id": "chipotle-henderson-sunflower-and-canola",
+          "kind": "cooking-fat",
+          "text": "The official Chipotle quesadilla FAQ says Chipotle uses high oleic sunflower oil to cook chips, taco shells, and some specific menu items. The same FAQ says chips are fried in vegetable oil. The official chili lime chips page says those chips are made with corn masa flour, high-oleic sunflower oil, and water. The official values page lists canola oil and high oleic sunflower oil among Chipotle's ingredients. The Henderson location page says meals are made without artificial flavors, colors, or preservatives.",
+          "fats": [
+            "sunflower oil",
+            "vegetable oil",
+            "canola oil"
+          ],
+          "sourceUrl": "https://www.chipotle.com/quesadilla",
+          "accessed": "2026-12-31"
+        }
+      ],
+      "sources": [
+        {
+          "title": "Chipotle Henderson, 1311 W Sunset Rd",
+          "url": "https://locations.chipotle.com/nv/henderson/1311-w-sunset-rd",
+          "accessed": "2026-12-31",
+          "note": "Official location page. Address 1311 W Sunset Rd, Henderson, NV 89014. Phone (702) 436-7740. Hours copied here. Names burritos, burrito bowls, tacos, quesadillas, salads, and the proteins and toppings."
+        },
+        {
+          "title": "Chipotle quesadilla and oil FAQ",
+          "url": "https://www.chipotle.com/quesadilla",
+          "accessed": "2026-12-31",
+          "note": "Official page. Says high oleic sunflower oil is used to cook chips, taco shells, and some menu items, and also says chips are fried in vegetable oil."
+        },
+        {
+          "title": "Chipotle chili lime chips",
+          "url": "https://www.chipotle.com/chili-lime-chips",
+          "accessed": "2026-12-31",
+          "note": "Official chips page. Says chili lime chips are made with corn masa flour, high-oleic sunflower oil, and water."
+        },
+        {
+          "title": "Chipotle values and ingredients",
+          "url": "https://www.chipotle.com/values",
+          "accessed": "2026-12-31",
+          "note": "Official values page. Lists canola oil and high oleic sunflower oil among the 53 ingredients, and says there are no artificial flavors, colors, or preservatives."
+        },
+        {
+          "title": "OpenStreetMap",
+          "url": "https://www.openstreetmap.org/copyright",
+          "accessed": "2026-12-31",
+          "note": "Node named Chipotle at 1311 West Sunset Road, Henderson, postcode 89014. OSM id node 8176741518. Phone tag +1 702-436-7740. Website tag matches the official location page."
+        }
+      ]
+    },
+    {
+      "id": "snooze-summerlin",
+      "name": "Snooze, an A.M. Eatery, Summerlin",
+      "kind": "restaurant",
+      "city": "Las Vegas",
+      "address": "1075 S. Rampart Blvd, Las Vegas, NV 89145",
+      "lat": 36.159683,
+      "lng": -115.293167,
+      "phone": "725-258-4750",
+      "website": "https://www.snoozeeatery.com/restaurant/nevada/summerlin",
+      "hoursNote": "Copied from the official Summerlin location page on December 31, 2026: Monday–Friday 6:30 am–2:30 pm; Saturday–Sunday 6:30 am–3:30 pm. Hours change.",
+      "coordinateNote": "The pin is the OpenStreetMap way named Snooze, an A.M. Eatery at 1075 South Rampart Boulevard, Las Vegas, postcode 89145. The official Summerlin page prints that street address. The pin is the named restaurant way, not a surveyed door.",
+      "summary": "Snooze, an A.M. Eatery, on South Rampart Boulevard in Summerlin. The official location page gives the address, phone, and hours. The official menu lists eggs, omelets, hash, shrimp and grits, and pancakes, and says the eggs are cage-free. The corned beef hash line says grass-fed corned beef. Those pages do not name a kitchen cooking fat, so the place stays unrated.",
+      "offerings": [
+        {
+          "name": "The Snooze Classic",
+          "basis": "official-menu",
+          "note": "Listed on the official menu: three cage-free eggs cooked any style with a choice of breakfast meat, hash browns, and toast. The line does not name a cooking fat.",
+          "sourceUrl": "https://www.snoozeeatery.com/menus/menu"
+        },
+        {
+          "name": "Denver Omelet",
+          "basis": "official-menu",
+          "note": "Listed on the official menu: three cage-free eggs with ham, onions, red bell peppers, and cheddar, served with hash browns and toast. The line does not name a cooking fat.",
+          "sourceUrl": "https://www.snoozeeatery.com/menus/menu"
+        },
+        {
+          "name": "Corned Beef Hash",
+          "basis": "official-menu",
+          "note": "Listed on the official menu as grass-fed and dry-rubbed corned beef, hash browns, caramelized poblanos and onions, two cage-free eggs, and toast or tortillas. The line names grass-fed beef. It does not name a cooking fat.",
+          "sourceUrl": "https://www.snoozeeatery.com/menus/menu"
+        },
+        {
+          "name": "Shrimp and Grits",
+          "basis": "official-menu",
+          "note": "Listed on the official menu: cheesy grits, Cajun sauteed shrimp, andouille sausage, peppers and onions, and a sunny-side up cage-free egg. The line does not name a cooking fat.",
+          "sourceUrl": "https://www.snoozeeatery.com/menus/menu"
+        },
+        {
+          "name": "Biscuits and Gravy",
+          "basis": "official-menu",
+          "note": "Listed on the official menu as a toasted biscuit with rosemary sausage gravy and two sunny-side up cage-free eggs. The line does not name a cooking fat.",
+          "sourceUrl": "https://www.snoozeeatery.com/menus/menu"
+        },
+        {
+          "name": "Protein and Veggie Egg White Scramble",
+          "basis": "official-menu",
+          "note": "Listed on the official menu: cage-free egg whites, seasonal veggies, avocado, chicken sausage, and sambal sauce. The line does not name a cooking fat.",
+          "sourceUrl": "https://www.snoozeeatery.com/menus/menu"
+        }
+      ],
+      "sourcedNotes": [
+        {
+          "id": "snooze-summerlin-menu-no-fat",
+          "kind": "menu-item",
+          "text": "The official menu lists cage-free eggs, omelets, biscuits and gravy, shrimp and grits, and corned beef hash. The hash line says grass-fed corned beef. The Summerlin location page says dishes use responsibly sourced ingredients. Those pages do not publish a kitchen cooking-fat or fryer-oil list.",
+          "fats": [],
+          "sourceUrl": "https://www.snoozeeatery.com/menus/menu",
+          "accessed": "2026-12-31"
+        }
+      ],
+      "sources": [
+        {
+          "title": "Snooze Summerlin",
+          "url": "https://www.snoozeeatery.com/restaurant/nevada/summerlin",
+          "accessed": "2026-12-31",
+          "note": "Official Summerlin location page. Address 1075 S. Rampart Blvd, Las Vegas, NV 89145. Phone (725) 258-4750. Hours Monday–Friday 6:30 am–2:30 pm; Saturday–Sunday 6:30 am–3:30 pm."
+        },
+        {
+          "title": "Snooze menu",
+          "url": "https://www.snoozeeatery.com/menus/menu",
+          "accessed": "2026-12-31",
+          "note": "Official menu with the dishes copied here. The page says eggs are cage-free. The corned beef hash line says grass-fed corned beef. The menu does not name a cooking fat."
+        },
+        {
+          "title": "OpenStreetMap",
+          "url": "https://www.openstreetmap.org/copyright",
+          "accessed": "2026-12-31",
+          "note": "Way named Snooze, an A.M. Eatery at 1075 South Rampart Boulevard, Las Vegas, postcode 89145. OSM id way 1549523061."
         }
       ]
     }

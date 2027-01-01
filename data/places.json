@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated": "2026-12-31",
+  "updated": "2027-01-01",
   "area": {
     "name": "Las Vegas and Henderson, Nevada",
     "center": [-115.14, 36.08],
@@ -13019,6 +13019,364 @@
           "url": "https://www.openstreetmap.org/copyright",
           "accessed": "2026-12-31",
           "note": "Way named Snooze, an A.M. Eatery at 1075 South Rampart Boulevard, Las Vegas, postcode 89145. OSM id way 1549523061."
+        }
+      ]
+    },
+    {
+      "id": "veggie-house-spring-mountain",
+      "name": "Veggie House",
+      "kind": "restaurant",
+      "city": "Las Vegas",
+      "address": "5115 Spring Mountain Rd, Las Vegas, NV",
+      "lat": 36.1256,
+      "lng": -115.21134,
+      "phone": "702-431-5802",
+      "website": "https://veggiehouse702.com/",
+      "hoursNote": "Copied from the official homepage on January 1, 2027: Monday–Sunday 11:28am–9:33pm. Hours change.",
+      "coordinateNote": "OpenStreetMap has no node named Veggie House. The pin is the center of OpenStreetMap building way 1018431808, which sits with the mapped tenants at 5115 West Spring Mountain Road. Those tenant nodes print postcode 89146. The official homepage prints 5115 Spring Mountain Rd and does not print a ZIP. The pin is the plaza building, not a surveyed door.",
+      "summary": "Veggie House on Spring Mountain Road. The official homepage says the restaurant is completely vegan and prints the address and phone. The official menu lists vegan sushi, vegetable plates, and noodle dishes. Those pages do not name a kitchen cooking fat, so the place stays unrated.",
+      "offerings": [
+        {
+          "name": "Spring Sushi Roll",
+          "basis": "official-menu",
+          "note": "Listed on the official menu: micro green, avocado, asparagus, rainbow sauce. The line does not name a cooking fat.",
+          "sourceUrl": "https://veggiehouse702.com/menu/"
+        },
+        {
+          "name": "Summer Harvest Roll",
+          "basis": "official-menu",
+          "note": "Listed on the official menu: spicy eggplant, shredded ginger, cucumber, sesame seed, unagi sauce. The line does not name a cooking fat.",
+          "sourceUrl": "https://veggiehouse702.com/menu/"
+        },
+        {
+          "name": "Vegas Roll",
+          "basis": "official-menu",
+          "note": "Listed on the official menu: salmon, smoked tofu, cucumber, avocado topping, black and white sesame, unagi sweet chili sauce. The homepage uses the same dish name. The line does not name a cooking fat.",
+          "sourceUrl": "https://veggiehouse702.com/menu/"
+        },
+        {
+          "name": "Buddha Delight",
+          "basis": "official-menu",
+          "note": "Listed on the official menu: mushroom, fungus, broccoli, snow peas, bok choy, tofu skin, bean noodle. The line does not name a cooking fat.",
+          "sourceUrl": "https://veggiehouse702.com/menu/"
+        },
+        {
+          "name": "Crispy Spicy Eggplant",
+          "basis": "official-menu",
+          "note": "Listed on the official menu as the chef’s special crispy eggplant. The homepage also names Crispy Spicy Eggplant. The line does not name a cooking fat.",
+          "sourceUrl": "https://veggiehouse702.com/menu/"
+        },
+        {
+          "name": "House Fried Rice",
+          "basis": "official-menu",
+          "note": "Listed on the official menu: pineapple, peas, carrots, VChicken, Vham, Vshrimp, broccoli. The line does not name a cooking fat.",
+          "sourceUrl": "https://veggiehouse702.com/menu/"
+        }
+      ],
+      "sourcedNotes": [
+        {
+          "id": "veggie-house-vegan-menu-no-fat",
+          "kind": "menu-item",
+          "text": "The official homepage says Veggie House is completely vegan. The official menu lists vegan sushi rolls, vegetable plates, and noodle dishes. Those pages do not publish a kitchen cooking-fat or fryer-oil list.",
+          "fats": [],
+          "sourceUrl": "https://veggiehouse702.com/menu/",
+          "accessed": "2027-01-01"
+        }
+      ],
+      "sources": [
+        {
+          "title": "Veggie House",
+          "url": "https://veggiehouse702.com/",
+          "accessed": "2027-01-01",
+          "note": "Official homepage. Says Completely Vegan. Prints phone 702-431-5802 and address 5115 Spring Mountain Rd. Prints Monday–Sunday 11:28am–9:33pm."
+        },
+        {
+          "title": "Veggie House menu",
+          "url": "https://veggiehouse702.com/menu/",
+          "accessed": "2027-01-01",
+          "note": "Official menu with the dishes copied here. The menu does not name a cooking fat."
+        },
+        {
+          "title": "OpenStreetMap",
+          "url": "https://www.openstreetmap.org/copyright",
+          "accessed": "2027-01-01",
+          "note": "No OSM node named Veggie House. Building way 1018431808 sits with mapped tenants at 5115 West Spring Mountain Road, including nodes that print postcode 89146. The pin is that building center."
+        }
+      ]
+    },
+    {
+      "id": "urth-caffe-uncommons",
+      "name": "Urth Caffé UnCommons",
+      "kind": "cafe",
+      "city": "Las Vegas",
+      "address": "6820 Helen Toland St, #110, Las Vegas, NV 89113",
+      "lat": 36.064197,
+      "lng": -115.277885,
+      "phone": "702-478-3401",
+      "website": "https://www.urthcaffe.com/uncommons-las-vegas",
+      "hoursNote": "Copied from the official Our Cafés page on January 1, 2027: Monday–Sunday 7:00 am–5:00 pm. The homepage also says the UnCommons and Green Valley, Nevada locations are open 7:00am to 5pm. Hours change.",
+      "coordinateNote": "The pin is the OpenStreetMap node named Urth Caffé at 6820 Helen Toland Street, unit 110, Las Vegas, postcode 89113. The phone and website tags on that node match the official café listing. The pin is the named café node, not a surveyed door.",
+      "summary": "Urth Caffé at UnCommons on Helen Toland Street. The official café list gives the address, phone, and hours. The official UnCommons menu lists breakfast plates, bowls, and toast. The about page says the cafés use organic ingredients whenever possible and 100% natural ingredients free of artificial ingredients or GMOs. The organic-coffee page says the coffee is certified organic. Those pages do not name a kitchen cooking fat, so the café stays unrated.",
+      "offerings": [
+        {
+          "name": "Eggs Salmone",
+          "basis": "official-menu",
+          "note": "Listed on the official UnCommons menu: toasted sprouted ancient grain bread, lemon mascarpone, fresh avocado, natural smoked salmon, wild arugula, poached eggs, salsa with capers and dill, and seasonal melon. The line does not name a cooking fat.",
+          "sourceUrl": "https://www.urthcaffe.com/uncommons-las-vegas"
+        },
+        {
+          "name": "Huevos Rancheros Burrito",
+          "basis": "official-menu",
+          "note": "Listed on the official UnCommons menu: farm-fresh eggs, house-made Ranchero sauce, black beans, soy chorizo, almond cheese, ripe avocado, and micro cilantro in a flour tortilla. The line does not name a cooking fat.",
+          "sourceUrl": "https://www.urthcaffe.com/uncommons-las-vegas"
+        },
+        {
+          "name": "Breakfast Burrito",
+          "basis": "official-menu",
+          "note": "Listed on the official UnCommons menu: scrambled eggs, organic black beans, Monterey jack cheese, guacamole, and salsa, with a mild chipotle sauce. The line names organic black beans. It does not name a cooking fat.",
+          "sourceUrl": "https://www.urthcaffe.com/uncommons-las-vegas"
+        },
+        {
+          "name": "The Cottage Parfait",
+          "basis": "official-menu",
+          "note": "Listed on the official UnCommons menu: Urth Crunch gluten-free cereal, organic Greek yogurt, strawberry jam, mixed berries, and seasonal fruit. The line names organic Greek yogurt. It does not name a cooking fat.",
+          "sourceUrl": "https://www.urthcaffe.com/uncommons-las-vegas"
+        },
+        {
+          "name": "Urth Laguna Breakfast",
+          "basis": "official-menu",
+          "note": "Listed on the official UnCommons menu: two eggs any style, Urth potatoes, mixed mushrooms, oven-roasted tomato, bacon, sausage, and whole wheat toast. The line does not name a cooking fat.",
+          "sourceUrl": "https://www.urthcaffe.com/uncommons-las-vegas"
+        },
+        {
+          "name": "Classic Belgian Waffle",
+          "basis": "official-menu",
+          "note": "Listed on the official UnCommons menu as an old-fashioned Belgian buttermilk waffle with pure maple syrup and butter. Butter here is a listed topping, not a kitchen cooking-fat statement.",
+          "sourceUrl": "https://www.urthcaffe.com/uncommons-las-vegas"
+        }
+      ],
+      "sourcedNotes": [
+        {
+          "id": "urth-uncommons-organic-no-fat",
+          "kind": "quality",
+          "text": "The official about page says Urth’s practice is based on sourcing local, sustainable, and whenever possible organic ingredients, and that the menu uses 100% natural ingredients completely free of any artificial ingredients or GMOs. The official organic-coffee page says Urth coffee is certified organic. The UnCommons menu lists organic black beans and organic Greek yogurt on specific dishes. Those pages do not publish a kitchen cooking-fat list.",
+          "fats": [],
+          "sourceUrl": "https://www.urthcaffe.com/about",
+          "accessed": "2027-01-01"
+        }
+      ],
+      "sources": [
+        {
+          "title": "Urth Caffé UnCommons Las Vegas",
+          "url": "https://www.urthcaffe.com/uncommons-las-vegas",
+          "accessed": "2027-01-01",
+          "note": "Official UnCommons menu page. Breakfast is served until 1PM on weekdays and 2PM on weekends. The dishes copied here are on that page."
+        },
+        {
+          "title": "Urth Caffé cafés",
+          "url": "https://www.urthcaffe.com/our-cafes",
+          "accessed": "2027-01-01",
+          "note": "Official café list. UnCommons Las Vegas: 6820 Helen Toland St, #110, Las Vegas, NV 89113. Phone (702) 478-3401. Hours Monday–Sunday 7:00 am–5:00 pm."
+        },
+        {
+          "title": "Urth Caffé about",
+          "url": "https://www.urthcaffe.com/about",
+          "accessed": "2027-01-01",
+          "note": "Official about page. Says the cafés source local, sustainable, and whenever possible organic ingredients, and use 100% natural ingredients free of artificial ingredients or GMOs."
+        },
+        {
+          "title": "Urth heirloom organic coffee",
+          "url": "https://www.urthcaffe.com/organic-coffee",
+          "accessed": "2027-01-01",
+          "note": "Official coffee page. Says Urth coffee is certified organic. That page is about the coffee, not a kitchen cooking fat."
+        },
+        {
+          "title": "OpenStreetMap",
+          "url": "https://www.openstreetmap.org/copyright",
+          "accessed": "2027-01-01",
+          "note": "Node named Urth Caffé at 6820 Helen Toland Street, unit 110, Las Vegas, postcode 89113. OSM id node 10879320286. Phone tag +1 702-478-3401. Website tag https://www.urthcaffe.com/. Menu tag matches the official UnCommons page."
+        }
+      ]
+    },
+    {
+      "id": "crazy-pita-district-gvr",
+      "name": "Crazy Pita, The District at GVR",
+      "kind": "restaurant",
+      "city": "Henderson",
+      "address": "2225 Village Walk Drive #175, Henderson, NV 89052",
+      "lat": 36.021264,
+      "lng": -115.085728,
+      "phone": "702-896-7482",
+      "website": "https://www.crazypita.com/",
+      "hoursNote": "The official homepage, menu, and contact pages read on January 1, 2027 print the District address and phone. They do not print hours. Hours change.",
+      "coordinateNote": "The pin is the OpenStreetMap node named Crazy Pita at 2225 Village Walk Drive, Henderson, postcode 89052. The official contact page prints suite #175. The OSM node does not print the suite. The pin is the named restaurant node, not a surveyed door.",
+      "summary": "Crazy Pita at The District at Green Valley Ranch in Henderson. The official site prints the address and phone and calls the food fresh wholesome Mediterranean. The official menu lists pita sandwiches, skewer plates, rice bowls, rotisserie chicken, and salads. Those pages do not name a kitchen cooking fat, so the place stays unrated.",
+      "offerings": [
+        {
+          "name": "Chicken Pita",
+          "basis": "official-menu",
+          "note": "Listed on the official menu: marinated chicken with hummus, roasted red bell peppers, marinated tomatoes, cucumbers, and romaine. The line does not name a cooking fat.",
+          "sourceUrl": "https://www.crazypita.com/menu"
+        },
+        {
+          "name": "Falafel Pita",
+          "basis": "official-menu",
+          "note": "Listed on the official menu: ground dried fava and garbanzo bean patties with hummus, roasted red bell peppers, marinated tomatoes, cucumbers, and romaine. The line does not name a cooking fat.",
+          "sourceUrl": "https://www.crazypita.com/menu"
+        },
+        {
+          "name": "Vegetarian Pita",
+          "basis": "official-menu",
+          "note": "Listed on the official menu as 100% plant based with roasted eggplants, roasted cauliflower, roasted red bell peppers, olives, marinated tomatoes, cucumbers, and romaine. The line does not name a cooking fat.",
+          "sourceUrl": "https://www.crazypita.com/menu"
+        },
+        {
+          "name": "Rotisserie Chicken",
+          "basis": "official-menu",
+          "note": "Listed on the official menu as fresh all-natural chicken, roasted to crispy golden brown, served with rice, feta salad, hummus, and pita. The line does not name a cooking fat.",
+          "sourceUrl": "https://www.crazypita.com/menu"
+        },
+        {
+          "name": "Mediterranean Salad",
+          "basis": "official-menu",
+          "note": "Listed on the official menu: romaine, tomatoes, cucumbers, red onions, red bell peppers, roasted cauliflower, artichoke hearts, and olives. The line does not name a cooking fat.",
+          "sourceUrl": "https://www.crazypita.com/menu"
+        },
+        {
+          "name": "Hummus and Pita",
+          "basis": "official-menu",
+          "note": "Listed on the official menu under sides. The line does not name a cooking fat.",
+          "sourceUrl": "https://www.crazypita.com/menu"
+        }
+      ],
+      "sourcedNotes": [
+        {
+          "id": "crazy-pita-menu-no-fat",
+          "kind": "menu-item",
+          "text": "The official homepage says Crazy Pita serves fresh wholesome Mediterranean food. The official menu lists pita sandwiches, rotisserie chicken, salads, and hummus. Those pages do not publish a kitchen cooking-fat or fryer-oil list.",
+          "fats": [],
+          "sourceUrl": "https://www.crazypita.com/menu",
+          "accessed": "2027-01-01"
+        }
+      ],
+      "sources": [
+        {
+          "title": "Crazy Pita",
+          "url": "https://www.crazypita.com/",
+          "accessed": "2027-01-01",
+          "note": "Official homepage. Prints The District at GVR, 2225 Village Walk Drive, #175, Henderson, NV 89052, phone (702) 896-7482. Says fresh wholesome Mediterranean."
+        },
+        {
+          "title": "Crazy Pita contact",
+          "url": "https://www.crazypita.com/contact",
+          "accessed": "2027-01-01",
+          "note": "Official contact page. Repeats the District address and phone 702-896-7482."
+        },
+        {
+          "title": "Crazy Pita menu",
+          "url": "https://www.crazypita.com/menu",
+          "accessed": "2027-01-01",
+          "note": "Official menu with the dishes copied here. The menu does not name a cooking fat."
+        },
+        {
+          "title": "OpenStreetMap",
+          "url": "https://www.openstreetmap.org/copyright",
+          "accessed": "2027-01-01",
+          "note": "Node named Crazy Pita at 2225 Village Walk Drive, Henderson, postcode 89052. OSM id node 4742179543. The node does not print suite 175."
+        }
+      ]
+    },
+    {
+      "id": "panera-henderson-galleria",
+      "name": "Panera Bread, Galleria Pavilion",
+      "kind": "restaurant",
+      "city": "Henderson",
+      "address": "605 Mall Ring Circle, Henderson, NV 89014",
+      "lat": 36.06471,
+      "lng": -115.039221,
+      "phone": "702-434-4002",
+      "website": "https://www.panerabread.com/en-us/cafe/locations/nv/henderson/605-mall-ring-circle",
+      "hoursNote": "Copied from the official Galleria Pavilion location page on January 1, 2027: Monday–Saturday 6:30 AM–10:00 PM; Sunday 6:30 AM–8:00 PM. Hours change.",
+      "coordinateNote": "The pin is the OpenStreetMap node named Panera Bread at 605 Mall Ring Circle, Henderson, postcode 89014. The official location page prints that street address. The OSM phone tag is +1 702-434-4006, which is not the phone on the official page. OSM opening hours were not copied. The pin is the named café node, not a surveyed door.",
+      "summary": "Panera Bread at Galleria Pavilion on Mall Ring Circle in Henderson. The official location page gives the address, phone, and hours, and names soups, salads, sandwiches, and mac and cheese. The official menu lists those dishes. Those pages do not name a kitchen cooking fat, so the place stays unrated.",
+      "offerings": [
+        {
+          "name": "Fuji Apple Chicken Salad",
+          "basis": "official-menu",
+          "note": "Named on the official salads menu. The category page lists the name and calories. It does not print an ingredient list or a cooking fat.",
+          "sourceUrl": "https://www.panerabread.com/en-us/menu/categories/salads.html"
+        },
+        {
+          "name": "Green Goddess Chicken Cobb Salad",
+          "basis": "official-menu",
+          "note": "Named on the official salads menu. The category page does not print an ingredient list or a cooking fat.",
+          "sourceUrl": "https://www.panerabread.com/en-us/menu/categories/salads.html"
+        },
+        {
+          "name": "Toasted Frontega Chicken",
+          "basis": "official-menu",
+          "note": "Named on the official sandwiches menu. The category page does not print an ingredient list or a cooking fat.",
+          "sourceUrl": "https://www.panerabread.com/en-us/menu/categories/sandwiches.html"
+        },
+        {
+          "name": "Bacon Turkey Bravo",
+          "basis": "official-menu",
+          "note": "Named on the official sandwiches menu. The category page does not print an ingredient list or a cooking fat.",
+          "sourceUrl": "https://www.panerabread.com/en-us/menu/categories/sandwiches.html"
+        },
+        {
+          "name": "Broccoli Cheddar Soup",
+          "basis": "official-menu",
+          "note": "Named on the official soups and mac menu. The category page does not print an ingredient list or a cooking fat.",
+          "sourceUrl": "https://www.panerabread.com/en-us/menu/categories/soups-and-mac.html"
+        },
+        {
+          "name": "Mac and Cheese",
+          "basis": "official-menu",
+          "note": "Named on the official soups and mac menu. The location page also names mac and cheese. The category page does not print an ingredient list or a cooking fat.",
+          "sourceUrl": "https://www.panerabread.com/en-us/menu/categories/soups-and-mac.html"
+        }
+      ],
+      "sourcedNotes": [
+        {
+          "id": "panera-galleria-menu-no-fat",
+          "kind": "menu-item",
+          "text": "The official Galleria Pavilion page names soups, salads, sandwiches, and mac and cheese. The official menu category pages list Fuji Apple Chicken Salad, Green Goddess Chicken Cobb Salad, Toasted Frontega Chicken, Bacon Turkey Bravo, Broccoli Cheddar Soup, and Mac and Cheese. Those pages do not publish a kitchen cooking-fat or fryer-oil list.",
+          "fats": [],
+          "sourceUrl": "https://www.panerabread.com/en-us/cafe/locations/nv/henderson/605-mall-ring-circle",
+          "accessed": "2027-01-01"
+        }
+      ],
+      "sources": [
+        {
+          "title": "Panera Bread Henderson, Galleria Pavilion",
+          "url": "https://www.panerabread.com/en-us/cafe/locations/nv/henderson/605-mall-ring-circle",
+          "accessed": "2027-01-01",
+          "note": "Official location page. Cafe #204080. Address 605 Mall Ring Circle, Henderson, NV 89014. Phone (702) 434-4002. Hours Monday–Saturday 6:30 AM–10:00 PM; Sunday 6:30 AM–8:00 PM. Names soups, salads, sandwiches, and mac and cheese."
+        },
+        {
+          "title": "Panera Bread salads",
+          "url": "https://www.panerabread.com/en-us/menu/categories/salads.html",
+          "accessed": "2027-01-01",
+          "note": "Official salads menu. Names Fuji Apple Chicken Salad and Green Goddess Chicken Cobb Salad. The page says items may vary by café."
+        },
+        {
+          "title": "Panera Bread sandwiches",
+          "url": "https://www.panerabread.com/en-us/menu/categories/sandwiches.html",
+          "accessed": "2027-01-01",
+          "note": "Official sandwiches menu. Names Toasted Frontega Chicken and Bacon Turkey Bravo."
+        },
+        {
+          "title": "Panera Bread soups and mac",
+          "url": "https://www.panerabread.com/en-us/menu/categories/soups-and-mac.html",
+          "accessed": "2027-01-01",
+          "note": "Official soups and mac menu. Names Broccoli Cheddar Soup and Mac and Cheese."
+        },
+        {
+          "title": "OpenStreetMap",
+          "url": "https://www.openstreetmap.org/copyright",
+          "accessed": "2027-01-01",
+          "note": "Node named Panera Bread at 605 Mall Ring Circle, Henderson, postcode 89014. OSM id node 3196175937. Phone tag +1 702-434-4006. That phone is not the phone copied here. OSM opening hours were not copied."
         }
       ]
     }

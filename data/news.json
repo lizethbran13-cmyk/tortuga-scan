@@ -5,6 +5,51 @@
   "editorial": "Dial down FDA recall items unless they clearly affect people using this app, for example a product sold in Nevada or a nationally relevant clean-living product. Prefer clean-product launches, studies, and clean-living policy news.",
   "reports": [
     {
+      "id": "2027-01-01",
+      "date": "2027-01-01",
+      "timezone": "America/Los_Angeles",
+      "title": "Friday, January 1, 2027",
+      "dek": "Ordinary Energy’s organic, no-natural-flavors energy drink is heading to Sprouts nationwide, a small Granada study links ultra-processed food to early diabetes markers in teens, Stanford researchers find microplastics in every child tonsil they tested, and new state PFAS bans on cookware and food packaging start today.",
+      "items": [
+        {
+          "id": "ordinary-energy-sprouts-nationwide-2027",
+          "category": "launch",
+          "headline": "Ordinary Energy, an organic energy drink with no natural flavors, heads to Sprouts nationwide",
+          "summary": "Ordinary Energy says its USDA Organic sparkling energy drink will roll out to Sprouts Farmers Market stores nationwide starting in February 2027. The company says the flavor comes from not-from-concentrate organic fruit juice instead of “natural flavors,” the 125 mg of caffeine comes from organic green tea, and it’s sweetened with organic monk fruit, with no added sugar. Flavors are Sea Salt Lime, Coconut Lime, Blood Orange Cranberry, and Raspberry Lemon. It’s a company press release, so check the label in store.",
+          "sourceName": "BevNET (Ordinary Energy press release)",
+          "sourceUrl": "https://www.bevnet.com/pr/2026/12/27/ordinary-energy-to-launch-nationwide-at-sprouts-farmers-market-in-february-2027",
+          "sourceDate": "2026-12-27"
+        },
+        {
+          "id": "granada-teens-upf-diabetes-markers",
+          "category": "study",
+          "headline": "Small Spanish study ties more ultra-processed food in teens to early diabetes-risk markers",
+          "summary": "University of Granada researchers, writing in the journal Foods, studied 31 adolescents aged 15 to 17 in Melilla, Spain, and sorted their diets by processing level using the NOVA system. Teens who ate more ultra-processed food tended to have more body fat, higher fasting blood sugar, and changes in triglycerides, some cholesterol measures, and inflammation markers. The authors call it a pilot study, so it shows a link, not cause and effect.",
+          "sourceName": "University of Granada (Canal UGR)",
+          "sourceUrl": "https://canal.ugr.es/noticia/ultra-processed-food-consumption-among-adolescents-is-linked-to-metabolic-changes-associated-with-type-2-diabetes/",
+          "sourceDate": "2026-12-31"
+        },
+        {
+          "id": "stanford-children-tonsils-microplastics",
+          "category": "study",
+          "headline": "Stanford study finds microplastics in tonsils from all 30 children tested",
+          "summary": "In npj Emerging Contaminants, Stanford researchers report finding micro- and nanoplastics in surgically removed tonsils from all 30 children they studied. PET, a plastic used in food containers and water bottles, turned up in 97% of samples, and polyethylene, used in bags, squeeze bottles, and milk jugs, in 83%. In lab-grown tonsil models, the particles moved deeper into the tissue over two weeks. The senior author says harm to kids still needs to be confirmed.",
+          "sourceName": "The Cool Down via Yahoo News",
+          "sourceUrl": "https://www.yahoo.com/news/science/articles/microplastics-found-tonsils-30-children-114000296.html",
+          "sourceDate": "2026-12-23"
+        },
+        {
+          "id": "state-pfas-bans-january-2027",
+          "category": "policy",
+          "headline": "New state PFAS bans on cookware and food packaging start January 1",
+          "summary": "Several state bans on intentionally added PFAS “forever chemicals” take effect today, according to a Fox Rothschild legal roundup. New Mexico’s covers cookware, food packaging, dental floss, and kids’ products, though fluoropolymers are exempt for now. Rhode Island’s covers cookware, cosmetics, textiles, and kids’ products, among others, and New Hampshire’s includes food packaging, cosmetics, and kids’ products. Nevada has no such ban, but national brands often change formulas for every state.",
+          "sourceName": "Fox Rothschild (PFAS and Emerging Contaminants)",
+          "sourceUrl": "https://pfas.foxrothschild.com/2026/12/new-years-resolutions-state-pfas-in-products-restrictions-coming-in-2027/",
+          "sourceDate": "2026-12-28"
+        }
+      ]
+    },
+    {
       "id": "2026-12-31",
       "date": "2026-12-31",
       "timezone": "America/Los_Angeles",

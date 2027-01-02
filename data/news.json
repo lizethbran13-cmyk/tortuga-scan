@@ -5,6 +5,51 @@
   "editorial": "Dial down FDA recall items unless they clearly affect people using this app, for example a product sold in Nevada or a nationally relevant clean-living product. Prefer clean-product launches, studies, and clean-living policy news.",
   "reports": [
     {
+      "id": "2027-01-02",
+      "date": "2027-01-02",
+      "timezone": "America/Los_Angeles",
+      "title": "Saturday, January 2, 2027",
+      "dek": "Naked Fries, three-ingredient baked fries with no seed oils, plans its grocery debut this quarter, Sprouts cuts prices on more than 1,000 items, New Mexico tests 160 grocery foods for PFAS and finds most categories clean, and a new review looks at how high-fat diets may leave a lasting mark on the immune system.",
+      "items": [
+        {
+          "id": "naked-fries-q1-2027-retail",
+          "category": "launch",
+          "headline": "Naked Fries plans a Q1 2027 grocery launch for three-ingredient, baked fries with no seed oils",
+          "summary": "Chicago-based Naked Fries says its frozen fries use just three ingredients: potatoes, either avocado oil or beef tallow, and Redmond Real Salt. They're baked, not fried, during production. There are four kinds, original (Kennebec potatoes) and sweet potato, each in an avocado oil or a tallow version. The brand sold direct to consumers starting in March 2026, is at Pop Up Grocer in New York City, and plans its grocery retail debut in the first quarter of 2027. It's a company press release and no store list is out yet, so it may take a while to reach Nevada.",
+          "sourceName": "EIN Presswire (Naked Fries press release)",
+          "sourceUrl": "https://www.einpresswire.com/article/964378713/",
+          "sourceDate": "2026-12-22"
+        },
+        {
+          "id": "sprouts-price-cuts-2027",
+          "category": "alert",
+          "headline": "Sprouts lowers prices on more than 1,000 products to start 2027",
+          "summary": "Sprouts Farmers Market says it has cut prices on more than 1,000 items, including grass-fed and responsibly sourced proteins, organic produce, fresh breads, better-for-you snacks, and dairy. It's also pointing shoppers to its prepared options, such as Wellness Bowls and organic-greens salads under $10. Sprouts has stores in the Las Vegas and Henderson area, so this could help when stocking up on cleaner staples. Prices vary by store.",
+          "sourceName": "Chain Store Age",
+          "sourceUrl": "https://chainstoreage.com/sprouts-cuts-prices-1000-plus-products-kick-2027",
+          "sourceDate": "2026-12-30"
+        },
+        {
+          "id": "nmed-pfas-grocery-foods",
+          "category": "lab",
+          "headline": "New Mexico tests 160 grocery foods for PFAS and finds most categories clean",
+          "summary": "The New Mexico Environment Department bought 160 food items across 15 categories at a New Mexico grocery store and tested each for more than 40 PFAS “forever chemicals.” It found low levels in bottled waters, dairy and non-dairy milks, one chicken, one shrimp, and one canned tuna product, two protein powders, and one corn tortilla product. It found none in baby foods, cooking oils, beans, cheeses, eggs, snack foods like potato chips, beef, or pork, and largely none in common vegetables. The most common one, PFBA, a breakdown product of PFAS used in food packaging, showed up in five samples, including bottled spring water, a collagen protein powder, soy milk, and whole milk. The state didn't name brands.",
+          "sourceName": "New Mexico Environment Department release (via Dining and Cooking)",
+          "sourceUrl": "https://www.diningandcooking.com/us/132685/",
+          "sourceDate": "2026-12-31"
+        },
+        {
+          "id": "high-fat-diet-inflammatory-memory-review",
+          "category": "study",
+          "headline": "Review: high-fat diets may leave a lasting “inflammatory memory” in immune cells",
+          "summary": "A review in iMetaMed by researchers at Anhui Medical University pulls together evidence that high-fat diets don't only strain tissues with extra fat. They may also change how immune cells make energy and behave, in part through the gut microbiome and a leaky gut barrier. In some mouse studies, those changes lasted after the diet ended. The authors say this could help explain why inflammation doesn't always drop with weight loss. It's a review of mostly animal research, and how long any effect lasts in people is still being studied.",
+          "sourceName": "EurekAlert! (International Society for Health Data Science)",
+          "sourceUrl": "https://www.eurekalert.org/news-releases/1157312",
+          "sourceDate": "2026-12-27"
+        }
+      ]
+    },
+    {
       "id": "2027-01-01",
       "date": "2027-01-01",
       "timezone": "America/Los_Angeles",

@@ -3,6 +3,32 @@
   "about": "Public lab tests cited by Tortuga Scan. Add a test by copying an object into tests[]. Every number must come from the linked source. See README.md. These are not tests we ran.",
   "tests": [
     {
+      "id": "nmed-pfas-grocery-foods-2026",
+      "product": "160 food items across 15 categories bought at a retail grocery store in New Mexico",
+      "brand": null,
+      "barcode": null,
+      "match": "category-samples",
+      "scopeNote": "The New Mexico Environment Department tested 160 items across 15 food categories for more than 40 PFAS. The release names food types, not brands or barcodes, and does not list concentrations. It is a category-level screening, not a safety rating for any single product.",
+      "date": "2026-12-31",
+      "lab": "Testing for the New Mexico Environment Department (lab not named in the release)",
+      "publisher": "New Mexico Environment Department (NMED)",
+      "summary": "NMED found low levels of PFAS in bottled waters, dairy and non-dairy milks, one chicken product, one shrimp product, one canned tuna product, two protein powders, and one corn tortilla product. It found none in baby foods, cooking oils, beans, cheeses, eggs, snack foods, beef, or pork, and largely none in common vegetables such as tomatoes, potatoes, lettuce, carrots, and onions.",
+      "findings": [
+        {
+          "analyte": "PFAS (40+ types, all 15 categories)",
+          "value": "Low levels in some bottled waters, milks, one chicken, one shrimp, one canned tuna, two protein powders, and one corn tortilla product",
+          "note": "No detections in baby foods, cooking oils, beans, cheeses, eggs, snack foods, beef, or pork. NMED did not publish concentrations in its release."
+        },
+        {
+          "analyte": "PFBA (perfluorobutanoic acid)",
+          "value": "Detected in 5 samples",
+          "note": "The most common PFAS found, including in bottled spring water, a collagen protein powder, soy milk, and whole milk. PFBA is a breakdown product of other PFAS used in food packaging."
+        }
+      ],
+      "sourceName": "New Mexico Environment Department release (via Dining and Cooking)",
+      "sourceUrl": "https://www.diningandcooking.com/us/132685/"
+    },
+    {
       "id": "clp-glyphosate-guide-2026",
       "product": "2,955 packaged food, beverage, and pet-food products across 23 categories (including 68 U.S. and Italian pastas)",
       "brand": null,
